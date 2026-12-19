@@ -1,4 +1,4 @@
-// AUTO-GENERATED — top 200 skills indexed from the public skills.sh leaderboard
+// AUTO-GENERATED — skills indexed from the public skills.sh leaderboard
 // (captured 2026-05-29). Install counts are real, from skills.sh telemetry.
 // Stats (installs, trending) refreshed 2026-12-19 by scripts/refresh-skillssh-stats.mjs.
 // `trending` = present on skills.sh's live 24h board at capture time (a real fact,
@@ -1336,9 +1336,9 @@ export const skillsSh: Skill[] = [
     "name": "AI Image Generation",
     "slug": "skills-shell-skills-ai-image-generation",
     "kind": "listing",
-    "description": "AI Image Generation — open agent skill from skills-shell/skills. Indexed from skills.sh.",
-    "longDescription": "AI Image Generation is an open agent skill published by skills-shell/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add skills-shell/skills\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
-    "author": "skills-shell/skills",
+    "description": "AI Image Generation — open agent skill from inference-sh/skills. Indexed from skills.sh.",
+    "longDescription": "AI Image Generation is an open agent skill published by inference-sh/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add inference-sh/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "author": "inference-sh/skills",
     "version": "0.0.0",
     "platforms": [
       "generic"
@@ -1348,9 +1348,9 @@ export const skillsSh: Skill[] = [
       "Generative",
       "Agent Workflows"
     ],
-    "installCommand": "npx skills add skills-shell/skills",
-    "repoUrl": "https://github.com/skills-shell/skills",
-    "docsUrl": "https://www.skills.sh/skills-shell/skills/ai-image-generation",
+    "installCommand": "npx skills add inference-sh/skills",
+    "repoUrl": "https://github.com/inference-sh/skills",
+    "docsUrl": "https://www.skills.sh/inference-sh/skills/ai-image-generation",
     "license": "unknown",
     "status": "stable",
     "provenance": "indexed",
@@ -1364,9 +1364,10 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
+      "installs": 14,
       "fetchedAt": "2026-12-19"
     },
-    "source": "skills-shell/skills",
+    "source": "inference-sh/skills",
     "external": true,
     "trending": false
   },
@@ -1375,9 +1376,9 @@ export const skillsSh: Skill[] = [
     "name": "AI Video Generation",
     "slug": "skills-shell-skills-ai-video-generation",
     "kind": "listing",
-    "description": "AI Video Generation — open agent skill from skills-shell/skills. Indexed from skills.sh.",
-    "longDescription": "AI Video Generation is an open agent skill published by skills-shell/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add skills-shell/skills\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
-    "author": "skills-shell/skills",
+    "description": "AI Video Generation — open agent skill from inference-sh/skills. Indexed from skills.sh.",
+    "longDescription": "AI Video Generation is an open agent skill published by inference-sh/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add inference-sh/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "author": "inference-sh/skills",
     "version": "0.0.0",
     "platforms": [
       "generic"
@@ -1387,9 +1388,9 @@ export const skillsSh: Skill[] = [
       "Generative",
       "Agent Workflows"
     ],
-    "installCommand": "npx skills add skills-shell/skills",
-    "repoUrl": "https://github.com/skills-shell/skills",
-    "docsUrl": "https://www.skills.sh/skills-shell/skills/ai-video-generation",
+    "installCommand": "npx skills add inference-sh/skills",
+    "repoUrl": "https://github.com/inference-sh/skills",
+    "docsUrl": "https://www.skills.sh/inference-sh/skills/ai-video-generation",
     "license": "unknown",
     "status": "stable",
     "provenance": "indexed",
@@ -1403,9 +1404,10 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
+      "installs": 14,
       "fetchedAt": "2026-12-19"
     },
-    "source": "skills-shell/skills",
+    "source": "inference-sh/skills",
     "external": true,
     "trending": false
   },
@@ -1456,9 +1458,9 @@ export const skillsSh: Skill[] = [
     "name": "AI Avatar Video",
     "slug": "skills-shell-skills-ai-avatar-video",
     "kind": "listing",
-    "description": "AI Avatar Video — open agent skill from skills-shell/skills. Indexed from skills.sh.",
-    "longDescription": "AI Avatar Video is an open agent skill published by skills-shell/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add skills-shell/skills\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
-    "author": "skills-shell/skills",
+    "description": "AI Avatar Video — open agent skill from inference-sh/skills. Indexed from skills.sh.",
+    "longDescription": "AI Avatar Video is an open agent skill published by inference-sh/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add inference-sh/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "author": "inference-sh/skills",
     "version": "0.0.0",
     "platforms": [
       "generic"
@@ -1468,9 +1470,9 @@ export const skillsSh: Skill[] = [
       "Generative",
       "Agent Workflows"
     ],
-    "installCommand": "npx skills add skills-shell/skills",
-    "repoUrl": "https://github.com/skills-shell/skills",
-    "docsUrl": "https://www.skills.sh/skills-shell/skills/ai-avatar-video",
+    "installCommand": "npx skills add inference-sh/skills",
+    "repoUrl": "https://github.com/inference-sh/skills",
+    "docsUrl": "https://www.skills.sh/inference-sh/skills/ai-avatar-video",
     "license": "unknown",
     "status": "stable",
     "provenance": "indexed",
@@ -1484,9 +1486,10 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
+      "installs": 14,
       "fetchedAt": "2026-12-19"
     },
-    "source": "skills-shell/skills",
+    "source": "inference-sh/skills",
     "external": true,
     "trending": false
   },
@@ -1531,9 +1534,9 @@ export const skillsSh: Skill[] = [
     "name": "Remotion Render",
     "slug": "skills-shell-skills-remotion-render",
     "kind": "listing",
-    "description": "Remotion Render — open agent skill from skills-shell/skills. Indexed from skills.sh.",
-    "longDescription": "Remotion Render is an open agent skill published by skills-shell/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add skills-shell/skills\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
-    "author": "skills-shell/skills",
+    "description": "Remotion Render — open agent skill from inference-sh/skills. Indexed from skills.sh.",
+    "longDescription": "Remotion Render is an open agent skill published by inference-sh/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add inference-sh/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "author": "inference-sh/skills",
     "version": "0.0.0",
     "platforms": [
       "generic"
@@ -1543,9 +1546,9 @@ export const skillsSh: Skill[] = [
       "Generative",
       "Agent Workflows"
     ],
-    "installCommand": "npx skills add skills-shell/skills",
-    "repoUrl": "https://github.com/skills-shell/skills",
-    "docsUrl": "https://www.skills.sh/skills-shell/skills/remotion-render",
+    "installCommand": "npx skills add inference-sh/skills",
+    "repoUrl": "https://github.com/inference-sh/skills",
+    "docsUrl": "https://www.skills.sh/inference-sh/skills/remotion-render",
     "license": "unknown",
     "status": "stable",
     "provenance": "indexed",
@@ -1559,9 +1562,10 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
+      "installs": 14,
       "fetchedAt": "2026-12-19"
     },
-    "source": "skills-shell/skills",
+    "source": "inference-sh/skills",
     "external": true,
     "trending": false
   },
@@ -1570,9 +1574,9 @@ export const skillsSh: Skill[] = [
     "name": "Twitter Automation",
     "slug": "skills-shell-skills-twitter-automation",
     "kind": "listing",
-    "description": "Twitter Automation — open agent skill from skills-shell/skills. Indexed from skills.sh.",
-    "longDescription": "Twitter Automation is an open agent skill published by skills-shell/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add skills-shell/skills\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
-    "author": "skills-shell/skills",
+    "description": "Twitter Automation — open agent skill from inference-sh/skills. Indexed from skills.sh.",
+    "longDescription": "Twitter Automation is an open agent skill published by inference-sh/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add inference-sh/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "author": "inference-sh/skills",
     "version": "0.0.0",
     "platforms": [
       "generic"
@@ -1580,9 +1584,9 @@ export const skillsSh: Skill[] = [
     "categories": [
       "Agent Workflows"
     ],
-    "installCommand": "npx skills add skills-shell/skills",
-    "repoUrl": "https://github.com/skills-shell/skills",
-    "docsUrl": "https://www.skills.sh/skills-shell/skills/twitter-automation",
+    "installCommand": "npx skills add inference-sh/skills",
+    "repoUrl": "https://github.com/inference-sh/skills",
+    "docsUrl": "https://www.skills.sh/inference-sh/skills/twitter-automation",
     "license": "unknown",
     "status": "stable",
     "provenance": "indexed",
@@ -1594,9 +1598,10 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
+      "installs": 14,
       "fetchedAt": "2026-12-19"
     },
-    "source": "skills-shell/skills",
+    "source": "inference-sh/skills",
     "external": true,
     "trending": false
   },
@@ -2875,41 +2880,6 @@ export const skillsSh: Skill[] = [
     "trending": false
   },
   {
-    "id": "roin-orca-skills-simple",
-    "name": "Simple",
-    "slug": "roin-orca-skills-simple",
-    "kind": "listing",
-    "description": "Simple — open agent skill from roin-orca/skills. Indexed from skills.sh.",
-    "longDescription": "Simple is an open agent skill published by roin-orca/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add roin-orca/skills\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
-    "author": "roin-orca/skills",
-    "version": "0.0.0",
-    "platforms": [
-      "generic"
-    ],
-    "categories": [
-      "Agent Workflows"
-    ],
-    "installCommand": "npx skills add roin-orca/skills",
-    "repoUrl": "https://github.com/roin-orca/skills",
-    "docsUrl": "https://www.skills.sh/roin-orca/skills/simple",
-    "license": "unknown",
-    "status": "stable",
-    "provenance": "indexed",
-    "price": "free",
-    "featured": false,
-    "tags": [
-      "simple",
-      "agent workflows"
-    ],
-    "createdAt": "2025-01-01",
-    "stats": {
-      "fetchedAt": "2026-12-19"
-    },
-    "source": "roin-orca/skills",
-    "external": true,
-    "trending": false
-  },
-  {
     "id": "mattpocock-skills-to-issues",
     "name": "To Issues",
     "slug": "mattpocock-skills-to-issues",
@@ -3062,9 +3032,9 @@ export const skillsSh: Skill[] = [
     "name": "Image To Video",
     "slug": "agentspace-so-runcomfy-agent-skills-image-to-video",
     "kind": "listing",
-    "description": "Image To Video — open agent skill from agentspace-so/runcomfy-agent-skills. Indexed from skills.sh.",
-    "longDescription": "Image To Video is an open agent skill published by agentspace-so/runcomfy-agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add agentspace-so/runcomfy-agent-skills\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
-    "author": "agentspace-so/runcomfy-agent-skills",
+    "description": "Image To Video — open agent skill from prime-skills/runcomfy-agent-skills. Indexed from skills.sh.",
+    "longDescription": "Image To Video is an open agent skill published by prime-skills/runcomfy-agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add prime-skills/runcomfy-agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "author": "prime-skills/runcomfy-agent-skills",
     "version": "0.0.0",
     "platforms": [
       "generic"
@@ -3074,9 +3044,9 @@ export const skillsSh: Skill[] = [
       "Generative",
       "Agent Workflows"
     ],
-    "installCommand": "npx skills add agentspace-so/runcomfy-agent-skills",
-    "repoUrl": "https://github.com/agentspace-so/runcomfy-agent-skills",
-    "docsUrl": "https://www.skills.sh/agentspace-so/runcomfy-agent-skills/image-to-video",
+    "installCommand": "npx skills add prime-skills/runcomfy-agent-skills",
+    "repoUrl": "https://github.com/prime-skills/runcomfy-agent-skills",
+    "docsUrl": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/image-to-video",
     "license": "MIT",
     "status": "stable",
     "provenance": "indexed",
@@ -3090,9 +3060,10 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
+      "installs": 460062,
       "fetchedAt": "2026-12-19"
     },
-    "source": "agentspace-so/runcomfy-agent-skills",
+    "source": "prime-skills/runcomfy-agent-skills",
     "external": true,
     "trending": false
   },
@@ -3285,9 +3256,9 @@ export const skillsSh: Skill[] = [
     "name": "Paper Context Resolver",
     "slug": "lllllllama-ai-paper-reproduction-skill-paper-context-resolver",
     "kind": "listing",
-    "description": "Paper Context Resolver — open agent skill from lllllllama/ai-paper-reproduction-skill. Indexed from skills.sh.",
-    "longDescription": "Paper Context Resolver is an open agent skill published by lllllllama/ai-paper-reproduction-skill, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add lllllllama/ai-paper-reproduction-skill\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
-    "author": "lllllllama/ai-paper-reproduction-skill",
+    "description": "Paper Context Resolver — open agent skill from lllllllama/rigorpilot-skills. Indexed from skills.sh.",
+    "longDescription": "Paper Context Resolver is an open agent skill published by lllllllama/rigorpilot-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add lllllllama/rigorpilot-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "author": "lllllllama/rigorpilot-skills",
     "version": "0.0.0",
     "platforms": [
       "generic"
@@ -3297,10 +3268,10 @@ export const skillsSh: Skill[] = [
       "Agents",
       "Agent Workflows"
     ],
-    "installCommand": "npx skills add lllllllama/ai-paper-reproduction-skill",
-    "repoUrl": "https://github.com/lllllllama/ai-paper-reproduction-skill",
-    "docsUrl": "https://www.skills.sh/lllllllama/ai-paper-reproduction-skill/paper-context-resolver",
-    "license": "unknown",
+    "installCommand": "npx skills add lllllllama/rigorpilot-skills",
+    "repoUrl": "https://github.com/lllllllama/rigorpilot-skills",
+    "docsUrl": "https://www.skills.sh/lllllllama/rigorpilot-skills/paper-context-resolver",
+    "license": "MIT",
     "status": "stable",
     "provenance": "indexed",
     "price": "free",
@@ -3313,9 +3284,10 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
+      "installs": 521371,
       "fetchedAt": "2026-12-19"
     },
-    "source": "lllllllama/ai-paper-reproduction-skill",
+    "source": "lllllllama/rigorpilot-skills",
     "external": true,
     "trending": false
   },
@@ -4444,9 +4416,9 @@ export const skillsSh: Skill[] = [
     "name": "Kling 3 0",
     "slug": "agentspace-so-runcomfy-agent-skills-kling-3-0",
     "kind": "listing",
-    "description": "Kling 3 0 — open agent skill from agentspace-so/runcomfy-agent-skills. Indexed from skills.sh.",
-    "longDescription": "Kling 3 0 is an open agent skill published by agentspace-so/runcomfy-agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add agentspace-so/runcomfy-agent-skills\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
-    "author": "agentspace-so/runcomfy-agent-skills",
+    "description": "Kling 3 0 — open agent skill from prime-skills/runcomfy-agent-skills. Indexed from skills.sh.",
+    "longDescription": "Kling 3 0 is an open agent skill published by prime-skills/runcomfy-agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add prime-skills/runcomfy-agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "author": "prime-skills/runcomfy-agent-skills",
     "version": "0.0.0",
     "platforms": [
       "generic"
@@ -4456,9 +4428,9 @@ export const skillsSh: Skill[] = [
       "Generative",
       "Agent Workflows"
     ],
-    "installCommand": "npx skills add agentspace-so/runcomfy-agent-skills",
-    "repoUrl": "https://github.com/agentspace-so/runcomfy-agent-skills",
-    "docsUrl": "https://www.skills.sh/agentspace-so/runcomfy-agent-skills/kling-3-0",
+    "installCommand": "npx skills add prime-skills/runcomfy-agent-skills",
+    "repoUrl": "https://github.com/prime-skills/runcomfy-agent-skills",
+    "docsUrl": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/kling-3-0",
     "license": "MIT",
     "status": "stable",
     "provenance": "indexed",
@@ -4472,9 +4444,10 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
+      "installs": 435143,
       "fetchedAt": "2026-12-19"
     },
-    "source": "agentspace-so/runcomfy-agent-skills",
+    "source": "prime-skills/runcomfy-agent-skills",
     "external": true,
     "trending": false
   },
@@ -4827,9 +4800,9 @@ export const skillsSh: Skill[] = [
     "name": "Codex Pet",
     "slug": "agentspace-so-runcomfy-agent-skills-codex-pet",
     "kind": "listing",
-    "description": "Codex Pet — open agent skill from agentspace-so/runcomfy-agent-skills. Indexed from skills.sh.",
-    "longDescription": "Codex Pet is an open agent skill published by agentspace-so/runcomfy-agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add agentspace-so/runcomfy-agent-skills\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
-    "author": "agentspace-so/runcomfy-agent-skills",
+    "description": "Codex Pet — open agent skill from prime-skills/runcomfy-agent-skills. Indexed from skills.sh.",
+    "longDescription": "Codex Pet is an open agent skill published by prime-skills/runcomfy-agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add prime-skills/runcomfy-agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "author": "prime-skills/runcomfy-agent-skills",
     "version": "0.0.0",
     "platforms": [
       "generic"
@@ -4837,9 +4810,9 @@ export const skillsSh: Skill[] = [
     "categories": [
       "Agent Workflows"
     ],
-    "installCommand": "npx skills add agentspace-so/runcomfy-agent-skills",
-    "repoUrl": "https://github.com/agentspace-so/runcomfy-agent-skills",
-    "docsUrl": "https://www.skills.sh/agentspace-so/runcomfy-agent-skills/codex-pet",
+    "installCommand": "npx skills add prime-skills/runcomfy-agent-skills",
+    "repoUrl": "https://github.com/prime-skills/runcomfy-agent-skills",
+    "docsUrl": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/codex-pet",
     "license": "MIT",
     "status": "stable",
     "provenance": "indexed",
@@ -4851,9 +4824,10 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
+      "installs": 423454,
       "fetchedAt": "2026-12-19"
     },
-    "source": "agentspace-so/runcomfy-agent-skills",
+    "source": "prime-skills/runcomfy-agent-skills",
     "external": true,
     "trending": false
   },
@@ -5280,45 +5254,6 @@ export const skillsSh: Skill[] = [
     "trending": false
   },
   {
-    "id": "vercel-labs-next-skills-next-best-practices",
-    "name": "Next Best Practices",
-    "slug": "vercel-labs-next-skills-next-best-practices",
-    "kind": "listing",
-    "description": "Next Best Practices — open agent skill from vercel-labs/next-skills. Indexed from skills.sh.",
-    "longDescription": "Next Best Practices is an open agent skill published by vercel-labs/next-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add vercel-labs/next-skills\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
-    "author": "vercel-labs/next-skills",
-    "version": "0.0.0",
-    "platforms": [
-      "generic"
-    ],
-    "categories": [
-      "Agent Workflows",
-      "Engineering",
-      "DevOps"
-    ],
-    "installCommand": "npx skills add vercel-labs/next-skills",
-    "repoUrl": "https://github.com/vercel-labs/next-skills",
-    "docsUrl": "https://www.skills.sh/vercel-labs/next-skills/next-best-practices",
-    "license": "unknown",
-    "status": "stable",
-    "provenance": "indexed",
-    "price": "free",
-    "featured": false,
-    "tags": [
-      "next-best-practices",
-      "agent workflows",
-      "engineering",
-      "devops"
-    ],
-    "createdAt": "2025-01-01",
-    "stats": {
-      "fetchedAt": "2026-12-19"
-    },
-    "source": "vercel-labs/next-skills",
-    "external": true,
-    "trending": false
-  },
-  {
     "id": "anthropics-skills-xlsx",
     "name": "Xlsx",
     "slug": "anthropics-skills-xlsx",
@@ -5443,9 +5378,9 @@ export const skillsSh: Skill[] = [
     "name": "AI Image Generation",
     "slug": "agentspace-so-runcomfy-agent-skills-ai-image-generation",
     "kind": "listing",
-    "description": "AI Image Generation — open agent skill from agentspace-so/runcomfy-agent-skills. Indexed from skills.sh.",
-    "longDescription": "AI Image Generation is an open agent skill published by agentspace-so/runcomfy-agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add agentspace-so/runcomfy-agent-skills\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
-    "author": "agentspace-so/runcomfy-agent-skills",
+    "description": "AI Image Generation — open agent skill from prime-skills/runcomfy-agent-skills. Indexed from skills.sh.",
+    "longDescription": "AI Image Generation is an open agent skill published by prime-skills/runcomfy-agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add prime-skills/runcomfy-agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "author": "prime-skills/runcomfy-agent-skills",
     "version": "0.0.0",
     "platforms": [
       "generic"
@@ -5455,9 +5390,9 @@ export const skillsSh: Skill[] = [
       "Generative",
       "Agent Workflows"
     ],
-    "installCommand": "npx skills add agentspace-so/runcomfy-agent-skills",
-    "repoUrl": "https://github.com/agentspace-so/runcomfy-agent-skills",
-    "docsUrl": "https://www.skills.sh/agentspace-so/runcomfy-agent-skills/ai-image-generation",
+    "installCommand": "npx skills add prime-skills/runcomfy-agent-skills",
+    "repoUrl": "https://github.com/prime-skills/runcomfy-agent-skills",
+    "docsUrl": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/ai-image-generation",
     "license": "MIT",
     "status": "stable",
     "provenance": "indexed",
@@ -5471,9 +5406,10 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
+      "installs": 405180,
       "fetchedAt": "2026-12-19"
     },
-    "source": "agentspace-so/runcomfy-agent-skills",
+    "source": "prime-skills/runcomfy-agent-skills",
     "external": true,
     "trending": false
   },
@@ -5482,9 +5418,9 @@ export const skillsSh: Skill[] = [
     "name": "AI Video Generation",
     "slug": "agentspace-so-runcomfy-agent-skills-ai-video-generation",
     "kind": "listing",
-    "description": "AI Video Generation — open agent skill from agentspace-so/runcomfy-agent-skills. Indexed from skills.sh.",
-    "longDescription": "AI Video Generation is an open agent skill published by agentspace-so/runcomfy-agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add agentspace-so/runcomfy-agent-skills\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
-    "author": "agentspace-so/runcomfy-agent-skills",
+    "description": "AI Video Generation — open agent skill from prime-skills/runcomfy-agent-skills. Indexed from skills.sh.",
+    "longDescription": "AI Video Generation is an open agent skill published by prime-skills/runcomfy-agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add prime-skills/runcomfy-agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "author": "prime-skills/runcomfy-agent-skills",
     "version": "0.0.0",
     "platforms": [
       "generic"
@@ -5494,9 +5430,9 @@ export const skillsSh: Skill[] = [
       "Generative",
       "Agent Workflows"
     ],
-    "installCommand": "npx skills add agentspace-so/runcomfy-agent-skills",
-    "repoUrl": "https://github.com/agentspace-so/runcomfy-agent-skills",
-    "docsUrl": "https://www.skills.sh/agentspace-so/runcomfy-agent-skills/ai-video-generation",
+    "installCommand": "npx skills add prime-skills/runcomfy-agent-skills",
+    "repoUrl": "https://github.com/prime-skills/runcomfy-agent-skills",
+    "docsUrl": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/ai-video-generation",
     "license": "MIT",
     "status": "stable",
     "provenance": "indexed",
@@ -5510,9 +5446,10 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
+      "installs": 404953,
       "fetchedAt": "2026-12-19"
     },
-    "source": "agentspace-so/runcomfy-agent-skills",
+    "source": "prime-skills/runcomfy-agent-skills",
     "external": true,
     "trending": false
   },
@@ -5521,9 +5458,9 @@ export const skillsSh: Skill[] = [
     "name": "Runcomfy CLI",
     "slug": "agentspace-so-runcomfy-agent-skills-runcomfy-cli",
     "kind": "listing",
-    "description": "Runcomfy CLI — open agent skill from agentspace-so/runcomfy-agent-skills. Indexed from skills.sh.",
-    "longDescription": "Runcomfy CLI is an open agent skill published by agentspace-so/runcomfy-agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add agentspace-so/runcomfy-agent-skills\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
-    "author": "agentspace-so/runcomfy-agent-skills",
+    "description": "Runcomfy CLI — open agent skill from prime-skills/runcomfy-agent-skills. Indexed from skills.sh.",
+    "longDescription": "Runcomfy CLI is an open agent skill published by prime-skills/runcomfy-agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add prime-skills/runcomfy-agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "author": "prime-skills/runcomfy-agent-skills",
     "version": "0.0.0",
     "platforms": [
       "generic"
@@ -5531,9 +5468,9 @@ export const skillsSh: Skill[] = [
     "categories": [
       "Agent Workflows"
     ],
-    "installCommand": "npx skills add agentspace-so/runcomfy-agent-skills",
-    "repoUrl": "https://github.com/agentspace-so/runcomfy-agent-skills",
-    "docsUrl": "https://www.skills.sh/agentspace-so/runcomfy-agent-skills/runcomfy-cli",
+    "installCommand": "npx skills add prime-skills/runcomfy-agent-skills",
+    "repoUrl": "https://github.com/prime-skills/runcomfy-agent-skills",
+    "docsUrl": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/runcomfy-cli",
     "license": "MIT",
     "status": "stable",
     "provenance": "indexed",
@@ -5545,9 +5482,10 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
+      "installs": 402061,
       "fetchedAt": "2026-12-19"
     },
-    "source": "agentspace-so/runcomfy-agent-skills",
+    "source": "prime-skills/runcomfy-agent-skills",
     "external": true,
     "trending": false
   },
@@ -5556,9 +5494,9 @@ export const skillsSh: Skill[] = [
     "name": "AI Avatar Video",
     "slug": "agentspace-so-runcomfy-agent-skills-ai-avatar-video",
     "kind": "listing",
-    "description": "AI Avatar Video — open agent skill from agentspace-so/runcomfy-agent-skills. Indexed from skills.sh.",
-    "longDescription": "AI Avatar Video is an open agent skill published by agentspace-so/runcomfy-agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add agentspace-so/runcomfy-agent-skills\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
-    "author": "agentspace-so/runcomfy-agent-skills",
+    "description": "AI Avatar Video — open agent skill from prime-skills/runcomfy-agent-skills. Indexed from skills.sh.",
+    "longDescription": "AI Avatar Video is an open agent skill published by prime-skills/runcomfy-agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add prime-skills/runcomfy-agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "author": "prime-skills/runcomfy-agent-skills",
     "version": "0.0.0",
     "platforms": [
       "generic"
@@ -5568,9 +5506,9 @@ export const skillsSh: Skill[] = [
       "Generative",
       "Agent Workflows"
     ],
-    "installCommand": "npx skills add agentspace-so/runcomfy-agent-skills",
-    "repoUrl": "https://github.com/agentspace-so/runcomfy-agent-skills",
-    "docsUrl": "https://www.skills.sh/agentspace-so/runcomfy-agent-skills/ai-avatar-video",
+    "installCommand": "npx skills add prime-skills/runcomfy-agent-skills",
+    "repoUrl": "https://github.com/prime-skills/runcomfy-agent-skills",
+    "docsUrl": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/ai-avatar-video",
     "license": "MIT",
     "status": "stable",
     "provenance": "indexed",
@@ -5584,9 +5522,10 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
+      "installs": 401881,
       "fetchedAt": "2026-12-19"
     },
-    "source": "agentspace-so/runcomfy-agent-skills",
+    "source": "prime-skills/runcomfy-agent-skills",
     "external": true,
     "trending": false
   },
@@ -5631,9 +5570,9 @@ export const skillsSh: Skill[] = [
     "name": "Elevenlabs Music Generation",
     "slug": "agentspace-so-runcomfy-agent-skills-elevenlabs-music-generation",
     "kind": "listing",
-    "description": "Elevenlabs Music Generation — open agent skill from agentspace-so/runcomfy-agent-skills. Indexed from skills.sh.",
-    "longDescription": "Elevenlabs Music Generation is an open agent skill published by agentspace-so/runcomfy-agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add agentspace-so/runcomfy-agent-skills\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
-    "author": "agentspace-so/runcomfy-agent-skills",
+    "description": "Elevenlabs Music Generation — open agent skill from prime-skills/runcomfy-agent-skills. Indexed from skills.sh.",
+    "longDescription": "Elevenlabs Music Generation is an open agent skill published by prime-skills/runcomfy-agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add prime-skills/runcomfy-agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "author": "prime-skills/runcomfy-agent-skills",
     "version": "0.0.0",
     "platforms": [
       "generic"
@@ -5643,9 +5582,9 @@ export const skillsSh: Skill[] = [
       "Generative",
       "Agent Workflows"
     ],
-    "installCommand": "npx skills add agentspace-so/runcomfy-agent-skills",
-    "repoUrl": "https://github.com/agentspace-so/runcomfy-agent-skills",
-    "docsUrl": "https://www.skills.sh/agentspace-so/runcomfy-agent-skills/elevenlabs-music-generation",
+    "installCommand": "npx skills add prime-skills/runcomfy-agent-skills",
+    "repoUrl": "https://github.com/prime-skills/runcomfy-agent-skills",
+    "docsUrl": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/elevenlabs-music-generation",
     "license": "MIT",
     "status": "stable",
     "provenance": "indexed",
@@ -5659,9 +5598,10 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
+      "installs": 398867,
       "fetchedAt": "2026-12-19"
     },
-    "source": "agentspace-so/runcomfy-agent-skills",
+    "source": "prime-skills/runcomfy-agent-skills",
     "external": true,
     "trending": false
   },
@@ -6120,9 +6060,9 @@ export const skillsSh: Skill[] = [
     "name": "Ace Step",
     "slug": "agentspace-so-runcomfy-agent-skills-ace-step",
     "kind": "listing",
-    "description": "Ace Step — open agent skill from agentspace-so/runcomfy-agent-skills. Indexed from skills.sh.",
-    "longDescription": "Ace Step is an open agent skill published by agentspace-so/runcomfy-agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add agentspace-so/runcomfy-agent-skills\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
-    "author": "agentspace-so/runcomfy-agent-skills",
+    "description": "Ace Step — open agent skill from prime-skills/runcomfy-agent-skills. Indexed from skills.sh.",
+    "longDescription": "Ace Step is an open agent skill published by prime-skills/runcomfy-agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add prime-skills/runcomfy-agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "author": "prime-skills/runcomfy-agent-skills",
     "version": "0.0.0",
     "platforms": [
       "generic"
@@ -6132,9 +6072,9 @@ export const skillsSh: Skill[] = [
       "Generative",
       "Agent Workflows"
     ],
-    "installCommand": "npx skills add agentspace-so/runcomfy-agent-skills",
-    "repoUrl": "https://github.com/agentspace-so/runcomfy-agent-skills",
-    "docsUrl": "https://www.skills.sh/agentspace-so/runcomfy-agent-skills/ace-step",
+    "installCommand": "npx skills add prime-skills/runcomfy-agent-skills",
+    "repoUrl": "https://github.com/prime-skills/runcomfy-agent-skills",
+    "docsUrl": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/ace-step",
     "license": "MIT",
     "status": "stable",
     "provenance": "indexed",
@@ -6148,9 +6088,10 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
+      "installs": 390291,
       "fetchedAt": "2026-12-19"
     },
-    "source": "agentspace-so/runcomfy-agent-skills",
+    "source": "prime-skills/runcomfy-agent-skills",
     "external": true,
     "trending": false
   },
@@ -6195,9 +6136,9 @@ export const skillsSh: Skill[] = [
     "name": "AI Music",
     "slug": "agentspace-so-runcomfy-agent-skills-ai-music",
     "kind": "listing",
-    "description": "AI Music — open agent skill from agentspace-so/runcomfy-agent-skills. Indexed from skills.sh.",
-    "longDescription": "AI Music is an open agent skill published by agentspace-so/runcomfy-agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add agentspace-so/runcomfy-agent-skills\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
-    "author": "agentspace-so/runcomfy-agent-skills",
+    "description": "AI Music — open agent skill from prime-skills/runcomfy-agent-skills. Indexed from skills.sh.",
+    "longDescription": "AI Music is an open agent skill published by prime-skills/runcomfy-agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add prime-skills/runcomfy-agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "author": "prime-skills/runcomfy-agent-skills",
     "version": "0.0.0",
     "platforms": [
       "generic"
@@ -6207,9 +6148,9 @@ export const skillsSh: Skill[] = [
       "Generative",
       "Agent Workflows"
     ],
-    "installCommand": "npx skills add agentspace-so/runcomfy-agent-skills",
-    "repoUrl": "https://github.com/agentspace-so/runcomfy-agent-skills",
-    "docsUrl": "https://www.skills.sh/agentspace-so/runcomfy-agent-skills/ai-music",
+    "installCommand": "npx skills add prime-skills/runcomfy-agent-skills",
+    "repoUrl": "https://github.com/prime-skills/runcomfy-agent-skills",
+    "docsUrl": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/ai-music",
     "license": "MIT",
     "status": "stable",
     "provenance": "indexed",
@@ -6223,9 +6164,10 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
+      "installs": 390965,
       "fetchedAt": "2026-12-19"
     },
-    "source": "agentspace-so/runcomfy-agent-skills",
+    "source": "prime-skills/runcomfy-agent-skills",
     "external": true,
     "trending": false
   },
@@ -6724,9 +6666,9 @@ export const skillsSh: Skill[] = [
     "name": "Emil Design Eng",
     "slug": "emilkowalski-skill-emil-design-eng",
     "kind": "listing",
-    "description": "Emil Design Eng — open agent skill from emilkowalski/skill. Indexed from skills.sh.",
-    "longDescription": "Emil Design Eng is an open agent skill published by emilkowalski/skill, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add emilkowalski/skill\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
-    "author": "emilkowalski/skill",
+    "description": "Emil Design Eng — open agent skill from emilkowalski/skills. Indexed from skills.sh.",
+    "longDescription": "Emil Design Eng is an open agent skill published by emilkowalski/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add emilkowalski/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "author": "emilkowalski/skills",
     "version": "0.0.0",
     "platforms": [
       "generic"
@@ -6735,10 +6677,10 @@ export const skillsSh: Skill[] = [
       "Design & UI",
       "Agent Workflows"
     ],
-    "installCommand": "npx skills add emilkowalski/skill",
-    "repoUrl": "https://github.com/emilkowalski/skill",
-    "docsUrl": "https://www.skills.sh/emilkowalski/skill/emil-design-eng",
-    "license": "unknown",
+    "installCommand": "npx skills add emilkowalski/skills",
+    "repoUrl": "https://github.com/emilkowalski/skills",
+    "docsUrl": "https://www.skills.sh/emilkowalski/skills/emil-design-eng",
+    "license": "MIT",
     "status": "stable",
     "provenance": "indexed",
     "price": "free",
@@ -6750,9 +6692,10 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
+      "installs": 549740,
       "fetchedAt": "2026-12-19"
     },
-    "source": "emilkowalski/skill",
+    "source": "emilkowalski/skills",
     "external": true,
     "trending": false
   },
