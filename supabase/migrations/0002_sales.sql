@@ -1,4 +1,4 @@
--- Solid State — sales table
+-- Solid State: sales table
 -- Records confirmed Stripe Checkout sales.
 -- Written by the webhook handler using the service-role key.
 -- Public has no read/write access.
@@ -28,6 +28,6 @@ create index if not exists sales_created_idx on public.sales (created_at desc);
 create index if not exists sales_sku_idx     on public.sales (sku, created_at desc);
 create index if not exists sales_email_idx   on public.sales (email);
 
--- Lock down — webhook writes via service-role, dashboard reads via dashboard.
+-- Lock down: webhook writes via service-role, dashboard reads via dashboard.
 alter table public.sales enable row level security;
 -- No policies = no access for anon/authenticated. Service-role bypasses RLS.
