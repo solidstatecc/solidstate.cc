@@ -6,6 +6,7 @@ import { getSourceForSkill } from "@/lib/sources"
 import { LICENSE_LABEL } from "@/lib/types"
 import { getGrokBundle } from "@/lib/grokBundles"
 import { priceDisplay } from "@/lib/x402"
+import { isClawhubSource } from "@/lib/format"
 import { PlatformBadge } from "@/components/PlatformBadge"
 import { CopyButton } from "@/components/CopyButton"
 import { SkillCard } from "@/components/SkillCard"
@@ -308,7 +309,7 @@ export default async function SkillDetailPage({ params }: Props) {
               { label: "Category", value: skill.categories.join(", ") },
               { label: "License", value: LICENSE_LABEL[skill.license] },
               {
-                label: "Installs",
+                label: isClawhubSource(skill.source) ? "ClawHub" : "Installs",
                 value: skill.stats?.installs?.toLocaleString() ?? "—",
               },
               { label: "Stars", value: skill.stats?.stars?.toLocaleString() ?? "—" },
@@ -373,6 +374,11 @@ export default async function SkillDetailPage({ params }: Props) {
                   day: "numeric",
                   year: "numeric",
                 })}
+                {isClawhubSource(skill.source)
+                  ? ". Source: ClawHub"
+                  : skill.stats.installs != null
+                    ? ". Source: skills.sh"
+                    : ""}
               </div>
             )}
 

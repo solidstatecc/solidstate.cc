@@ -3,7 +3,7 @@ import Link from "next/link"
 import { skills, getFeaturedSkills, getTopByCategory, STATS } from "@/lib/skills"
 import { getRankedAgents, AGENT_STATS, SURFACE_LABEL } from "@/lib/agents"
 import { priceDisplay } from "@/lib/x402"
-import { formatInstalls } from "@/lib/format"
+import { formatInstalls, isClawhubSource } from "@/lib/format"
 
 const BOARD_CATEGORIES = ["Engineering", "Marketing", "Productivity", "Design & UI"]
 
@@ -494,7 +494,7 @@ export default function HomePage() {
                     color: "var(--muted)",
                     whiteSpace: "nowrap",
                   }}>
-                    {formatInstalls(skill.stats!.installs!)} <span style={{ color: "var(--muted-dim)", fontSize: "10px" }}>installs</span>
+                    {formatInstalls(skill.stats!.installs!)} <span style={{ color: "var(--muted-dim)", fontSize: "10px" }}>{isClawhubSource(skill.source) ? "ClawHub" : "installs"}</span>
                   </span>
                 </Link>
               ))}

@@ -1,0 +1,81 @@
+name: Refresh feeds
+
+# Weekly refresh of the three feeds that used to depend on a manual push:
+#   - models.dev         -> public/data/models.json + lib/modelsMeta.ts
+#   - skills.sh stats    -> lib/skillsSh.ts (installs, trending, fetchedAt)
+#   - skills.sh/official -> lib/official.ts (makers, repo and skill counts)
+#
+# New models and new official makers land on the site through this job.
+# Skill membership is not changed here: the stats script never adds or
+# removes a listing. New listings arrive as a reviewed pull request.
+#
+# ClawHub stats keep their own job (refresh-clawhub-stats.yml).
+#
+# Each feed runs on its own. One source failing does not block the others.
+# The job still goes red at the end so GitHub emails the repo owner.
+
+on:
+  schedule:
+    - cron: "20 6 * * 1" # Mondays 06:20 UTC, after the ClawHub job
+  workflow_dispatch: {} # allow manual "Run workflow"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-feeds
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Models (models.dev)
+        id: models
+        continue-on-error: true
+        run: node scripts/refresh-models.mjs
+
+      - name: Skill stats (skills.sh)
+        id: stats
+        continue-on-error: true
+        run: node scripts/refresh-skillssh-stats.mjs
+
+      - name: Official makers (skills.sh/official)
+        id: official
+        continue-on-error: true
+        run: node scripts/refresh-official.mjs
+
+      # A feed that parsed into something the site cannot compile never ships.
+      - name: Typecheck
+        run: |
+          npm ci --no-audit --no-fund
+          npx tsc --noEmit
+
+      - name: Commit if changed
+        run: |
+          FILES="public/data/models.json lib/modelsMeta.ts lib/skillsSh.ts lib/official.ts"
+          if [ -n "$(git status --porcelain $FILES)" ]; then
+            git config user.name "solidstate-bot"
+            git config user.email "bot@users.noreply.github.com"
+            git add $FILES
+            git commit -m "chore: weekly feed refresh (models, skills.sh stats, official makers)"
+            git push
+            echo "Pushed refreshed feeds."
+          else
+            echo "No feed changes this run."
+          fi
+
+      - name: Fail the run if a feed failed
+        if: steps.models.outcome == 'failure' || steps.stats.outcome == 'failure' || steps.official.outcome == 'failure'
+        run: |
+          echo "models:   ${{ steps.models.outcome }}"
+          echo "stats:    ${{ steps.stats.outcome }}"
+          echo "official: ${{ steps.official.outcome }}"
+          exit 1

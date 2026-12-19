@@ -13,10 +13,13 @@
 // GET /api/v1/skills/<slug> now answers 409 AMBIGUOUS_SKILL_SLUG, so every run
 // since late June skipped all 40 rows and committed nothing. The fix:
 //   - query /api/v1/skills/<slug>?owner=<handle> (handle = the entry's author)
-//   - read stats.installsAllTime, falling back to stats.installs (the field
-//     ClawHub now returns; it continues the same all-time counter)
+//   - read stats.installsAllTime, falling back to stats.installs. ClawHub's
+//     unified installs figure is stored as their number, not as a Solid State
+//     measured install count. The site labels the source.
 //   - normalise installCommand to ClawHub's owner-qualified form
 //     `openclaw skills install @<handle>/<slug>`, which the bare form needs now
+//   - if a row cannot be fetched, hide its installs and stars rather than
+//     keep a stale number
 //
 // Local dry run:  node scripts/refresh-clawhub-stats.mjs --dry
 
@@ -40,14 +43,15 @@ async function fetchStats(owner, slug, attempt = 0) {
   if (!res.ok) throw new Error(`HTTP ${res.status}`)
   const json = await res.json()
   const s = json?.skill?.stats ?? json?.stats ?? {}
-  const pick = (...vals) => vals.find((v) => Number.isFinite(v)) ?? null
+  const asCount = (v) => (Number.isInteger(v) && v >= 0 ? v : null)
+  const pick = (...vals) => vals.map(asCount).find((v) => v != null) ?? null
   return { installs: pick(s.installsAllTime, s.installs), stars: pick(s.stars) }
 }
 
 // One entry = from its `author:` line through its `stats:` line. Install
 // command may be bare (`install slug`) or owner-qualified (`install @o/slug`).
 const ENTRY =
-  /(author: ")([^"]+)(",[\s\S]*?installCommand: "openclaw skills install )(?:@[^/"]+\/)?([^"]+)(",[\s\S]*?stats: \{ installs: )\d+(, stars: )\d+(, fetchedAt: ")[^"]*(" \},)/g
+  /(author: ")([^"]+)(",[\s\S]*?installCommand: "openclaw skills install )(?:@[^/"]+\/)?([^"]+)(",[\s\S]*?stats: \{ )([^}]*?)( \},)/g
 
 async function main() {
   const text = readFileSync(FILE, "utf8")
@@ -74,22 +78,26 @@ async function main() {
   }
 
   let updated = 0
-  const out = text.replace(ENTRY, (all, a, owner, b, slug, c, d, e, f) => {
+  let hidden = 0
+  const out = text.replace(ENTRY, (all, a, owner, b, slug, c, _stats, d) => {
     const s = fresh.get(`${owner}/${slug}`)
-    if (!s) return all
+    if (!s) {
+      hidden++
+      return `${a}${owner}${b}@${owner}/${slug}${c}fetchedAt: "${today}"${d}`
+    }
     updated++
-    return `${a}${owner}${b}@${owner}/${slug}${c}${s.installs}${d}${s.stars}${e}${today}${f}`
+    return `${a}${owner}${b}@${owner}/${slug}${c}installs: ${s.installs}, stars: ${s.stars}, fetchedAt: "${today}"${d}`
   })
 
-  if (failed.length) console.warn(`Skipped ${failed.length}: ${failed.join(", ")}`)
-  console.log(`Updated ${updated}/${entries.length} entries, fetchedAt=${today}.`)
+  if (failed.length) console.warn(`No fresh count (listing kept, number hidden): ${failed.join(", ")}`)
+  console.log(`Updated ${updated}/${entries.length} entries, hidden ${hidden}, fetchedAt=${today}.`)
 
   if (DRY) {
     console.log("(dry run — not writing)")
     return
   }
-  if (updated === 0) {
-    console.error("Nothing updated — leaving lib/clawhub.ts untouched.")
+  if (updated === 0 && hidden === 0) {
+    console.error("Nothing updated. Leaving lib/clawhub.ts untouched.")
     process.exit(1)
   }
   writeFileSync(FILE, out)

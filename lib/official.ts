@@ -1,6 +1,6 @@
-// AUTO-GENERATED — official makers indexed on skills.sh (captured 2026-11-24).
+// AUTO-GENERATED. Official makers indexed on skills.sh (captured 2026-12-19).
 // 'The makers teaching you how to use their product.' Counts are real, from skills.sh.
-// Regenerate: node scripts/refresh-official.mjs <capture.txt>
+// Regenerate: node scripts/refresh-official.mjs
 export interface OfficialMaker {
   owner: string
   repos: number
@@ -12,8 +12,8 @@ export interface OfficialMaker {
 export const officialMakers: OfficialMaker[] = [
   {
     "owner": "nvidia",
-    "repos": 53,
-    "skills": 1310,
+    "repos": 59,
+    "skills": 1415,
     "avatar": "https://github.com/nvidia.png?size=80",
     "url": "https://www.skills.sh/nvidia"
   },
@@ -585,6 +585,13 @@ export const officialMakers: OfficialMaker[] = [
     "url": "https://www.skills.sh/uniformdev"
   },
   {
+    "owner": "klaviyo",
+    "repos": 1,
+    "skills": 10,
+    "avatar": "https://github.com/klaviyo.png?size=80",
+    "url": "https://www.skills.sh/klaviyo"
+  },
+  {
     "owner": "convex-dev",
     "repos": 1,
     "skills": 9,
@@ -639,13 +646,6 @@ export const officialMakers: OfficialMaker[] = [
     "skills": 6,
     "avatar": "https://github.com/denoland.png?size=80",
     "url": "https://www.skills.sh/denoland"
-  },
-  {
-    "owner": "klaviyo-labs",
-    "repos": 1,
-    "skills": 6,
-    "avatar": "https://github.com/klaviyo-labs.png?size=80",
-    "url": "https://www.skills.sh/klaviyo-labs"
   },
   {
     "owner": "mcp-use",
@@ -707,5 +707,5 @@ export const officialMakers: OfficialMaker[] = [
 
 export const OFFICIAL_STATS = {
   makers: 99,
-  totalSkills: 6837,
+  totalSkills: 6946,
 }

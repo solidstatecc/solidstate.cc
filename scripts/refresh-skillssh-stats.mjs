@@ -49,7 +49,15 @@ const num = (s) => {
   const m = String(s).trim().match(/^([\d.,]+)\s*([KM]?)$/i)
   if (!m) return null
   const n = parseFloat(m[1].replace(/,/g, ""))
-  return Math.round(n * ({ k: 1e3, m: 1e6 }[m[2].toLowerCase()] ?? 1))
+  return asCount(Math.round(n * ({ k: 1e3, m: 1e6 }[m[2].toLowerCase()] ?? 1)))
+}
+
+// Board JSON is untrusted. Only a non-negative integer may be written into
+// lib/skillsSh.ts, which the site imports at build and on the server.
+function asCount(v) {
+  if (typeof v === "string" && /^\d+$/.test(v.trim())) v = Number(v.trim())
+  if (typeof v !== "number" || !Number.isInteger(v) || v < 0) return null
+  return v
 }
 
 function pageInstalls(html) {
@@ -62,7 +70,7 @@ function pageInstalls(html) {
 }
 
 const ENTRY =
-  /("docsUrl": "https:\/\/www\.skills\.sh\/)([^"]+)(",[\s\S]*?"stats": \{\s*"installs": )(\d+)(,\s*"fetchedAt": ")([^"]*)("\s*\},[\s\S]*?"trending": )(true|false)/g
+  /("docsUrl": "https:\/\/www\.skills\.sh\/)([^"]+)(",[\s\S]*?"stats": \{)([\s\S]*?)(\},\s*"source":[\s\S]*?"trending": )(true|false)/g
 
 async function main() {
   const text = readFileSync(FILE, "utf8")
@@ -79,7 +87,12 @@ async function main() {
   // "on the 24h board" has always meant the board a visitor sees.
   const hot = [...new Set([...trend.html.matchAll(/href="\/([a-z0-9][\w.-]*\/[\w.-]+\/[\w.:-]+)"/g)].map((m) => m[1]))]
   if (all.length < 100) throw new Error(`all-time board has ${all.length} rows — aborting`)
-  const allMap = new Map(all.map((s) => [`${s.source}/${s.skillId}`, s.installs]))
+  const allMap = new Map()
+  for (const s of all) {
+    const n = asCount(s.installs)
+    if (n == null) continue
+    allMap.set(`${s.source}/${s.skillId}`, n)
+  }
   const trendSet = new Set(hot)
   if (trendSet.size < 50) throw new Error(`trending board rendered ${trendSet.size} rows — aborting`)
   console.log(`Board: ${all.length} all-time rows, ${hot.length} trending rows; catalog rows: ${entries.length}`)
@@ -99,32 +112,43 @@ async function main() {
       gone.push(path)
       continue
     }
-    const finalPath = page.url.replace(`${BASE}/`, "")
-    if (finalPath !== path) moved.push(`${path} -> ${finalPath}`)
-    const n = allMap.get(finalPath) ?? pageInstalls(page.html)
+    const finalPath = page.url.replace(`${BASE}/`, "").replace(/\/$/, "")
+    if (finalPath !== path) {
+      // Membership stays put. A moved repo is a human call, so do not take
+      // the new path's count as if it belonged to the old listing.
+      moved.push(`${path} -> ${finalPath}`)
+      gone.push(`${path} (moved upstream)`)
+      continue
+    }
+    const n = pageInstalls(page.html)
     if (n == null) gone.push(`${path} (no install count on page)`)
     else fresh.set(path, n)
   }
 
   let updated = 0
+  let hidden = 0
   let flips = 0
   const deltas = []
-  const out = text.replace(ENTRY, (whole, a, path, b, oldN, c, oldDate, d, oldTrend) => {
-    const n = fresh.get(path)
+  const out = text.replace(ENTRY, (whole, a, path, b, statsBody, c, oldTrend) => {
+    const oldN = Number((statsBody.match(/"installs":\s*(\d+)/) || [])[1] ?? NaN)
+    const n = asCount(fresh.get(path))
     const t = String(trendSet.has(path))
     if (t !== oldTrend) flips++
-    if (n == null) return `${a}${path}${b}${oldN}${c}${oldDate}${d}${t}`
+    if (n == null) {
+      hidden++
+      return `${a}${path}${b}\n      "fetchedAt": "${today}"\n    ${c}${t}`
+    }
     updated++
-    deltas.push({ path, from: Number(oldN), to: n })
-    return `${a}${path}${b}${n}${c}${today}${d}${t}`
+    if (Number.isFinite(oldN)) deltas.push({ path, from: oldN, to: n })
+    return `${a}${path}${b}\n      "installs": ${n},\n      "fetchedAt": "${today}"\n    ${c}${t}`
   })
 
   const listed = new Set(entries.map((m) => m[2]))
   const entrants = all.filter((s) => !listed.has(`${s.source}/${s.skillId}`)).slice(0, 15)
   const drops = deltas.filter((x) => x.to < x.from).sort((x, y) => x.to / x.from - y.to / y.from)
 
-  console.log(`Updated installs on ${updated}/${entries.length} rows; trending flips: ${flips}.`)
-  if (gone.length) console.log(`Not served by skills.sh (kept, review): ${gone.join(", ")}`)
+  console.log(`Updated installs on ${updated}/${entries.length} rows; hidden stale counts: ${hidden}; trending flips: ${flips}.`)
+  if (gone.length) console.log(`No fresh count (listing kept, number hidden): ${gone.join(", ")}`)
   if (moved.length) console.log(`Moved upstream (kept, review): ${moved.join("; ")}`)
   if (drops.length)
     console.log(
@@ -136,15 +160,28 @@ async function main() {
   console.log(`Top board skills we don't list: ${entrants.map((s) => `${s.source}/${s.skillId} (${s.installs})`).join("; ")}`)
 
   if (DRY) return console.log("(dry run — not writing)")
-  if (updated === 0) {
-    console.error("Nothing updated — leaving lib/skillsSh.ts untouched.")
+  if (updated === 0 && hidden === 0) {
+    console.error("Nothing updated. Leaving lib/skillsSh.ts untouched.")
     process.exit(1)
   }
   const stamp = `// Stats (installs, trending) refreshed ${today} by scripts/refresh-skillssh-stats.mjs.`
   const stamped = /^\/\/ Stats \(installs, trending\) refreshed .*$/m.test(out)
     ? out.replace(/^\/\/ Stats \(installs, trending\) refreshed .*$/m, stamp)
     : out.replace(/^(\/\/ \(captured [^\n]*)$/m, `$1\n${stamp}`)
-  writeFileSync(FILE, stamped)
+  writeFileSync(FILE, stampInstallCopy(stamped))
+}
+
+const COUNT_SENTENCE =
+  /Install count is real, sourced from skills\.sh public telemetry(?: \(fetched [^)]+\))?\.|No current skills\.sh install count for this listing\./g
+
+function stampInstallCopy(fileText) {
+  return fileText.replace(/  \{\n    "id":[\s\S]*?\n  \}/g, (block) => {
+    const hasInstalls = /"stats": \{\n      "installs": \d+/.test(block)
+    const sentence = hasInstalls
+      ? "Install count is real, sourced from skills.sh public telemetry."
+      : "No current skills.sh install count for this listing."
+    return block.replace(COUNT_SENTENCE, sentence)
+  })
 }
 
 main().catch((e) => {

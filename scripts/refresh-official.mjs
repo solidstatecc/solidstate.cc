@@ -1,38 +1,81 @@
-// Regenerate lib/official.ts from a text capture of https://www.skills.sh/official.
+// Regenerate lib/official.ts from https://www.skills.sh/official.
 //
-// Input: a file containing the page text (markdown or raw HTML) where each maker
-// appears as a link whose text ends in "<repos> <skills>" and whose href is
-// https://www.skills.sh/<owner>. Counts are real, from skills.sh — we never invent.
+// Each maker appears as a link whose text ends in "<repos> <skills>" and whose
+// href is https://www.skills.sh/<owner>, or as a raw HTML row from the live page.
+// Counts are real, from skills.sh. We never invent.
 //
-// Usage:  node scripts/refresh-official.mjs <raw-capture.txt>
+// Usage:  node scripts/refresh-official.mjs
+//         node scripts/refresh-official.mjs --dry
+//         node scripts/refresh-official.mjs <raw-capture.txt>
 //         node scripts/refresh-official.mjs <raw-capture.txt> --dry
 //
-// Run weekly via the Cowork scheduled task "solidstate-official-sync"
-// (web_fetch grabs the page; this script does the parsing + codegen).
+// With no capture file, the script fetches the live page itself so the weekly
+// Action can run unattended.
 
 import { readFileSync, writeFileSync } from "node:fs"
 
 const OUT = new URL("../lib/official.ts", import.meta.url)
 const DRY = process.argv.includes("--dry")
-const input = process.argv[2]
-if (!input) {
-  console.error("Usage: node scripts/refresh-official.mjs <raw-capture.txt> [--dry]")
-  process.exit(1)
+const input = process.argv.slice(2).find((a) => a !== "--dry")
+const SOURCE = "https://www.skills.sh/official"
+const UA = { "user-agent": "Mozilla/5.0 (solidstate.cc catalog refresh)" }
+
+async function loadText() {
+  if (input) return readFileSync(input, "utf8")
+  const res = await fetch(SOURCE, { headers: UA, redirect: "follow" })
+  if (!res.ok) {
+    console.error(`skills.sh/official fetch failed: ${res.status}`)
+    process.exit(1)
+  }
+  return res.text()
 }
 
-const text = readFileSync(input, "utf8")
+const text = await loadText()
 const today = new Date().toISOString().slice(0, 10)
 
-// Matches "... 14 389](https://www.skills.sh/anthropics)" — markdown capture,
-// or 'href="https://www.skills.sh/anthropics"' style for raw HTML.
+// Matches "... 14 389](https://www.skills.sh/anthropics)" in a markdown capture.
 const re = /(\d+)\s+(\d+)\]\(https:\/\/(?:www\.)?skills\.sh\/([a-z0-9][a-z0-9.-]*)\)/g
+
+// Raw HTML from the live page: each maker is one <a href="/owner"> row whose
+// last two right-aligned cells are the repo count and the skill count.
+const reHtml =
+  /<a [^>]*href="\/([a-z0-9][a-z0-9.-]*)"[^>]*>(?:(?!<\/a>)[\s\S])*?<div class="text-right[^"]*">([\d,]+)<\/div><div class="text-right[^"]*">([\d,]+)<\/div><\/a>/g
+
+const SKIP = [
+  "official",
+  "audits",
+  "topic",
+  "trending",
+  "hot",
+  "docs",
+  "agent",
+  "about",
+  "contact",
+  "privacy",
+  "terms",
+  "packs",
+]
+const num = (s) => {
+  const n = Number(String(s).replace(/,/g, ""))
+  if (!Number.isInteger(n) || n < 0) {
+    console.error(`Non-integer official count: ${s}`)
+    process.exit(1)
+  }
+  return n
+}
 
 const seen = new Map()
 for (const m of text.matchAll(re)) {
   const [, repos, skills, owner] = m
-  // skip nav/footer slugs that aren't makers
-  if (["official", "audits", "topic", "trending", "hot", "docs", "agent", "about", "contact", "privacy", "terms"].includes(owner)) continue
-  seen.set(owner, { owner, repos: Number(repos), skills: Number(skills) })
+  if (SKIP.includes(owner)) continue
+  seen.set(owner, { owner, repos: num(repos), skills: num(skills) })
+}
+if (seen.size === 0) {
+  for (const m of text.matchAll(reHtml)) {
+    const [, owner, repos, skills] = m
+    if (SKIP.includes(owner)) continue
+    seen.set(owner, { owner, repos: num(repos), skills: num(skills) })
+  }
 }
 
 const makers = [...seen.values()].sort(
@@ -40,7 +83,7 @@ const makers = [...seen.values()].sort(
 )
 
 if (makers.length < 50) {
-  console.error(`Only parsed ${makers.length} makers — page format probably changed. Aborting, lib/official.ts untouched.`)
+  console.error(`Only parsed ${makers.length} makers. Page format probably changed. Aborting, lib/official.ts untouched.`)
   process.exit(1)
 }
 
@@ -58,9 +101,9 @@ const entries = makers
   )
   .join(",\n")
 
-const out = `// AUTO-GENERATED — official makers indexed on skills.sh (captured ${today}).
+const out = `// AUTO-GENERATED. Official makers indexed on skills.sh (captured ${today}).
 // 'The makers teaching you how to use their product.' Counts are real, from skills.sh.
-// Regenerate: node scripts/refresh-official.mjs <capture.txt>
+// Regenerate: node scripts/refresh-official.mjs
 export interface OfficialMaker {
   owner: string
   repos: number
@@ -83,5 +126,5 @@ if (DRY) {
   console.log(`[dry] ${makers.length} makers, ${totalSkills} skills`)
 } else {
   writeFileSync(OUT, out)
-  console.log(`Wrote lib/official.ts — ${makers.length} makers, ${totalSkills} skills (captured ${today})`)
+  console.log(`Wrote lib/official.ts: ${makers.length} makers, ${totalSkills} skills (captured ${today})`)
 }

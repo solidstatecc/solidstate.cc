@@ -1,3 +1,8 @@
+/** True when the listing's count comes from ClawHub, not skills.sh. */
+export function isClawhubSource(source?: string): boolean {
+  return Boolean(source?.startsWith("clawhub:"))
+}
+
 /** Format an install count like skills.sh: 1700000 -> "1.7M", 24800 -> "24.8K". */
 export function formatInstalls(n: number): string {
   if (n >= 1_000_000) {
