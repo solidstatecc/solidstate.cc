@@ -46,6 +46,20 @@ typography:
     fontSize: "12px"
     fontWeight: 600
     letterSpacing: "0.08em"
+  button:
+    fontFamily: "JetBrains Mono, monospace"
+    fontSize: "13px"
+    fontWeight: 400
+    letterSpacing: "0.08em"
+  input:
+    fontFamily: "JetBrains Mono, monospace"
+    fontSize: "13px"
+    fontWeight: 400
+  chip:
+    fontFamily: "JetBrains Mono, monospace"
+    fontSize: "12px"
+    fontWeight: 500
+    letterSpacing: "0.03em"
 rounded:
   none: "0px"
   sm: "4px"
@@ -60,7 +74,7 @@ components:
   button-primary:
     backgroundColor: "{colors.ink}"
     textColor: "{colors.field}"
-    typography: "{typography.label}"
+    typography: "{typography.button}"
     rounded: "{rounded.none}"
     padding: "16px 28px"
   button-nav:
@@ -78,7 +92,7 @@ components:
   input:
     backgroundColor: "{colors.field}"
     textColor: "{colors.ink}"
-    typography: "{typography.body}"
+    typography: "{typography.input}"
     rounded: "{rounded.none}"
     padding: "11px 12px"
   card:
@@ -89,7 +103,7 @@ components:
   chip:
     backgroundColor: "{colors.field}"
     textColor: "{colors.ink}"
-    typography: "{typography.label}"
+    typography: "{typography.chip}"
     rounded: "{rounded.sm}"
     padding: "6px 12px"
 ---
@@ -148,7 +162,10 @@ Mono carries the catalog: names, counts, commands, nav. Inter carries reading co
 - **Headline** (700, 40px, -0.02em): inner-page titles such as thanks and kit pages.
 - **Title** (700, 13px, -0.01em): skill card names.
 - **Body** (400, 13px, 1.6): descriptions. Keep measure readable; skill detail copy stays in a narrow column.
-- **Label** (600, 12px, 0.08em, uppercase): nav, form labels, buttons, kickers that already exist as catalog chrome.
+- **Label** (600, 12px, 0.08em, uppercase): nav, form labels, kickers that already exist as catalog chrome.
+- **Button** (400, 13px, 0.08em): kit buy buttons. Nav submit and subscribe stay 12px.
+- **Input** (400, 13px): subscribe and submit fields, JetBrains Mono.
+- **Chip** (500, 12px, 0.03em): submit platform toggles, title case.
 
 Labels never drop below 12px.
 
@@ -186,7 +203,7 @@ Corners are square. Cards, nav, subscribe fields, and primary buttons use 0 radi
 Filled ink on the field. JetBrains Mono, uppercase, tracked. Primary buy buttons pad 16px 28px at 13px. Nav submit pads 8px 14px at 12px. Subscribe pads 11px 18px. Hover on text links drops opacity to 0.7. Focus is a 2px ink outline with 2px offset. Busy state uses wait cursor and 0.7 opacity.
 
 ### Chips
-Platform chips are compact mono labels. Submit platform toggles use 6px 12px padding, 4px radius, hairline border, and an ink border when selected.
+Platform chips are compact mono labels in title case, 12px, weight 500, 0.03em tracking. Submit platform toggles use 6px 12px padding, 4px radius, hairline border, and an ink border when selected.
 
 ### Cards / Containers
 Skill cards are 28px padded blocks with a 1px hairline. Hover sets the border to ink. Homepage cards and rows hover to `--bg-2`. No shadow, no radius.
