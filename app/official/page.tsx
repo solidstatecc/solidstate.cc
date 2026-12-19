@@ -109,7 +109,7 @@ export default function OfficialPage() {
                     {m.owner}
                   </div>
                   <div style={{ fontFamily: mono, fontSize: "12px", color: "var(--muted-dim)", marginTop: "3px" }}>
-                    {m.repos} {m.repos === 1 ? "repo" : "repos"} · {m.skills} skills
+                    {m.repos} {m.repos === 1 ? "repo" : "repos"} · {m.skills} {m.skills === 1 ? "skill" : "skills"}
                   </div>
                   {extra?.product && (
                     <a

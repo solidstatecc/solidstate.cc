@@ -557,6 +557,13 @@ export const officialMakers: OfficialMaker[] = [
     "url": "https://www.skills.sh/elevenlabs"
   },
   {
+    "owner": "livekit",
+    "repos": 1,
+    "skills": 12,
+    "avatar": "https://github.com/livekit.png?size=80",
+    "url": "https://www.skills.sh/livekit/agent-skills"
+  },
+  {
     "owner": "browser-use",
     "repos": 5,
     "skills": 11,
@@ -697,15 +704,36 @@ export const officialMakers: OfficialMaker[] = [
     "url": "https://www.skills.sh/tinybirdco"
   },
   {
+    "owner": "projectopensea",
+    "repos": 1,
+    "skills": 3,
+    "avatar": "https://github.com/projectopensea.png?size=80",
+    "url": "https://www.skills.sh/projectopensea/opensea-skill"
+  },
+  {
     "owner": "sveltejs",
     "repos": 2,
     "skills": 3,
     "avatar": "https://github.com/sveltejs.png?size=80",
     "url": "https://www.skills.sh/sveltejs"
+  },
+  {
+    "owner": "modal-labs",
+    "repos": 1,
+    "skills": 1,
+    "avatar": "https://github.com/modal-labs.png?size=80",
+    "url": "https://www.skills.sh/modal-labs/modal-client"
+  },
+  {
+    "owner": "whopio",
+    "repos": 1,
+    "skills": 1,
+    "avatar": "https://github.com/whopio.png?size=80",
+    "url": "https://www.skills.sh/whopio/whop-payments-network-skill"
   }
 ]
 
 export const OFFICIAL_STATS = {
-  makers: 99,
-  totalSkills: 6946,
+  makers: 103,
+  totalSkills: 6963,
 }

@@ -1,6 +1,6 @@
 ---
 title: "Install a skill"
-description: "Install any Solid State skill on Claude Code, Hermes, OpenClaw, Codex, Cursor, OpenCode, or Cline, or run it over the Claude API. One folder, one SKILL.md."
+description: "Install any Solid State skill on a spec-compliant agent runtime, or run it over the Claude API. One folder, one SKILL.md."
 ---
 
 Using an agent? Paste this and walk away:
@@ -102,16 +102,16 @@ Install from the ClawHub registry. Solid State publishes under the `solidstate` 
 npx clawhub install solidstate/<skill-name>
 ```
 
-Or place the folder in your OpenClaw skills directory.
+ClawHub installs land in the workspace `skills/` directory. `--global` installs to `~/.openclaw/skills`. OpenClaw also loads `<workspace>/.agents/skills` and `~/.agents/skills`.
 
 ## Codex
 
 ```bash
-mkdir -p .codex/skills
-cp -r ./my-skill .codex/skills/
+mkdir -p .agents/skills
+cp -r ./my-skill .agents/skills/
 ```
 
-Same spec, same layout.
+Codex scans `.agents/skills` from the current directory up to the repository root, and `~/.agents/skills` for user skills.
 
 ## OpenCode
 
@@ -126,9 +126,44 @@ cp -r ./my-skill .opencode/skills/
 
 Global: `~/.config/opencode/skills/`. It also reads `.agents/skills/`. No conversion, no config.
 
-## Cursor, Cline
+## Cursor
 
-Both consume the Agent Skills spec. Place the skill folder in the runtime's skills directory and it loads on match. Check each tool's docs for the current path. These move fast.
+```bash
+mkdir -p .cursor/skills
+cp -r ./my-skill .cursor/skills/
+```
+
+Cursor also loads `.agents/skills/`, `~/.cursor/skills/`, and `~/.agents/skills/`.
+
+## Cline
+
+```bash
+mkdir -p .cline/skills
+cp -r ./my-skill .cline/skills/
+```
+
+Global: `~/.cline/skills/`. Cline also reads `.clinerules/skills/` and `.claude/skills/`.
+
+## More runtimes
+
+These also load a folder with `SKILL.md` at its root:
+
+| Runtime | Project | User |
+| --- | --- | --- |
+| Gemini CLI | `.gemini/skills/` or `.agents/skills/` | `~/.gemini/skills/` or `~/.agents/skills/` |
+| GitHub Copilot | `.github/skills/`, `.claude/skills/`, or `.agents/skills/` | `~/.copilot/skills/` or `~/.agents/skills/` |
+| Goose | `.agents/skills/` | `~/.agents/skills/` |
+| Amp | `.agents/skills/` | `~/.config/agents/skills/` |
+| Kiro | `.kiro/skills/` | `~/.kiro/skills/` |
+| Droid | `.factory/skills/` | `~/.factory/skills/` |
+| Devin | `.agents/skills/` | Customize page, or plugin skills |
+| OpenHands | `.agents/skills/` | `~/.agents/skills/` |
+| Junie | `.junie/skills/` | `~/.junie/skills/` |
+| Warp | `.agents/skills/` | `~/.agents/skills/` |
+| Pi | `.pi/skills/` | `~/.pi/agent/skills/` |
+| Antigravity | `.agents/skills/` | `~/.agents/skills/` or `~/.gemini/config/skills/` |
+
+The [agent directory](https://solidstate.cc/agents) has the install notes for each runtime.
 
 ## Everything else
 

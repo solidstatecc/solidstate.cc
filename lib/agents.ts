@@ -114,10 +114,12 @@ export const agents: AgentRuntime[] = [
     description:
       "Open-source, cross-platform personal AI assistant. macOS, Linux, Windows. Extensible through skills and tools, with ClawHub as its public skill registry.",
     skillInstall:
-      "Install from the ClawHub registry, or place a skill folder in your OpenClaw skills directory. Solid State publishes its originals to ClawHub under the solidstate owner.",
+      "Install from ClawHub with `openclaw skills`, or place a skill folder in the workspace `skills/` directory. `--global` installs to ~/.openclaw/skills. OpenClaw also loads `<workspace>/.agents/skills` and ~/.agents/skills. Solid State publishes its originals to ClawHub under the solidstate owner.",
+    skillsDir: "skills/ · .agents/skills/ · ~/.openclaw/skills/",
     catalogPlatform: "openclaw",
     specCompliant: true,
     siteUrl: "https://clawhub.ai",
+    docsUrl: "https://docs.openclaw.ai/tools/skills",
     openSource: true,
   },
   {
@@ -143,10 +145,12 @@ export const agents: AgentRuntime[] = [
     description:
       "Google's Gemini-powered agent development platform. Spawns parallel agents that browse, type, and verify their own work through artifacts.",
     skillInstall:
-      "Skills follow the Agent Skills spec layout. Check upstream docs for the current skills directory, the platform iterates fast and paths move.",
+      "Drop a skill folder into <workspace>/.agents/skills/. Global skills load from ~/.gemini/config/skills/ and ~/.agents/skills/. Antigravity still reads the older .agent/skills path for compatibility.",
+    skillsDir: ".agents/skills/ · ~/.agents/skills/ · ~/.gemini/config/skills/",
     catalogPlatform: "antigravity",
     specCompliant: true,
     siteUrl: "https://antigravity.google",
+    docsUrl: "https://antigravity.google/docs/skills",
     openSource: false,
   },
   {
@@ -158,11 +162,12 @@ export const agents: AgentRuntime[] = [
     description:
       "OpenAI's open-source coding CLI. Runs locally with sandboxed file and shell access, with bindings for VS Code, Cursor, and Windsurf.",
     skillInstall:
-      "Codex reads skills from .codex/skills/ in a project. Same spec, same layout: folder plus SKILL.md.",
-    skillsDir: ".codex/skills/",
+      "Codex scans .agents/skills from the current directory up to the repository root, and ~/.agents/skills for user skills. Same spec, same layout: folder plus SKILL.md.",
+    skillsDir: ".agents/skills/ · ~/.agents/skills/",
     catalogPlatform: "codex",
     specCompliant: true,
     repoUrl: "https://github.com/openai/codex",
+    docsUrl: "https://learn.chatgpt.com/docs/build-skills",
     openSource: true,
   },
   {
@@ -174,11 +179,12 @@ export const agents: AgentRuntime[] = [
     description:
       "AI-native code editor. Multi-file agent edits, tab autocomplete, background agents, codebase indexing.",
     skillInstall:
-      "Cursor consumes agent instructions through its rules system and is among the clients adopting the Agent Skills spec. Check upstream docs for current skill support before relying on it.",
+      "Cursor loads project skills from .agents/skills/ and .cursor/skills/, and user skills from ~/.agents/skills/ and ~/.cursor/skills/. For compatibility it also reads .claude/skills/ and .codex/skills/.",
+    skillsDir: ".agents/skills/ · .cursor/skills/ · ~/.agents/skills/ · ~/.cursor/skills/",
     catalogPlatform: "cursor",
     specCompliant: true,
     siteUrl: "https://cursor.com",
-    docsUrl: "https://cursor.com/docs",
+    docsUrl: "https://cursor.com/docs/context/skills",
     openSource: false,
   },
   {
@@ -190,10 +196,12 @@ export const agents: AgentRuntime[] = [
     description:
       "Open-source coding agent that runs across terminal, editor, and desktop. Provider-agnostic, works with hosted models and local ones (Ollama included).",
     skillInstall:
-      "Skills follow the Agent Skills spec layout. Check upstream docs for the current skills directory.",
+      "Put a skill folder in .opencode/skills/ for the project, or ~/.config/opencode/skills/ for the user. OpenCode also reads .agents/skills and .claude/skills for compatibility.",
+    skillsDir: ".opencode/skills/ · ~/.config/opencode/skills/",
     catalogPlatform: "opencode",
     specCompliant: true,
     repoUrl: "https://github.com/sst/opencode",
+    docsUrl: "https://opencode.ai/docs/skills/",
     openSource: true,
   },
   {
@@ -205,11 +213,205 @@ export const agents: AgentRuntime[] = [
     description:
       "Open-source coding agent for VS Code, JetBrains, and Cursor. Plan/Act workflow, checkpoints, built-in MCP support and an MCP marketplace.",
     skillInstall:
-      "Skills follow the Agent Skills spec layout. Check upstream docs for the current skills directory.",
+      "Project skills live in .cline/skills/ (recommended), .clinerules/skills/, or .claude/skills/. Global skills live in ~/.cline/skills/.",
+    skillsDir: ".cline/skills/ · ~/.cline/skills/",
     catalogPlatform: "cline",
     specCompliant: true,
     repoUrl: "https://github.com/cline/cline",
     siteUrl: "https://cline.bot",
+    docsUrl: "https://docs.cline.bot/customization/skills",
+    openSource: true,
+  },
+  {
+    id: "gemini-cli",
+    slug: "gemini-cli",
+    name: "Gemini CLI",
+    vendor: "Google",
+    surfaces: ["terminal"],
+    description:
+      "Google's open-source terminal agent for Gemini. Skills are on-demand folders with a SKILL.md, separate from GEMINI.md workspace context.",
+    skillInstall:
+      "Workspace skills live in .gemini/skills/ or the .agents/skills/ alias. User skills live in ~/.gemini/skills/ or ~/.agents/skills/. Install from a Git repo with `gemini skills install`.",
+    skillsDir: ".gemini/skills/ · .agents/skills/ · ~/.gemini/skills/",
+    catalogPlatform: "gemini",
+    specCompliant: true,
+    siteUrl: "https://geminicli.com",
+    repoUrl: "https://github.com/google-gemini/gemini-cli",
+    docsUrl: "https://geminicli.com/docs/cli/skills/",
+    openSource: true,
+  },
+  {
+    id: "copilot",
+    slug: "copilot",
+    name: "GitHub Copilot",
+    vendor: "GitHub",
+    surfaces: ["ide", "extension", "terminal", "cloud"],
+    description:
+      "GitHub's coding agent across the Copilot app, Copilot CLI, cloud agent, and agent mode in VS Code, Visual Studio, and JetBrains.",
+    skillInstall:
+      "Project skills live in .github/skills/, .claude/skills/, or .agents/skills/. Personal skills live in ~/.copilot/skills/ or ~/.agents/skills/. GitHub CLI can install from a repo with `gh skill`.",
+    skillsDir: ".github/skills/ · .agents/skills/ · ~/.copilot/skills/",
+    catalogPlatform: "copilot",
+    specCompliant: true,
+    siteUrl: "https://github.com/features/copilot",
+    docsUrl: "https://docs.github.com/en/copilot/concepts/customizations/agent-skills",
+    openSource: false,
+  },
+  {
+    id: "goose",
+    slug: "goose",
+    name: "Goose",
+    vendor: "AAIF",
+    surfaces: ["terminal", "desktop"],
+    description:
+      "Open-source AI agent from the Agentic AI Foundation. Runs locally, loads skills through a built-in Skills extension, and stays compatible with Claude skill folders.",
+    skillInstall:
+      "Recommended paths are ~/.agents/skills/ for global skills and .agents/skills/ for the project. Goose also discovers .goose/skills/ and Claude skill directories.",
+    skillsDir: ".agents/skills/ · ~/.agents/skills/",
+    catalogPlatform: "goose",
+    specCompliant: true,
+    siteUrl: "https://goose-docs.ai",
+    repoUrl: "https://github.com/aaif-goose/goose",
+    docsUrl: "https://goose-docs.ai/docs/guides/context-engineering/using-skills/",
+    openSource: true,
+  },
+  {
+    id: "amp",
+    slug: "amp",
+    name: "Amp",
+    vendor: "Amp",
+    surfaces: ["terminal", "ide"],
+    description:
+      "Amp's coding agent. Project skills sit with the repo, personal skills stay on the machine, and workspace skills can be published for a team.",
+    skillInstall:
+      "Project skills save under .agents/skills/. Personal installs with `amp skill add --global` go to ~/.config/agents/skills/. Amp also reads ~/.agents/skills/, ~/.config/amp/skills/, and Claude skill directories.",
+    skillsDir: ".agents/skills/ · ~/.config/agents/skills/",
+    catalogPlatform: "amp",
+    specCompliant: true,
+    siteUrl: "https://ampcode.com",
+    docsUrl: "https://ampcode.com/docs/customize/skills",
+    openSource: false,
+  },
+  {
+    id: "kiro",
+    slug: "kiro",
+    name: "Kiro",
+    vendor: "Kiro",
+    surfaces: ["ide", "terminal", "cloud"],
+    description:
+      "Kiro's agent across IDE, CLI, web, and mobile. Skills follow the Agent Skills standard and sit beside Kiro steering and powers.",
+    skillInstall:
+      "Workspace skills live in .kiro/skills/. Global skills live in ~/.kiro/skills/. Kiro CLI 3.7.1 and later also loads .agents/skills/ and ~/.agents/skills/.",
+    skillsDir: ".kiro/skills/ · ~/.kiro/skills/",
+    catalogPlatform: "kiro",
+    specCompliant: true,
+    siteUrl: "https://kiro.dev",
+    docsUrl: "https://kiro.dev/docs/skills/",
+    openSource: false,
+  },
+  {
+    id: "droid",
+    slug: "droid",
+    name: "Droid",
+    vendor: "Factory",
+    surfaces: ["terminal", "desktop", "cloud"],
+    description:
+      "Factory's coding agent. Skills are SKILL.md workflows Droid can discover, invoke, and share across projects.",
+    skillInstall:
+      "Project skills live in .factory/skills/. Personal skills live in ~/.factory/skills/. Droid also reads .agents/skills and ~/.agents/skills.",
+    skillsDir: ".factory/skills/ · ~/.factory/skills/",
+    catalogPlatform: "droid",
+    specCompliant: true,
+    siteUrl: "https://factory.ai",
+    docsUrl: "https://docs.factory.com/harness/skills",
+    openSource: false,
+  },
+  {
+    id: "devin",
+    slug: "devin",
+    name: "Devin",
+    vendor: "Cognition",
+    surfaces: ["cloud", "desktop"],
+    description:
+      "Cognition's software agent. Skills are SKILL.md procedures committed to a repo or written on the Customize page.",
+    skillInstall:
+      "Place skill files at .agents/skills/<skill-name>/SKILL.md. Devin also scans .devin/skills/, .github/skills/, .claude/skills/, and other compatible skill directories in connected repos.",
+    skillsDir: ".agents/skills/ · .devin/skills/",
+    catalogPlatform: "devin",
+    specCompliant: true,
+    siteUrl: "https://devin.ai",
+    docsUrl: "https://docs.devin.ai/product-guides/skills",
+    openSource: false,
+  },
+  {
+    id: "openhands",
+    slug: "openhands",
+    name: "OpenHands",
+    vendor: "OpenHands",
+    surfaces: ["terminal", "cloud"],
+    description:
+      "Open-source coding agent with a local runtime and OpenHands Cloud. Skills follow the Agent Skills spec, with optional keyword and path triggers.",
+    skillInstall:
+      "Recommended paths are <project>/.agents/skills/ and ~/.agents/skills/. Legacy .openhands/skills/ and .openhands/microagents/ still load.",
+    skillsDir: ".agents/skills/ · ~/.agents/skills/",
+    catalogPlatform: "openhands",
+    specCompliant: true,
+    siteUrl: "https://openhands.dev",
+    repoUrl: "https://github.com/OpenHands/OpenHands",
+    docsUrl: "https://docs.openhands.dev/overview/skills",
+    openSource: true,
+  },
+  {
+    id: "junie",
+    slug: "junie",
+    name: "Junie",
+    vendor: "JetBrains",
+    surfaces: ["ide", "terminal"],
+    description:
+      "JetBrains' coding agent for Junie CLI, JetBrains Air, and JetBrains IDEs. Skills are folders Junie loads when the task matches.",
+    skillInstall:
+      "Project skills live in .junie/skills/. User skills live in ~/.junie/skills/. Junie CLI also loads .agents/skills/ in a trusted project and ~/.agents/skills/.",
+    skillsDir: ".junie/skills/ · ~/.junie/skills/",
+    catalogPlatform: "junie",
+    specCompliant: true,
+    siteUrl: "https://junie.jetbrains.com",
+    docsUrl: "https://junie.jetbrains.com/docs/agent-skills.html",
+    openSource: false,
+  },
+  {
+    id: "warp",
+    slug: "warp",
+    name: "Warp",
+    vendor: "Warp",
+    surfaces: ["terminal", "desktop", "cloud"],
+    description:
+      "Warp's agentic development environment. Skills are reusable SKILL.md instructions for local and cloud agents.",
+    skillInstall:
+      "Recommended project path is .agents/skills/. Global skills use the same directory names under the home folder, such as ~/.agents/skills/ or ~/.warp/skills/.",
+    skillsDir: ".agents/skills/ · ~/.agents/skills/",
+    catalogPlatform: "warp",
+    specCompliant: true,
+    siteUrl: "https://www.warp.dev",
+    repoUrl: "https://github.com/warpdotdev/warp",
+    docsUrl: "https://docs.warp.dev/agents/capabilities/skills/",
+    openSource: true,
+  },
+  {
+    id: "pi",
+    slug: "pi",
+    name: "Pi",
+    vendor: "Pi",
+    surfaces: ["terminal"],
+    description:
+      "Pi's open-source coding agent. Skills advertise by name and description, then load full instructions when the task calls for them.",
+    skillInstall:
+      "Project skills live in .pi/skills/. User skills live in the agent directory, ~/.pi/agent/skills/ by default. Pi also loads .agents/skills/ and ~/.agents/skills/.",
+    skillsDir: ".pi/skills/ · ~/.pi/agent/skills/",
+    catalogPlatform: "pi",
+    specCompliant: true,
+    siteUrl: "https://pi.dev",
+    repoUrl: "https://github.com/earendil-works/pi",
+    docsUrl: "https://docs.pi.dev/latest/skills",
     openSource: true,
   },
 ]

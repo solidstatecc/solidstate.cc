@@ -1189,7 +1189,7 @@ export const CATEGORIES = Array.from(
 ).sort()
 
 /**
- * The 10 agent runtimes from lib/agents.ts, in directory order.
+ * The agent runtimes from lib/agents.ts, in directory order.
  * "generic" is intentionally not listed here. It's a skill tag meaning
  * "any spec-compliant runtime", and generic skills match every platform filter.
  */
@@ -1204,6 +1204,17 @@ export const PLATFORMS = [
   "cursor",
   "opencode",
   "cline",
+  "gemini",
+  "copilot",
+  "goose",
+  "amp",
+  "kiro",
+  "droid",
+  "devin",
+  "openhands",
+  "junie",
+  "warp",
+  "pi",
 ] as const
 
 /**
