@@ -1,6 +1,6 @@
 import type { Metadata } from "next"
 import Link from "next/link"
-import { BuyButton } from "./BuyButton"
+import { BuyButton } from "@/components/BuyButton"
 import { JsonLd } from "@/components/JsonLd"
 import { productJsonLd } from "@/lib/seo"
 
@@ -127,7 +127,7 @@ Gap: artifact exists, never audited.
         </pre>
 
         <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "20px", marginBottom: "8px" }}>
-          <BuyButton label="Get the kit: $99" />
+          <BuyButton sku="ship-kit" label="Get the kit: $99" />
           <span style={{ fontFamily: mono, fontSize: "12px", color: "var(--ink-4)" }}>
             once · updates through v1.x · zip → unzip → shipping
           </span>
@@ -269,7 +269,7 @@ Gap: artifact exists, never audited.
             <div style={{ fontFamily: mono, fontSize: "12px", color: "var(--ink-4)", marginBottom: "24px" }}>
               once · updates through v1.x · no subscription
             </div>
-            <BuyButton label="Get the kit" />
+            <BuyButton sku="ship-kit" label="Get the kit" />
             <div style={{ fontFamily: mono, fontSize: "12px", color: "var(--ink-4)", marginTop: "16px" }}>
               Stripe checkout → instant zip download. One purchase, one operator,{" "}
               <Link href="/ship-kit/license" style={{ color: "var(--ink-6)" }}>

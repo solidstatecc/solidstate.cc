@@ -1,10 +1,6 @@
 import type { Metadata } from "next"
+import NoIndexLayout, { noIndexMetadata } from "@/components/NoIndexLayout"
 
-// Post-purchase page. Transactional, no search value.
-export const metadata: Metadata = {
-  robots: { index: false, follow: false },
-}
+export const metadata: Metadata = noIndexMetadata
 
-export default function ShipKitThanksLayout({ children }: { children: React.ReactNode }) {
-  return children
-}
+export default NoIndexLayout

@@ -1,6 +1,6 @@
 import type { Metadata } from "next"
 import Link from "next/link"
-import { BuyButton } from "./BuyButton"
+import { BuyButton } from "@/components/BuyButton"
 import { JsonLd } from "@/components/JsonLd"
 import { productJsonLd } from "@/lib/seo"
 
@@ -180,7 +180,7 @@ Saved → visibility-verdict-2026-06-11.md`}
         </pre>
 
         <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "20px", marginBottom: "8px" }}>
-          <BuyButton label="Get AI SEO Kit: $149" />
+          <BuyButton sku="ai-seo-kit" label="Get AI SEO Kit: $149" />
           <span style={{ fontFamily: mono, fontSize: "12px", color: "var(--ink-4)" }}>
             once · updates through v1.x · zip → unzip → run
           </span>
@@ -338,7 +338,7 @@ Saved → visibility-verdict-2026-06-11.md`}
             <div style={{ fontFamily: mono, fontSize: "12px", color: "var(--ink-4)", marginBottom: "24px" }}>
               once · updates through v1.x · no subscription
             </div>
-            <BuyButton label="Get AI SEO Kit" />
+            <BuyButton sku="ai-seo-kit" label="Get AI SEO Kit" />
             <div style={{ fontFamily: mono, fontSize: "12px", color: "var(--ink-4)", marginTop: "16px" }}>
               Stripe checkout → instant zip download. Nine skills, the eval fixtures, README, CASE-STUDY.
               Same honest terms as{" "}

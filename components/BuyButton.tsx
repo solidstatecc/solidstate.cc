@@ -1,16 +1,16 @@
 "use client"
 
 import { useState } from "react"
-import { AI_SEO_KIT_PAYMENT_LINK } from "@/lib/stripe"
+import { FABLE_READY_PAYMENT_LINK, SHIP_KIT_PAYMENT_LINK, type ZipSku } from "@/lib/stripe"
 
 const mono = "var(--font-jetbrains-mono), monospace"
 
-/**
- * Buys via /api/checkout (USD-only). Falls back to the hosted payment link
- * if the API rail errors and a link is configured.
- * If neither works, shows a manual contact fallback, no dead ends.
- */
-export function BuyButton({ label }: { label: string }) {
+const PAYMENT_LINK: Partial<Record<ZipSku, string>> = {
+  "ship-kit": SHIP_KIT_PAYMENT_LINK,
+  "fable-ready": FABLE_READY_PAYMENT_LINK,
+}
+
+export function BuyButton({ sku, label }: { sku: ZipSku; label: string }) {
   const [busy, setBusy] = useState(false)
   const [failed, setFailed] = useState(false)
 
@@ -21,7 +21,7 @@ export function BuyButton({ label }: { label: string }) {
       const res = await fetch("/api/checkout", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ sku: "ai-seo-kit" }),
+        body: JSON.stringify({ sku }),
       })
       const data = (await res.json()) as { url?: string }
       if (data.url) {
@@ -30,8 +30,9 @@ export function BuyButton({ label }: { label: string }) {
       }
       throw new Error("no checkout url")
     } catch {
-      if (AI_SEO_KIT_PAYMENT_LINK) {
-        window.location.assign(AI_SEO_KIT_PAYMENT_LINK)
+      const fallback = PAYMENT_LINK[sku]
+      if (fallback) {
+        window.location.assign(fallback)
       } else {
         setFailed(true)
         setBusy(false)
