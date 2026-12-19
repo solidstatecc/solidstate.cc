@@ -1,11 +1,19 @@
 import type { Metadata } from "next"
+import { Suspense } from "react"
 import { JetBrains_Mono, Inter } from "next/font/google"
 import "./globals.css"
 import { Nav } from "@/components/Nav"
 import { Footer } from "@/components/Footer"
 import { Analytics } from "@vercel/analytics/next"
+import { GoogleAnalytics } from "@next/third-parties/google"
+import { GoogleAnalyticsPageViews } from "@/components/GoogleAnalyticsPageViews"
 import { JsonLd } from "@/components/JsonLd"
 import { orgJsonLd, websiteJsonLd } from "@/lib/seo"
+
+// Public GA4 measurement ID. Override with NEXT_PUBLIC_GA_MEASUREMENT_ID if needed.
+// Fallback keeps production collecting immediately after merge without extra env setup.
+const gaMeasurementId =
+  process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID ?? "G-KD0X9TF78H"
 
 const jetbrainsMono = JetBrains_Mono({
   variable: "--font-jetbrains-mono",
@@ -76,7 +84,11 @@ export default function RootLayout({
         <main id="main" className="flex-1">{children}</main>
         <Footer />
         <Analytics />
+        <Suspense fallback={null}>
+          <GoogleAnalyticsPageViews gaId={gaMeasurementId} />
+        </Suspense>
       </body>
+      <GoogleAnalytics gaId={gaMeasurementId} />
     </html>
   )
 }
