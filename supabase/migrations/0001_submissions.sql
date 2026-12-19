@@ -1,4 +1,4 @@
--- Solid State — submissions table
+-- Solid State: submissions table
 -- Run this once in the Supabase SQL editor for the project.
 -- After running, the public submit form can write rows; only the
 -- service_role (Supabase dashboard / admin scripts) can read or modify.
@@ -43,7 +43,7 @@ create index if not exists submissions_status_created_idx
 create index if not exists submissions_email_idx
   on public.submissions (submitter_email);
 
--- RLS — anyone can submit, no one (other than service_role) can read.
+-- RLS: anyone can submit, no one (other than service_role) can read.
 alter table public.submissions enable row level security;
 
 drop policy if exists "Anyone can submit" on public.submissions;

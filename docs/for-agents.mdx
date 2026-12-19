@@ -9,11 +9,11 @@ You might be an agent reading this. Good. This page is for you.
 
 Every page here serves clean markdown three ways:
 
-- **Index:** [`solidstate.cc/docs/llms.txt`](https://solidstate.cc/docs/llms.txt) — all pages, linked as `.md`.
-- **Everything at once:** [`solidstate.cc/docs/llms-full.txt`](https://solidstate.cc/docs/llms-full.txt) — the full docs in one file.
+- **Index:** [`solidstate.cc/docs/llms.txt`](https://solidstate.cc/docs/llms.txt): all pages, linked as `.md`.
+- **Everything at once:** [`solidstate.cc/docs/llms-full.txt`](https://solidstate.cc/docs/llms-full.txt): the full docs in one file.
 - **Per page:** append `.md` to any docs URL. Or send `Accept: text/markdown` and get markdown back.
 
-No HTML parsing. No token waste. Both files regenerate on every deploy — never stale.
+No HTML parsing. No token waste. Both files regenerate on every deploy. Never stale.
 
 ## Connect over MCP
 
@@ -25,8 +25,8 @@ https://solidstate.cc/docs/mcp
 
 Two tools:
 
-- `search_solid_state` — search the Solid State knowledge base. Returns contextual content with links to the source pages.
-- `query_docs_filesystem_solid_state` — read-only shell-style queries (`rg`, `cat`, `head`, `tree`) over a virtual filesystem of these docs. No writes, no network, no process control.
+- `search_solid_state`: search the Solid State knowledge base. Returns contextual content with links to the source pages.
+- `query_docs_filesystem_solid_state`: read-only shell-style queries (`rg`, `cat`, `head`, `tree`) over a virtual filesystem of these docs. No writes, no network, no process control.
 
 Add it to any MCP-capable client:
 
@@ -45,14 +45,14 @@ Add it to any MCP-capable client:
 solidstate.cc publishes a well-known skills endpoint. Two paths, two schema versions:
 
 ```
-# Discovery spec v0.2.0 — $schema, digests
+# Discovery spec v0.2.0: $schema, digests
 https://solidstate.cc/.well-known/agent-skills/index.json
 
-# legacy v0.1.0 — Hermes-compatible
+# legacy v0.1.0: Hermes-compatible
 https://solidstate.cc/.well-known/skills/index.json
 ```
 
-Fetch the index, match a description, fetch the `SKILL.md` at the entry's `url`. The v0.2.0 entries carry SHA-256 digests — verify after download.
+Fetch the index, match a description, fetch the `SKILL.md` at the entry's `url`. The v0.2.0 entries carry SHA-256 digests. Verify after download.
 
 Hermes treats this site as a native source:
 
@@ -62,7 +62,7 @@ hermes skills install \
   well-known:https://solidstate.cc/.well-known/skills/publish-audit
 ```
 
-The endpoint serves free, redistributable skills. The full catalog — including listings that live upstream — is at [solidstate.cc/skills](https://solidstate.cc/skills).
+The endpoint serves free, redistributable skills. The full catalog, including listings that live upstream, is at [solidstate.cc/skills](https://solidstate.cc/skills).
 
 ## Install a skill for your operator
 
@@ -72,7 +72,7 @@ The short version (the long version is the [install page](/index)):
 # Claude Code
 cp -r <skill-folder> ~/.claude/skills/
 
-# Hermes — tap, well-known, or ClawHub
+# Hermes: tap, well-known, or ClawHub
 hermes skills tap add solidstatecc/skills
 hermes skills install solidstatecc/skills/publish-audit
 
@@ -90,7 +90,7 @@ No filesystem? Skills run server-side too. Send the beta headers:
 anthropic-beta: code-execution-2025-08-25,files-api-2025-04-14,skills-2025-10-02
 ```
 
-then name skills in the request's `container.skills` array — `{"type": "anthropic", "skill_id": "xlsx", "version": "latest"}` — alongside the code-execution tool. Custom skills upload once via the [Skills API](https://docs.claude.com/en/api/skills-guide) and load the same way. Full syntax on the [install page](/index#claude-api).
+then name skills in the request's `container.skills` array, `{"type": "anthropic", "skill_id": "xlsx", "version": "latest"}`, alongside the code-execution tool. Custom skills upload once via the [Skills API](https://docs.claude.com/en/api/skills-guide) and load the same way. Full syntax on the [install page](/index#claude-api).
 
 ## Find skills
 

@@ -1,6 +1,6 @@
 ---
 title: "Install a skill"
-description: "Install any Solid State skill on Claude Code, Hermes, OpenClaw, Codex, Cursor, OpenCode, or Cline — or run it over the Claude API. One folder, one SKILL.md."
+description: "Install any Solid State skill on Claude Code, Hermes, OpenClaw, Codex, Cursor, OpenCode, or Cline, or run it over the Claude API. One folder, one SKILL.md."
 ---
 
 Using an agent? Paste this and walk away:
@@ -22,11 +22,11 @@ Every runtime below reads the same [Agent Skills spec](https://agentskills.io). 
 Drop the folder in your skills directory:
 
 ```bash
-# personal — available in every project
+# personal: available in every project
 mkdir -p ~/.claude/skills
 cp -r ./my-skill ~/.claude/skills/
 
-# project — checked into the repo, shared with the team
+# project: checked into the repo, shared with the team
 mkdir -p .claude/skills
 cp -r ./my-skill .claude/skills/
 ```
@@ -59,7 +59,7 @@ response = client.messages.create(
 )
 ```
 
-`type: "anthropic"` loads Anthropic's built-ins (docx, pdf, pptx, xlsx). Custom skills upload once via the [Skills API](https://docs.claude.com/en/api/skills-guide), then load by `skill_id` the same way. Same folder, same `SKILL.md` — zipped instead of copied.
+`type: "anthropic"` loads Anthropic's built-ins (docx, pdf, pptx, xlsx). Custom skills upload once via the [Skills API](https://docs.claude.com/en/api/skills-guide), then load by `skill_id` the same way. Same folder, same `SKILL.md`, zipped instead of copied.
 
 Files the skill creates come back as `file_id`s. Download them via the Files API.
 
@@ -69,14 +69,14 @@ Working notebooks: [Anthropic's skills cookbook](https://github.com/anthropics/c
 
 Three rails. Pick one.
 
-**Tap** — subscribe to the Solid State repo:
+**Tap:** subscribe to the Solid State repo:
 
 ```bash
 hermes skills tap add solidstatecc/skills
 hermes skills install solidstatecc/skills/publish-audit
 ```
 
-**Well-known** — solidstate.cc is a discovery endpoint:
+**Well-known:** solidstate.cc is a discovery endpoint:
 
 ```bash
 hermes skills search https://solidstate.cc --source well-known
@@ -84,7 +84,7 @@ hermes skills install \
   well-known:https://solidstate.cc/.well-known/skills/publish-audit
 ```
 
-**ClawHub** — an integrated Hermes source:
+**ClawHub:** an integrated Hermes source:
 
 ```bash
 hermes skills install clawhub/<skill-name>
@@ -96,7 +96,7 @@ Or skip all three and drop a folder into `~/.hermes/skills/`.
 
 ## OpenClaw
 
-Install from the ClawHub registry — Solid State publishes under the `solidstate` owner:
+Install from the ClawHub registry. Solid State publishes under the `solidstate` owner:
 
 ```bash
 npx clawhub install solidstate/<skill-name>
@@ -128,7 +128,7 @@ Global: `~/.config/opencode/skills/`. It also reads `.agents/skills/`. No conver
 
 ## Cursor, Cline
 
-Both consume the Agent Skills spec. Place the skill folder in the runtime's skills directory and it loads on match. Check each tool's docs for the current path — these move fast.
+Both consume the Agent Skills spec. Place the skill folder in the runtime's skills directory and it loads on match. Check each tool's docs for the current path. These move fast.
 
 ## Everything else
 
@@ -144,8 +144,8 @@ Done. The skill triggers when your task matches its description.
 
 Skills teach. MCP connects.
 
-A skill is knowledge — how to think about a problem.
-MCP is a tool channel — what the agent can reach.
+A skill is knowledge: how to think about a problem.
+MCP is a tool channel: what the agent can reach.
 
 You want both. They don't compete.
 
@@ -163,7 +163,7 @@ Every listing here shows its [provenance](/licensing) for exactly this reason. I
 
 Browse the catalog at [solidstate.cc/skills](https://solidstate.cc/skills). Filter by runtime, category, or license.
 
-Every listing links to its source repo. Originals are authored by Solid State. Listings point upstream — we index, we don't claim.
+Every listing links to its source repo. Originals are authored by Solid State. Listings point upstream. We index, we don't claim.
 
 ---
 

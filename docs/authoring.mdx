@@ -5,16 +5,16 @@ description: "Write a SKILL.md that triggers reliably and runs anywhere. Spec co
 
 A skill teaches an agent a procedure. Once.
 
-The format is the [Agent Skills spec](https://agentskills.io/specification) — adopted by ~40 runtimes including Claude Code, Hermes, Codex, and Cursor. Write to the spec and your skill runs everywhere.
+The format is the [Agent Skills spec](https://agentskills.io/specification), adopted by ~40 runtimes including Claude Code, Hermes, Codex, and Cursor. Write to the spec and your skill runs everywhere.
 
 ## The anatomy
 
 ```
 my-skill/
-├── SKILL.md        # required — frontmatter + instructions
-├── scripts/        # optional — executable helpers
-├── references/     # optional — docs loaded on demand
-└── assets/         # optional — templates, examples
+├── SKILL.md        # required: frontmatter + instructions
+├── scripts/        # optional: executable helpers
+├── references/     # optional: docs loaded on demand
+└── assets/         # optional: templates, examples
 ```
 
 ## Frontmatter
@@ -50,7 +50,7 @@ So the description does all the triggering work. It needs:
 - **Concrete triggers.** Name the situations: "when the user uploads bank statements."
 - **Explicit boundaries.** "Not for scanned images." Negative triggers prevent false fires.
 
-One skill, one job. "SEO optimization for blog posts" — not "content marketing helper" (too broad), not "add meta descriptions" (too narrow).
+One skill, one job. Prefer "SEO optimization for blog posts" over "content marketing helper" (too broad) or "add meta descriptions" (too narrow).
 
 ## The body
 
@@ -58,7 +58,7 @@ Structure for scanning: overview → prerequisites → steps → examples → er
 
 Keep `SKILL.md` under 500 lines. Under 5,000 tokens is the recommendation.
 
-Need more? Use the menu approach: SKILL.md lists what's available, relative paths point to separate files. The agent reads only what the task needs. That's progressive disclosure — the spec's three load tiers (metadata → instructions → resources) exist so your skill costs nothing until it's used.
+Need more? Use the menu approach: SKILL.md lists what's available, relative paths point to separate files. The agent reads only what the task needs. That's progressive disclosure. The spec's three load tiers (metadata, instructions, resources) exist so your skill costs nothing until it's used.
 
 ## Test before you ship
 
