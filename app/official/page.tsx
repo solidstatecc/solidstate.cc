@@ -26,7 +26,6 @@ const TOTAL_SKILLS = OFFICIAL_STATS.totalSkills + OFFICIAL_EXTRAS_STATS.totalSki
 export default function OfficialPage() {
   return (
     <div style={{ backgroundColor: "var(--bg)", minHeight: "100vh" }}>
-      {/* Header */}
       <section
         style={{
           maxWidth: "1200px",
@@ -73,7 +72,6 @@ export default function OfficialPage() {
         </p>
       </section>
 
-      {/* Maker grid */}
       <section style={{ maxWidth: "1200px", margin: "0 auto", padding: "32px 24px 96px" }}>
         <div
           style={{

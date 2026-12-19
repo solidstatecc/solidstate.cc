@@ -88,7 +88,6 @@ export default async function SkillDetailPage({ params }: Props) {
           ]),
         ]}
       />
-      {/* Breadcrumb */}
       <div
         style={{
           borderBottom: "1px solid var(--bg)",
@@ -223,7 +222,6 @@ export default async function SkillDetailPage({ params }: Props) {
               {skill.description}
             </p>
 
-            {/* Platform badges */}
             <div style={{ display: "flex", flexWrap: "wrap", gap: "6px" }}>
               {skill.platforms.map((p) => (
                 <PlatformBadge key={p} platform={p} size="md" />
@@ -235,7 +233,6 @@ export default async function SkillDetailPage({ params }: Props) {
             under the header on phones. Desktop pins it to column 2
             spanning both rows (.ss-detail-aside in globals.css). */}
         <aside className="ss-detail-aside" style={{ position: "sticky", top: "72px" }}>
-          {/* Price card */}
           <div
             style={{
               backgroundColor: "var(--bg)",
@@ -297,7 +294,6 @@ export default async function SkillDetailPage({ params }: Props) {
             </div>
           </div>
 
-          {/* Metadata */}
           <div
             style={{
               backgroundColor: "var(--bg)",
@@ -385,7 +381,6 @@ export default async function SkillDetailPage({ params }: Props) {
               </div>
             )}
 
-            {/* Links */}
             <div style={{ marginTop: "12px", display: "flex", flexDirection: "column", gap: "6px" }}>
               {skill.repoUrl && (
                 <a
@@ -427,9 +422,7 @@ export default async function SkillDetailPage({ params }: Props) {
           </div>
         </aside>
 
-        {/* Main body */}
         <div>
-          {/* Install command */}
           <div
             style={{
               backgroundColor: "var(--bg)",
@@ -505,7 +498,6 @@ export default async function SkillDetailPage({ params }: Props) {
             </div>
           </div>
 
-          {/* Add to Grok -- consumer app install (flat .skill upload) */}
           {getGrokBundle(skill.slug) && (
             <div style={{ backgroundColor: "var(--bg)", border: "1px solid var(--bg)", borderRadius: "6px", padding: "16px 20px", marginBottom: "32px" }}>
               <div style={{ fontFamily: "var(--font-jetbrains-mono), monospace", fontSize: "12px", fontWeight: 600, color: "var(--fg)", letterSpacing: "0.08em", textTransform: "uppercase", marginBottom: "10px" }}>
@@ -523,7 +515,6 @@ export default async function SkillDetailPage({ params }: Props) {
             </div>
           )}
 
-          {/* Provenance / license honesty note (indexed third-party skills) */}
           {showProvenanceNote && (
             <div
               style={{
@@ -564,7 +555,6 @@ export default async function SkillDetailPage({ params }: Props) {
             </div>
           )}
 
-          {/* Long description */}
           <div
             style={{
               borderTop: "1px solid var(--bg)",
@@ -606,7 +596,6 @@ export default async function SkillDetailPage({ params }: Props) {
             />
           </div>
 
-          {/* Tags */}
           {skill.tags.length > 0 && (
             <div style={{ marginBottom: "32px" }}>
               <div
@@ -669,7 +658,6 @@ export default async function SkillDetailPage({ params }: Props) {
             </div>
           )}
 
-          {/* Related */}
           {related.length > 0 && (
             <div>
               <div

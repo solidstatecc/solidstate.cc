@@ -21,7 +21,6 @@ export default function GlossaryPage() {
 
   return (
     <div style={{ backgroundColor: "var(--bg)", minHeight: "100vh" }}>
-      {/* Header */}
       <section
         style={{
           maxWidth: "1200px",
@@ -73,7 +72,6 @@ export default function GlossaryPage() {
           Written for operators who use AI to ship work, not for the discourse.
         </p>
 
-        {/* Stats */}
         <div
           style={{
             display: "grid",
@@ -122,7 +120,6 @@ export default function GlossaryPage() {
         </div>
       </section>
 
-      {/* Levels view */}
       <section
         style={{
           maxWidth: "1200px",
@@ -223,7 +220,6 @@ export default function GlossaryPage() {
         })}
       </section>
 
-      {/* Alphabetical view */}
       <section
         id="alphabetical"
         style={{
@@ -245,7 +241,6 @@ export default function GlossaryPage() {
           Alphabetical
         </div>
 
-        {/* Letter index */}
         <div
           style={{
             display: "flex",
@@ -289,7 +284,6 @@ export default function GlossaryPage() {
           })}
         </div>
 
-        {/* Letter sections */}
         {Object.keys(byLetter)
           .sort()
           .map((letter) => (

@@ -150,9 +150,7 @@ export function SkillsBrowser({ skills, categories, platforms }: SkillsBrowserPr
         alignItems: "start",
       }}
     >
-      {/* Sidebar filters */}
       <aside style={{ position: "sticky", top: "72px" }}>
-        {/* Search */}
         <div style={{ marginBottom: "24px" }}>
           <label htmlFor="skills-search" style={labelStyle}>Search</label>
           <input
@@ -165,7 +163,6 @@ export function SkillsBrowser({ skills, categories, platforms }: SkillsBrowserPr
           />
         </div>
 
-        {/* Category */}
         <div style={{ marginBottom: "24px" }}>
           <label htmlFor="skills-category" style={labelStyle}>Category</label>
           <select
@@ -183,7 +180,6 @@ export function SkillsBrowser({ skills, categories, platforms }: SkillsBrowserPr
           </select>
         </div>
 
-        {/* Platform */}
         <div style={{ marginBottom: "24px" }}>
           <label htmlFor="skills-platform" style={labelStyle}>Platform</label>
           <select
@@ -201,7 +197,6 @@ export function SkillsBrowser({ skills, categories, platforms }: SkillsBrowserPr
           </select>
         </div>
 
-        {/* Price */}
         <div style={{ marginBottom: "24px" }}>
           <div id="skills-price-label" style={labelStyle}>Price</div>
           <div role="radiogroup" aria-labelledby="skills-price-label" style={{ display: "flex", flexDirection: "column", gap: "6px" }}>
@@ -236,7 +231,6 @@ export function SkillsBrowser({ skills, categories, platforms }: SkillsBrowserPr
           </div>
         </div>
 
-        {/* Verified */}
         <div style={{ marginBottom: "24px" }}>
           <label
             style={{
@@ -259,7 +253,6 @@ export function SkillsBrowser({ skills, categories, platforms }: SkillsBrowserPr
           </label>
         </div>
 
-        {/* Trending */}
         <div style={{ marginBottom: "24px" }}>
           <label
             style={{
@@ -282,7 +275,6 @@ export function SkillsBrowser({ skills, categories, platforms }: SkillsBrowserPr
           </label>
         </div>
 
-        {/* Clear */}
         {hasFilters && (
           <button
             onClick={clearFilters}
@@ -304,9 +296,7 @@ export function SkillsBrowser({ skills, categories, platforms }: SkillsBrowserPr
         )}
       </aside>
 
-      {/* Main grid */}
       <div>
-        {/* Sort + count row */}
         <div className="ss-skills-toolbar">
           <span
             style={{
@@ -325,7 +315,6 @@ export function SkillsBrowser({ skills, categories, platforms }: SkillsBrowserPr
             </span>
           </span>
           <div className="ss-skills-toolbar-controls">
-            {/* View toggle */}
             <div role="group" aria-label="View layout" style={{ display: "flex", border: "1px solid var(--border)", borderRadius: "4px", overflow: "hidden" }}>
               {(["grid", "leaderboard"] as const).map((v) => (
                 <button

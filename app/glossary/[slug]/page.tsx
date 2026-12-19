@@ -54,7 +54,6 @@ export default async function GlossaryTermPage({ params }: Props) {
           ]),
         ]}
       />
-      {/* Breadcrumb */}
       <div
         style={{
           borderBottom: "1px solid var(--border)",
@@ -93,7 +92,6 @@ export default async function GlossaryTermPage({ params }: Props) {
           alignItems: "start",
         }}
       >
-        {/* Main */}
         <article>
           <div
             style={{
@@ -154,7 +152,6 @@ export default async function GlossaryTermPage({ params }: Props) {
           )}
         </article>
 
-        {/* Sidebar: related */}
         <aside style={{ position: "sticky", top: "80px" }}>
           {related.length > 0 && (
             <div

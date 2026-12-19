@@ -147,7 +147,6 @@ export default function AccountPage() {
 
         {supabase && !ready && <p style={{ color: "var(--ink-4)", fontFamily: mono }}>Loading…</p>}
 
-        {/* Signed out */}
         {supabase && ready && !session && (
           <>
             <p style={{ fontSize: "15px", color: "var(--ink-7)", lineHeight: 1.6, maxWidth: "480px", marginBottom: "28px" }}>
@@ -183,7 +182,6 @@ export default function AccountPage() {
           </>
         )}
 
-        {/* Signed in */}
         {supabase && session && (
           <>
             <p style={{ fontFamily: mono, fontSize: "13px", color: "var(--ink-4)", marginBottom: "32px" }}>

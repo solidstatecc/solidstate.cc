@@ -14,7 +14,6 @@ const sans = "var(--font-inter), system-ui, sans-serif"
 export default function AgentsPage() {
   return (
     <div style={{ backgroundColor: "var(--bg)", minHeight: "100vh" }}>
-      {/* Header */}
       <section
         style={{
           maxWidth: "1200px",
@@ -67,7 +66,6 @@ export default function AgentsPage() {
         </p>
       </section>
 
-      {/* Grid */}
       <section style={{ maxWidth: "1200px", margin: "0 auto", padding: "64px 32px 96px" }}>
         <div
           style={{

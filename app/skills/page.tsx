@@ -15,7 +15,6 @@ export const revalidate = 3600
 export default function SkillsPage() {
   return (
     <div style={{ backgroundColor: "var(--bg)", minHeight: "100vh" }}>
-      {/* Header */}
       <div
         style={{
           borderBottom: "1px solid var(--bg)",

@@ -1,15 +1,13 @@
 /**
  * POST /api/stripe/webhook
  *
- * Receives Stripe events (checkout.session.completed, etc.).
+ * Receives Stripe events (checkout.session.completed).
  * Verifies signature with STRIPE_WEBHOOK_SECRET.
  * Records the sale in Supabase (table: sales).
  *
  * Set up in Stripe Dashboard → Developers → Webhooks → Add endpoint:
  *   URL:    https://solidstate.cc/api/stripe/webhook
  *   Events: checkout.session.completed
- *           payment_intent.succeeded
- *           invoice.paid
  */
 
 import { NextResponse } from "next/server"
@@ -222,5 +220,4 @@ async function sendDeliveryEmail(zip: ZipSku, to: string, sessionId: string) {
   }
 }
 
-// Stripe sends raw bytes, disable Next's body parser.
 export const runtime = "nodejs"

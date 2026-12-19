@@ -4,12 +4,12 @@
 // (github.com/sst/models.dev, formerly anomalyco/models.dev). We index the
 // MODEL-CENTRIC catalog: one row per canonical model (not per provider serving),
 // matching models.dev's own /models view. catalog.json gives us:
-//   catalog.models   , ~205 canonical models, keyed `{lab}/{id}` (provider-agnostic)
-//   catalog.providers, ~140 serving endpoints (npm pkg, api url, docs)
+//   catalog.models   , canonical models, keyed `{lab}/{id}` (provider-agnostic)
+//   catalog.providers, serving endpoints (npm pkg, api url, docs)
 //
 // Canonical models carry no price (pricing is provider-specific), so each row's
 // cost is the model maker's FIRST-PARTY price, the lab's own API serving, where
-// model ids are clean. ~84% of models have one; the rest show "-" and link out
+// model ids are clean. Models without a first-party price show "-" and link out
 // to models.dev/models/{id}#providers, where every provider + price is listed.
 //
 // Writes:
@@ -19,8 +19,7 @@
 // Usage:  node scripts/refresh-models.mjs
 //         node scripts/refresh-models.mjs --dry
 //
-// Run weekly via the Cowork scheduled task "solidstate-models-sync".
-// The script never pushes: Thor commits.
+// Runs weekly in GitHub Actions (.github/workflows/refresh-feeds.yml).
 
 import { writeFileSync, mkdirSync } from "node:fs"
 

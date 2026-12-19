@@ -46,7 +46,6 @@ const SECTIONS: Array<{ heading: string; body: string }> = [
 export default function ManifestoPage() {
   return (
     <div style={{ backgroundColor: "var(--bg)", minHeight: "100vh" }}>
-      {/* Header */}
       <section
         style={{
           maxWidth: "1100px",
@@ -95,7 +94,6 @@ export default function ManifestoPage() {
         </p>
       </section>
 
-      {/* Sections */}
       <section
         style={{
           maxWidth: "1100px",
@@ -155,7 +153,6 @@ export default function ManifestoPage() {
           </div>
         ))}
 
-        {/* Sign-off */}
         <div
           style={{
             marginTop: "80px",

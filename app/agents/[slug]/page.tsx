@@ -48,7 +48,6 @@ export default async function AgentPage({ params }: Props) {
 
   return (
     <div style={{ backgroundColor: "var(--bg)", minHeight: "100vh" }}>
-      {/* Breadcrumb */}
       <div style={{ borderBottom: "1px solid var(--border)", padding: "14px 24px" }}>
         <div style={{ maxWidth: "1200px", margin: "0 auto" }}>
           <nav
@@ -82,7 +81,6 @@ export default async function AgentPage({ params }: Props) {
           alignItems: "start",
         }}
       >
-        {/* Main */}
         <article>
           <div
             style={{
@@ -266,7 +264,6 @@ export default async function AgentPage({ params }: Props) {
           </Link>
         </article>
 
-        {/* Sidebar */}
         <aside
           style={{
             border: "1px solid var(--border)",

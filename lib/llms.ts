@@ -2,10 +2,6 @@
 //
 // These build the two machine-readable index files from the SAME source of
 // truth as the site: lib/skills.ts, lib/skillsSh.ts, lib/glossary.ts.
-//
-// Served by app/llms.txt/route.ts and app/llms-full.txt/route.ts as static
-// routes, so every Vercel deploy regenerates them. No manual step, no drift.
-// Add a skill or a glossary term and these update on the next build.
 
 import { skills, getOriginals, getListings } from "./skills"
 import { glossary } from "./glossary"

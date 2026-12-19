@@ -1,9 +1,8 @@
 // Refresh install/star stats for the live ClawHub listings in lib/clawhub.ts.
 //
-// STATS ONLY. This never adds, removes, or re-ranks skills, membership stays
-// human-gated (see drafts/clawhub-candidates + the council brief). It only
-// updates installs / stars / fetchedAt for the slugs already in the catalog,
-// so the numbers stop drifting from reality.
+// STATS ONLY. This never adds, removes, or re-ranks skills. Membership stays
+// human-gated. It only updates installs / stars / fetchedAt for the slugs
+// already in the catalog, so the numbers stop drifting from reality.
 //
 // Runs in CI (GitHub Actions, weekly). Uses Node 20 global fetch. Reuse of the
 // ClawHub public read API is permitted per their "Public catalog reuse" policy:

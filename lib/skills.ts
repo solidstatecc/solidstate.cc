@@ -1,10 +1,8 @@
 // Solid State: Skills directory data
-// Replaces lib/skills.ts on solidstatecc/solidstate.cc.
 //
 // Honesty rules baked in:
 //   - No skill carries an install count we haven't measured.
 //   - No skill is attributed to "solidstate" / "visionairelabs" unless we wrote it.
-//   - No repoUrl points to a 404. Verified 2026-04-26.
 //   - "Listings" link to upstream repos. We don't claim authorship.
 //   - "Originals" are Solid State / Visionaire authored, status reflects reality.
 
@@ -15,8 +13,7 @@ import { hermesListings } from "./hermes"
 import { mcpServers } from "./mcp"
 
 // ---------------------------------------------------------------------------
-// ORIGINALS: Solid State authored. Start with the three flagships from the
-// audit. Status = "planned" until the SKILL.md is published to a real repo.
+// ORIGINALS: Solid State authored.
 // ---------------------------------------------------------------------------
 
 const originals: Skill[] = [
@@ -1106,13 +1103,6 @@ const listings: Skill[] = [
     createdAt: "2026-05-28",
   },
 ]
-
-// ---------------------------------------------------------------------------
-
-// Solid State originals + curated listings + the skills.sh indexed listings
-// + the ClawHub top-50 (rec=list) indexed listings + the Hermes Agent
-// first-party curated 15 + the self-evolution tool (lib/hermes.ts, indexed
-// 2026-06-07), ranked together.
 
 /**
  * Grok Build is fully Claude Code-compatible with zero configuration. It
