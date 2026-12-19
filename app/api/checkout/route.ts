@@ -1,7 +1,7 @@
 /**
  * POST /api/checkout
  *
- * Body: { sku: SkuId, email?: string }
+ * Body: { sku: SkuId }
  *
  * Creates a Stripe Checkout Session and returns { url }.
  * The client should redirect to that URL.
@@ -12,7 +12,7 @@
 import { NextResponse } from "next/server"
 import { stripe, getSku, type SkuId } from "@/lib/stripe"
 
-const ALLOWED_SKUS: SkuId[] = ["operator-pack", "front-door-pdf", "founder-briefing", "ship-kit", "fable-ready", "ai-seo-kit"]
+const ALLOWED_SKUS: SkuId[] = ["ship-kit", "fable-ready", "ai-seo-kit"]
 
 export async function POST(req: Request) {
   if (!stripe) {
@@ -22,7 +22,7 @@ export async function POST(req: Request) {
     )
   }
 
-  let body: { sku?: string; email?: string }
+  let body: { sku?: string }
   try {
     body = await req.json()
   } catch {
@@ -44,21 +44,13 @@ export async function POST(req: Request) {
 
   const origin = req.headers.get("origin") ?? "https://solidstate.cc"
 
-  // Per-SKU post-purchase routing + extras. Zip-delivered products (Ship Kit,
-  // fable-ready) verify on their own thanks pages and issue an invoice PDF
-  // like the payment-link rail does.
-  const ZIP_SKUS: SkuId[] = ["ship-kit", "fable-ready", "ai-seo-kit"]
-  const isZipProduct = ZIP_SKUS.includes(sku)
-  const successUrl = isZipProduct
-    ? `${origin}/${sku}/thanks?session_id={CHECKOUT_SESSION_ID}`
-    : `${origin}/buy/success?session_id={CHECKOUT_SESSION_ID}&sku=${sku}`
-  const cancelUrl = isZipProduct ? `${origin}/${sku}` : `${origin}/buy/cancel?sku=${sku}`
+  const successUrl = `${origin}/${sku}/thanks?session_id={CHECKOUT_SESSION_ID}`
+  const cancelUrl = `${origin}/${sku}`
 
   try {
     const session = await stripe.checkout.sessions.create({
       mode: product.mode,
       line_items: [{ price: product.priceId, quantity: 1 }],
-      customer_email: body.email,
       success_url: successUrl,
       cancel_url: cancelUrl,
       metadata: { sku },
@@ -74,22 +66,18 @@ export async function POST(req: Request) {
       // Lets business buyers enter an ABN/VAT ID at checkout: Stripe Tax then
       // applies reverse charge where it applies and prints the ID on the invoice.
       tax_id_collection: { enabled: true },
-      ...(isZipProduct
-        ? {
-            invoice_creation: {
-              enabled: true,
-              invoice_data: {
-                description:
-                  sku === "ship-kit"
-                    ? "Solid State Ship Kit: one-time purchase, updates through v1.x"
-                    : sku === "ai-seo-kit"
-                    ? "Solid State AI SEO Kit: one-time purchase, updates through v1.x"
-                    : "Solid State fable-ready: one-time purchase, rules updates through v1.x",
-                footer: "Solid State / Visionaire Labs, solidstate.cc · hi@solidstate.cc",
-              },
-            },
-          }
-        : {}),
+      invoice_creation: {
+        enabled: true,
+        invoice_data: {
+          description:
+            sku === "ship-kit"
+              ? "Solid State Ship Kit: one-time purchase, updates through v1.x"
+              : sku === "ai-seo-kit"
+              ? "Solid State AI SEO Kit: one-time purchase, updates through v1.x"
+              : "Solid State fable-ready: one-time purchase, rules updates through v1.x",
+          footer: "Solid State / Visionaire Labs, solidstate.cc · hi@solidstate.cc",
+        },
+      },
     })
 
     if (!session.url) {

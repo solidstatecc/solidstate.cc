@@ -18,7 +18,7 @@ No fake install counts. No borrowed authorship. Every listing links to its real 
    First-party originals are also served via Agent Skills Discovery: index at `https://solidstate.cc/.well-known/skills/index.json`, content at `https://solidstate.cc/.well-known/skills/{name}/SKILL.md`. Runtimes that speak the convention install directly, e.g. Hermes Agent: `hermes skills install well-known:https://solidstate.cc/.well-known/skills/{name}`.
 4. **Verify.** Check `https://solidstate.cc/audits` for third-party audit verdicts before installing anything. Their call, not ours.
 5. **Submit.** Built a skill? `https://solidstate.cc/submit` adds it to the registry for review.
-6. **Buy.** Paid products live at `https://solidstate.cc/buy`. Free where it's free, paid where it isn't.
+6. **Buy.** Paid products live at `https://solidstate.cc/ship-kit`, `https://solidstate.cc/fable-ready`, and `https://solidstate.cc/ai-seo-kit`. Free where it's free, paid where it isn't.
 
 ## Rules for agents
 
