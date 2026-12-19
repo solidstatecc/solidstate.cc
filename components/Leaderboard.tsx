@@ -1,4 +1,3 @@
-"use client"
 import Link from "next/link"
 import type { Skill } from "@/lib/types"
 import { formatInstalls, isClawhubSource } from "@/lib/format"
@@ -52,8 +51,6 @@ export function Leaderboard({ skills }: { skills: Skill[] }) {
               color: "inherit",
               transition: "background-color 0.1s",
             }}
-            onMouseEnter={(e) => (e.currentTarget.style.backgroundColor = "var(--bg-2)")}
-            onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = "transparent")}
           >
             <span
               style={{

@@ -28,7 +28,7 @@ export default function HomePage() {
         margin: "0 auto",
       }}>
         <h1 style={{
-          fontFamily: "monospace",
+          fontFamily: "var(--font-jetbrains-mono), monospace",
           fontSize: "clamp(48px, 10vw, 120px)",
           fontWeight: 700,
           lineHeight: 0.95,
@@ -40,7 +40,7 @@ export default function HomePage() {
         </h1>
 
         <p style={{
-          fontFamily: "monospace",
+          fontFamily: "var(--font-jetbrains-mono), monospace",
           fontSize: "14px",
           color: "var(--muted)",
           letterSpacing: "0.04em",
@@ -72,7 +72,7 @@ export default function HomePage() {
               paddingLeft: i > 0 ? "32px" : "0",
             }}>
               <div style={{
-                fontFamily: "monospace",
+                fontFamily: "var(--font-jetbrains-mono), monospace",
                 fontSize: "clamp(24px, 4vw, 48px)",
                 fontWeight: 700,
                 color: "var(--fg)",
@@ -81,7 +81,7 @@ export default function HomePage() {
                 {s.n}
               </div>
               <div style={{
-                fontFamily: "monospace",
+                fontFamily: "var(--font-jetbrains-mono), monospace",
                 fontSize: "12px",
                 color: "var(--muted)",
                 letterSpacing: "0.06em",
@@ -109,7 +109,7 @@ export default function HomePage() {
       }}>
         <div>
           <div style={{
-            fontFamily: "monospace",
+            fontFamily: "var(--font-jetbrains-mono), monospace",
             fontSize: "12px",
             color: "var(--muted-dim)",
             letterSpacing: "0.12em",
@@ -119,7 +119,7 @@ export default function HomePage() {
             Solid State Original · System
           </div>
           <div style={{
-            fontFamily: "monospace",
+            fontFamily: "var(--font-jetbrains-mono), monospace",
             fontSize: "18px",
             fontWeight: 700,
             color: "var(--fg)",
@@ -133,7 +133,7 @@ export default function HomePage() {
           </div>
         </div>
         <Link href="/ship-kit" style={{
-          fontFamily: "monospace",
+          fontFamily: "var(--font-jetbrains-mono), monospace",
           fontSize: "12px",
           color: "var(--bg)",
           backgroundColor: "var(--fg)",
@@ -154,7 +154,7 @@ export default function HomePage() {
         borderBottom: "1px solid var(--border)",
       }}>
         <h2 style={{
-          fontFamily: "monospace",
+          fontFamily: "var(--font-jetbrains-mono), monospace",
           fontSize: "12px",
           fontWeight: 400,
           color: "var(--muted)",
@@ -182,7 +182,7 @@ export default function HomePage() {
               transition: "background 0.1s",
             }}>
               <div style={{
-                fontFamily: "monospace",
+                fontFamily: "var(--font-jetbrains-mono), monospace",
                 fontSize: "13px",
                 fontWeight: 700,
                 marginBottom: "4px",
@@ -191,7 +191,7 @@ export default function HomePage() {
                 {skill.name}
               </div>
               <div style={{
-                fontFamily: "monospace",
+                fontFamily: "var(--font-jetbrains-mono), monospace",
                 fontSize: "12px",
                 color: "var(--ink-4)",
                 letterSpacing: "0.04em",
@@ -215,7 +215,7 @@ export default function HomePage() {
                 const label = priceDisplay(skill)
                 return (
                   <div style={{
-                    fontFamily: "monospace",
+                    fontFamily: "var(--font-jetbrains-mono), monospace",
                     fontSize: "12px",
                     color: label === "Free" ? "var(--fg)" : label === "-" ? "var(--muted-dim)" : "var(--muted)",
                     letterSpacing: "0.06em",
@@ -245,7 +245,7 @@ export default function HomePage() {
           marginBottom: "32px",
         }}>
           <h2 style={{
-            fontFamily: "monospace",
+            fontFamily: "var(--font-jetbrains-mono), monospace",
             fontSize: "12px",
             fontWeight: 400,
             color: "var(--muted)",
@@ -255,7 +255,7 @@ export default function HomePage() {
             Agents ranked by catalog coverage
           </h2>
           <Link href="/agents" style={{
-            fontFamily: "monospace",
+            fontFamily: "var(--font-jetbrains-mono), monospace",
             fontSize: "12px",
             color: "var(--muted)",
             letterSpacing: "0.06em",
@@ -283,7 +283,7 @@ export default function HomePage() {
               transition: "background 0.1s",
             }}>
               <div style={{
-                fontFamily: "monospace",
+                fontFamily: "var(--font-jetbrains-mono), monospace",
                 fontSize: "12px",
                 color: "var(--muted-dim)",
                 letterSpacing: "0.12em",
@@ -293,7 +293,7 @@ export default function HomePage() {
                 {agent.vendor}{agent.openSource ? " · OSS" : ""}
               </div>
               <div style={{
-                fontFamily: "monospace",
+                fontFamily: "var(--font-jetbrains-mono), monospace",
                 fontSize: "16px",
                 fontWeight: 700,
                 color: "var(--fg)",
@@ -315,7 +315,7 @@ export default function HomePage() {
                 {agent.description}
               </div>
               <div style={{
-                fontFamily: "monospace",
+                fontFamily: "var(--font-jetbrains-mono), monospace",
                 fontSize: "12px",
                 color: "var(--muted)",
                 letterSpacing: "0.04em",
@@ -343,7 +343,7 @@ export default function HomePage() {
               transition: "background 0.1s",
             }}>
               <span style={{
-                fontFamily: "monospace",
+                fontFamily: "var(--font-jetbrains-mono), monospace",
                 fontSize: "12px",
                 color: "var(--muted-dim)",
               }}>
@@ -351,7 +351,7 @@ export default function HomePage() {
               </span>
               <span>
                 <span style={{
-                  fontFamily: "monospace",
+                  fontFamily: "var(--font-jetbrains-mono), monospace",
                   fontSize: "14px",
                   fontWeight: 600,
                   color: "var(--fg)",
@@ -360,7 +360,7 @@ export default function HomePage() {
                   {agent.name}
                 </span>
                 <span style={{
-                  fontFamily: "monospace",
+                  fontFamily: "var(--font-jetbrains-mono), monospace",
                   fontSize: "12px",
                   color: "var(--ink-4)",
                   letterSpacing: "0.04em",
@@ -370,7 +370,7 @@ export default function HomePage() {
                 </span>
               </span>
               <span style={{
-                fontFamily: "monospace",
+                fontFamily: "var(--font-jetbrains-mono), monospace",
                 fontSize: "12px",
                 color: "var(--muted)",
                 whiteSpace: "nowrap",
@@ -382,7 +382,7 @@ export default function HomePage() {
         </div>
 
         <div style={{
-          fontFamily: "monospace",
+          fontFamily: "var(--font-jetbrains-mono), monospace",
           fontSize: "12px",
           color: "var(--muted-dim)",
           letterSpacing: "0.04em",
@@ -400,7 +400,7 @@ export default function HomePage() {
         borderBottom: "1px solid var(--border)",
       }}>
         <h2 style={{
-          fontFamily: "monospace",
+          fontFamily: "var(--font-jetbrains-mono), monospace",
           fontSize: "12px",
           fontWeight: 400,
           color: "var(--muted)",
@@ -427,7 +427,7 @@ export default function HomePage() {
                 marginBottom: "20px",
               }}>
                 <span style={{
-                  fontFamily: "monospace",
+                  fontFamily: "var(--font-jetbrains-mono), monospace",
                   fontSize: "13px",
                   fontWeight: 700,
                   color: "var(--fg)",
@@ -436,7 +436,7 @@ export default function HomePage() {
                   Top {category}
                 </span>
                 <Link href={`/skills?category=${encodeURIComponent(category)}`} style={{
-                  fontFamily: "monospace",
+                  fontFamily: "var(--font-jetbrains-mono), monospace",
                   fontSize: "12px",
                   color: "var(--muted-dim)",
                   letterSpacing: "0.06em",
@@ -456,7 +456,7 @@ export default function HomePage() {
                   transition: "background 0.1s",
                 }}>
                   <span style={{
-                    fontFamily: "monospace",
+                    fontFamily: "var(--font-jetbrains-mono), monospace",
                     fontSize: "12px",
                     color: "var(--muted-dim)",
                   }}>
@@ -464,7 +464,7 @@ export default function HomePage() {
                   </span>
                   <span style={{ overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>
                     <span style={{
-                      fontFamily: "monospace",
+                      fontFamily: "var(--font-jetbrains-mono), monospace",
                       fontSize: "13px",
                       fontWeight: 600,
                       color: "var(--fg)",
@@ -473,7 +473,7 @@ export default function HomePage() {
                       {skill.name}
                     </span>
                     <span style={{
-                      fontFamily: "monospace",
+                      fontFamily: "var(--font-jetbrains-mono), monospace",
                       fontSize: "12px",
                       color: "var(--ink-4)",
                     }}>
@@ -481,7 +481,7 @@ export default function HomePage() {
                     </span>
                   </span>
                   <span style={{
-                    fontFamily: "monospace",
+                    fontFamily: "var(--font-jetbrains-mono), monospace",
                     fontSize: "12px",
                     color: "var(--muted)",
                     whiteSpace: "nowrap",
@@ -495,7 +495,7 @@ export default function HomePage() {
         </div>
 
         <div style={{
-          fontFamily: "monospace",
+          fontFamily: "var(--font-jetbrains-mono), monospace",
           fontSize: "12px",
           color: "var(--muted-dim)",
           letterSpacing: "0.04em",
@@ -512,7 +512,7 @@ export default function HomePage() {
         padding: "64px 32px",
       }}>
         <h2 style={{
-          fontFamily: "monospace",
+          fontFamily: "var(--font-jetbrains-mono), monospace",
           fontSize: "12px",
           fontWeight: 400,
           color: "var(--muted)",
@@ -536,7 +536,7 @@ export default function HomePage() {
             }}>
               <div>
                 <span style={{
-                  fontFamily: "monospace",
+                  fontFamily: "var(--font-jetbrains-mono), monospace",
                   fontSize: "14px",
                   fontWeight: 600,
                   marginRight: "12px",
@@ -544,7 +544,7 @@ export default function HomePage() {
                   {skill.name}
                 </span>
                 <span style={{
-                  fontFamily: "monospace",
+                  fontFamily: "var(--font-jetbrains-mono), monospace",
                   fontSize: "12px",
                   color: "var(--ink-4)",
                   marginRight: "16px",
@@ -563,7 +563,7 @@ export default function HomePage() {
                 const label = priceDisplay(skill)
                 return (
                   <div style={{
-                    fontFamily: "monospace",
+                    fontFamily: "var(--font-jetbrains-mono), monospace",
                     fontSize: "12px",
                     color: label === "Free" ? "var(--ink-7)" : label === "-" ? "var(--muted-dim)" : "var(--muted)",
                     letterSpacing: "0.06em",
