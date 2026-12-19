@@ -99,10 +99,10 @@ Or skip all three and drop a folder into `~/.hermes/skills/`.
 Install from the ClawHub registry. Solid State publishes under the `solidstate` owner:
 
 ```bash
-npx clawhub install solidstate/<skill-name>
+openclaw skills install @solidstate/<skill-name>
 ```
 
-ClawHub installs land in the workspace `skills/` directory. `--global` installs to `~/.openclaw/skills`. OpenClaw also loads `<workspace>/.agents/skills` and `~/.agents/skills`.
+Installs land in the workspace `skills/` directory. For all local agents, run `openclaw skills install @solidstate/<skill-name> --global`, which installs to `~/.openclaw/skills`. OpenClaw also loads `<workspace>/.agents/skills` and `~/.agents/skills`.
 
 ## Codex
 

@@ -114,7 +114,7 @@ export const agents: AgentRuntime[] = [
     description:
       "Open-source, cross-platform personal AI assistant. macOS, Linux, Windows. Extensible through skills and tools, with ClawHub as its public skill registry.",
     skillInstall:
-      "Install from ClawHub with `openclaw skills`, or place a skill folder in the workspace `skills/` directory. `--global` installs to ~/.openclaw/skills. OpenClaw also loads `<workspace>/.agents/skills` and ~/.agents/skills. Solid State publishes its originals to ClawHub under the solidstate owner.",
+      "Install from ClawHub with `openclaw skills install @owner/<slug>`, or place a skill folder in the workspace `skills/` directory. `openclaw skills install @owner/<slug> --global` installs to ~/.openclaw/skills. OpenClaw also loads `<workspace>/.agents/skills` and ~/.agents/skills. Solid State publishes its originals to ClawHub under the solidstate owner.",
     skillsDir: "skills/ · .agents/skills/ · ~/.openclaw/skills/",
     catalogPlatform: "openclaw",
     specCompliant: true,

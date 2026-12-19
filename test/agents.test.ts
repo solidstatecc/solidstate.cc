@@ -1,4 +1,5 @@
 import assert from "node:assert/strict"
+import { readFileSync } from "node:fs"
 import { describe, it } from "node:test"
 import { agents, AGENT_STATS, getAgentBySlug } from "../lib/agents"
 import { officialMakers, OFFICIAL_STATS } from "../lib/official"
@@ -32,6 +33,14 @@ describe("agent directory", () => {
     assert.equal(AGENT_STATS.totalAgents, agents.length)
     assert.equal(AGENT_STATS.openSource, agents.filter((a) => a.openSource).length)
   })
+
+  it("documents the OpenClaw install command", () => {
+    const openclaw = getAgentBySlug("openclaw")
+    assert.ok(openclaw)
+    assert.match(openclaw.skillInstall, /openclaw skills install @owner\/<slug>/)
+    assert.match(openclaw.skillInstall, /openclaw skills install @owner\/<slug> --global/)
+    assert.doesNotMatch(openclaw.skillInstall, /`openclaw skills`/)
+  })
 })
 
 describe("official makers", () => {
@@ -56,5 +65,14 @@ describe("official makers", () => {
     for (const extra of officialExtras) {
       assert.equal(official.has(extra.owner.toLowerCase()), false, extra.owner)
     }
+  })
+})
+
+describe("install docs", () => {
+  it("uses the OpenClaw skills install command", () => {
+    const docs = readFileSync(new URL("../docs/index.mdx", import.meta.url), "utf8")
+    assert.match(docs, /openclaw skills install @solidstate\/<skill-name>/)
+    assert.match(docs, /openclaw skills install @solidstate\/<skill-name> --global/)
+    assert.doesNotMatch(docs, /npx clawhub install/)
   })
 })
