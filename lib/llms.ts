@@ -42,7 +42,7 @@ export function buildLlmsIndex(): string {
   const lines: string[] = []
   lines.push("# Solid State", "")
   lines.push(
-    "> A skill is packaged judgment. Browse, install, and publish skills for Claude Code, Hermes Agent, OpenClaw, NemoClaw, Google Antigravity, Codex, Cursor, OpenCode, and Cline. Sourced, licensed, no fake installs.",
+    "> A skill is packaged judgment. Browse, install, and publish skills for Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, and other spec-compliant runtimes. Sourced, licensed, no fake installs.",
     ""
   )
   lines.push(

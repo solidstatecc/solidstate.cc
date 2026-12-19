@@ -23,6 +23,17 @@ export type Platform =
   | "cursor"
   | "opencode"
   | "cline"
+  | "gemini"
+  | "copilot"
+  | "goose"
+  | "amp"
+  | "kiro"
+  | "droid"
+  | "devin"
+  | "openhands"
+  | "junie"
+  | "warp"
+  | "pi"
   | "generic"
 
 /**
@@ -40,6 +51,17 @@ export const PLATFORM_LABEL: Record<Platform, string> = {
   cursor: "Cursor",
   opencode: "OpenCode",
   cline: "Cline",
+  gemini: "Gemini CLI",
+  copilot: "GitHub Copilot",
+  goose: "Goose",
+  amp: "Amp",
+  kiro: "Kiro",
+  droid: "Droid",
+  devin: "Devin",
+  openhands: "OpenHands",
+  junie: "Junie",
+  warp: "Warp",
+  pi: "Pi",
   generic: "Generic",
 }
 

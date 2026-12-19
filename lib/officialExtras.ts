@@ -21,24 +21,24 @@ export const officialExtras: OfficialExtra[] = [
   {
     owner: "NousResearch",
     repos: 10,
-    skills: 297,
+    skills: 298,
     avatar: "https://github.com/NousResearch.png?size=80",
     url: "https://www.skills.sh/nousresearch",
     site: "https://nousresearch.com",
     product: { label: "Hermes Agent", url: "https://hermes-agent.nousresearch.com/desktop" },
-    verified: "2026-11-24",
+    verified: "2026-12-19",
   },
   {
-    // First-party count only: the openclaw/openclaw repo (159 skills, 319.4K installs
-    // on 2026-11-24). The owner page shows 2,411 skills, but ~2,063 sit in the
-    // community ClawHub mirror, not maker-authored. Honest > full.
+    // First-party count only: the openclaw/openclaw repo (169 skills on
+    // 2026-12-19). The owner page shows 4,223 skills across 35 repositories,
+    // most of them in community mirrors, not maker-authored. Honest > full.
     owner: "openclaw",
     repos: 1,
-    skills: 159,
+    skills: 169,
     avatar: "https://github.com/openclaw.png?size=80",
     url: "https://www.skills.sh/openclaw/openclaw",
     site: "https://openclaw.ai",
-    verified: "2026-11-24",
+    verified: "2026-12-19",
   },
 ]
 

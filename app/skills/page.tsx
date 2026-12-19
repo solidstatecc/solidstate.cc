@@ -5,7 +5,7 @@ import { SkillsBrowser } from "./SkillsBrowser"
 
 export const metadata: Metadata = {
   title: "Browse Skills",
-  description: "Browse and filter AI agent skills for Claude Code, Hermes Agent, OpenClaw, NemoClaw, Antigravity, Codex, Cursor, OpenCode, and Cline.",
+  description: "Browse and filter AI agent skills by runtime, including Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, and other spec-compliant agents.",
 }
 
 // Counts come from lib/skills.ts, bundled at build. Cap the edge TTL so a

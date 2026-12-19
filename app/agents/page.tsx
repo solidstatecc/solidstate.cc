@@ -5,7 +5,7 @@ import { agents, AGENT_STATS, SURFACE_LABEL } from "@/lib/agents"
 export const metadata: Metadata = {
   title: "Agent Directory",
   description:
-    "The agent runtimes that run skills. Claude Code, OpenClaw, NemoClaw, Antigravity, Codex, Cursor, OpenCode, Cline: what they are and how skills install on each.",
+    "The agent runtimes that run skills. What each one is, how skills install on it, and which catalog skills run there.",
 }
 
 const mono = "var(--font-jetbrains-mono), monospace"
