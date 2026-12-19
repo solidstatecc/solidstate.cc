@@ -79,7 +79,7 @@ export default function HomePage() {
               </div>
               <div style={{
                 fontFamily: "monospace",
-                fontSize: "11px",
+                fontSize: "12px",
                 color: "var(--muted)",
                 letterSpacing: "0.06em",
                 textTransform: "uppercase",
@@ -92,7 +92,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Ship Kit — the system SKU */}
+      {/* Ship Kit, the system SKU */}
       <section style={{
         maxWidth: "1200px",
         margin: "0 auto",
@@ -107,7 +107,7 @@ export default function HomePage() {
         <div>
           <div style={{
             fontFamily: "monospace",
-            fontSize: "10px",
+            fontSize: "12px",
             color: "var(--muted-dim)",
             letterSpacing: "0.12em",
             textTransform: "uppercase",
@@ -152,7 +152,7 @@ export default function HomePage() {
       }}>
         <h2 style={{
           fontFamily: "monospace",
-          fontSize: "11px",
+          fontSize: "12px",
           fontWeight: 400,
           color: "var(--muted)",
           letterSpacing: "0.1em",
@@ -192,7 +192,7 @@ export default function HomePage() {
               </div>
               <div style={{
                 fontFamily: "monospace",
-                fontSize: "10px",
+                fontSize: "12px",
                 color: "var(--ink-4)",
                 letterSpacing: "0.04em",
                 marginBottom: "16px",
@@ -204,10 +204,11 @@ export default function HomePage() {
                 color: "var(--muted)",
                 lineHeight: 1.6,
                 marginBottom: "24px",
+                textWrap: "pretty",
               }}>
                 {skill.description}
               </div>
-              {/* Install command lives on the detail page — cards stay
+              {/* Install command lives on the detail page, cards stay
                   uniform: name / author / description / price. Price pins
                   to the card's bottom edge so the row shares one baseline. */}
               {(() => {
@@ -215,8 +216,8 @@ export default function HomePage() {
                 return (
                   <div style={{
                     fontFamily: "monospace",
-                    fontSize: "11px",
-                    color: label === "Free" ? "var(--fg)" : label === "—" ? "var(--muted-dim)" : "var(--muted)",
+                    fontSize: "12px",
+                    color: label === "Free" ? "var(--fg)" : label === "-" ? "var(--muted-dim)" : "var(--muted)",
                     letterSpacing: "0.06em",
                     textTransform: "uppercase",
                     marginTop: "auto",
@@ -230,7 +231,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Agents — ranked by catalog coverage */}
+      {/* Agents ranked by catalog coverage */}
       <section style={{
         maxWidth: "1200px",
         margin: "0 auto",
@@ -245,17 +246,17 @@ export default function HomePage() {
         }}>
           <h2 style={{
             fontFamily: "monospace",
-            fontSize: "11px",
+            fontSize: "12px",
             fontWeight: 400,
             color: "var(--muted)",
             letterSpacing: "0.1em",
             textTransform: "uppercase",
           }}>
-            Agents — ranked by catalog coverage
+            Agents ranked by catalog coverage
           </h2>
           <Link href="/agents" style={{
             fontFamily: "monospace",
-            fontSize: "11px",
+            fontSize: "12px",
             color: "var(--muted)",
             letterSpacing: "0.06em",
             textTransform: "uppercase",
@@ -264,7 +265,7 @@ export default function HomePage() {
           </Link>
         </div>
 
-        {/* Hero cards — top 4 runtimes */}
+        {/* Hero cards, top 4 runtimes */}
         <div style={{
           display: "grid",
           gridTemplateColumns: "repeat(auto-fill, minmax(min(100%, 240px), 1fr))",
@@ -286,8 +287,8 @@ export default function HomePage() {
             >
               <div style={{
                 fontFamily: "monospace",
-                fontSize: "10px",
-                color: "var(--ink-1)",
+                fontSize: "12px",
+                color: "var(--muted-dim)",
                 letterSpacing: "0.12em",
                 textTransform: "uppercase",
                 marginBottom: "12px",
@@ -318,11 +319,11 @@ export default function HomePage() {
               </div>
               <div style={{
                 fontFamily: "monospace",
-                fontSize: "11px",
+                fontSize: "12px",
                 color: "var(--muted)",
                 letterSpacing: "0.04em",
               }}>
-                {skillCount} <span style={{ color: "var(--muted-dim)", fontSize: "10px" }}>skills</span>
+                {skillCount} <span style={{ color: "var(--muted-dim)", fontSize: "12px" }}>skills</span>
               </div>
             </Link>
           ))}
@@ -366,7 +367,7 @@ export default function HomePage() {
                 </span>
                 <span style={{
                   fontFamily: "monospace",
-                  fontSize: "10px",
+                  fontSize: "12px",
                   color: "var(--ink-4)",
                   letterSpacing: "0.04em",
                 }}>
@@ -380,7 +381,7 @@ export default function HomePage() {
                 color: "var(--muted)",
                 whiteSpace: "nowrap",
               }}>
-                {skillCount} <span style={{ color: "var(--muted-dim)", fontSize: "10px" }}>skills</span>
+                {skillCount} <span style={{ color: "var(--muted-dim)", fontSize: "12px" }}>skills</span>
               </span>
             </Link>
           ))}
@@ -388,7 +389,7 @@ export default function HomePage() {
 
         <div style={{
           fontFamily: "monospace",
-          fontSize: "11px",
+          fontSize: "12px",
           color: "var(--muted-dim)",
           letterSpacing: "0.04em",
           marginTop: "24px",
@@ -397,7 +398,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Category boards — top skills by measured installs */}
+      {/* Category boards, top skills by measured installs */}
       <section style={{
         maxWidth: "1200px",
         margin: "0 auto",
@@ -406,14 +407,14 @@ export default function HomePage() {
       }}>
         <h2 style={{
           fontFamily: "monospace",
-          fontSize: "11px",
+          fontSize: "12px",
           fontWeight: 400,
           color: "var(--muted)",
           letterSpacing: "0.1em",
           textTransform: "uppercase",
           marginBottom: "32px",
         }}>
-          Top skills by category — skills.sh installs
+          Top skills by category: skills.sh installs
         </h2>
 
         <div style={{
@@ -442,7 +443,7 @@ export default function HomePage() {
                 </span>
                 <Link href={`/skills?category=${encodeURIComponent(category)}`} style={{
                   fontFamily: "monospace",
-                  fontSize: "10px",
+                  fontSize: "12px",
                   color: "var(--muted-dim)",
                   letterSpacing: "0.06em",
                   textTransform: "uppercase",
@@ -465,7 +466,7 @@ export default function HomePage() {
                 >
                   <span style={{
                     fontFamily: "monospace",
-                    fontSize: "11px",
+                    fontSize: "12px",
                     color: "var(--muted-dim)",
                   }}>
                     {i + 1}.
@@ -482,7 +483,7 @@ export default function HomePage() {
                     </span>
                     <span style={{
                       fontFamily: "monospace",
-                      fontSize: "10px",
+                      fontSize: "12px",
                       color: "var(--ink-4)",
                     }}>
                       {skill.author}
@@ -490,11 +491,11 @@ export default function HomePage() {
                   </span>
                   <span style={{
                     fontFamily: "monospace",
-                    fontSize: "11px",
+                    fontSize: "12px",
                     color: "var(--muted)",
                     whiteSpace: "nowrap",
                   }}>
-                    {formatInstalls(skill.stats!.installs!)} <span style={{ color: "var(--muted-dim)", fontSize: "10px" }}>{isClawhubSource(skill.source) ? "ClawHub" : "installs"}</span>
+                    {formatInstalls(skill.stats!.installs!)} <span style={{ color: "var(--muted-dim)", fontSize: "12px" }}>{isClawhubSource(skill.source) ? "ClawHub" : "installs"}</span>
                   </span>
                 </Link>
               ))}
@@ -504,16 +505,16 @@ export default function HomePage() {
 
         <div style={{
           fontFamily: "monospace",
-          fontSize: "11px",
+          fontSize: "12px",
           color: "var(--muted-dim)",
           letterSpacing: "0.04em",
           marginTop: "24px",
         }}>
-          {`Install counts are real — skills.sh public telemetry. Skills without telemetry don't rank.`}
+          {`Install counts are real. Source: skills.sh public telemetry. Skills without telemetry don't rank.`}
         </div>
       </section>
 
-      {/* All Skills — zine index */}
+      {/* All Skills, zine index */}
       <section style={{
         maxWidth: "1200px",
         margin: "0 auto",
@@ -521,7 +522,7 @@ export default function HomePage() {
       }}>
         <h2 style={{
           fontFamily: "monospace",
-          fontSize: "11px",
+          fontSize: "12px",
           fontWeight: 400,
           color: "var(--muted)",
           letterSpacing: "0.1em",
@@ -553,7 +554,7 @@ export default function HomePage() {
                 </span>
                 <span style={{
                   fontFamily: "monospace",
-                  fontSize: "11px",
+                  fontSize: "12px",
                   color: "var(--ink-4)",
                   marginRight: "16px",
                 }}>
@@ -562,6 +563,7 @@ export default function HomePage() {
                 <span style={{
                   fontSize: "13px",
                   color: "var(--muted)",
+                  textWrap: "pretty",
                 }}>
                   {skill.description}
                 </span>
@@ -571,8 +573,8 @@ export default function HomePage() {
                 return (
                   <div style={{
                     fontFamily: "monospace",
-                    fontSize: "11px",
-                    color: label === "Free" ? "var(--ink-7)" : label === "—" ? "var(--muted-dim)" : "var(--muted)",
+                    fontSize: "12px",
+                    color: label === "Free" ? "var(--ink-7)" : label === "-" ? "var(--muted-dim)" : "var(--muted)",
                     letterSpacing: "0.06em",
                     whiteSpace: "nowrap",
                   }}>

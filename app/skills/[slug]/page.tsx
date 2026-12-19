@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
   const skill = getSkillBySlug(slug)
   if (!skill) return {}
-  const title = `${skill.name} — AI agent skill`
+  const title = `${skill.name}: AI agent skill`
   return {
     title,
     description: skill.description,
@@ -68,9 +68,9 @@ export default async function SkillDetailPage({ params }: Props) {
 
   const priceLabel = priceDisplay(skill)
   const isFreeLabel = priceLabel === "Free"
-  const isUnpricedLabel = priceLabel === "—"
+  const isUnpricedLabel = priceLabel === "-"
   const priceDisplayLabel = isFreeLabel ? "FREE" : priceLabel
-  const priceColor = isUnpricedLabel ? "var(--ink-2)" : "var(--fg)"
+  const priceColor = isUnpricedLabel ? "var(--muted-dim)" : "var(--fg)"
   // Every skill links to its real source (repo, then docs). Falls back to the
   // skills directory if neither is set.
   const ctaHref = skill.repoUrl ?? skill.docsUrl ?? "/skills"
@@ -97,7 +97,7 @@ export default async function SkillDetailPage({ params }: Props) {
           <nav
             style={{
               fontFamily: "var(--font-jetbrains-mono), monospace",
-              fontSize: "11px",
+              fontSize: "12px",
               color: "var(--fg)",
               display: "flex",
               alignItems: "center",
@@ -125,7 +125,7 @@ export default async function SkillDetailPage({ params }: Props) {
           alignItems: "start",
         }}
       >
-        {/* Header — own grid child so the sidebar can follow it in source
+        {/* Header, own grid child so the sidebar can follow it in source
             order: on phones the buy box stacks right under the header
             instead of below Related. */}
         <div>
@@ -161,7 +161,7 @@ export default async function SkillDetailPage({ params }: Props) {
                     backgroundColor: "var(--bg)",
                     color: "var(--fg)",
                     fontFamily: "var(--font-jetbrains-mono), monospace",
-                    fontSize: "10px",
+                    fontSize: "12px",
                     fontWeight: 600,
                     padding: "4px 10px",
                     borderRadius: "4px",
@@ -180,7 +180,7 @@ export default async function SkillDetailPage({ params }: Props) {
             <div
               style={{
                 fontFamily: "var(--font-jetbrains-mono), monospace",
-                fontSize: "11px",
+                fontSize: "12px",
                 color: "var(--fg)",
                 marginBottom: "16px",
                 display: "flex",
@@ -214,7 +214,8 @@ export default async function SkillDetailPage({ params }: Props) {
                 color: "var(--fg)",
                 lineHeight: "1.6",
                 margin: "0 0 16px",
-                maxWidth: "640px",
+                maxWidth: "70ch",
+                textWrap: "pretty",
               }}
             >
               {skill.description}
@@ -228,7 +229,7 @@ export default async function SkillDetailPage({ params }: Props) {
             </div>
           </div>
 
-        {/* Sidebar — second in source order so price + CTA stack right
+        {/* Sidebar, second in source order so price + CTA stack right
             under the header on phones. Desktop pins it to column 2
             spanning both rows (.ss-detail-aside in globals.css). */}
         <aside className="ss-detail-aside" style={{ position: "sticky", top: "72px" }}>
@@ -281,7 +282,7 @@ export default async function SkillDetailPage({ params }: Props) {
             <div
               style={{
                 fontFamily: "var(--font-jetbrains-mono), monospace",
-                fontSize: "10px",
+                fontSize: "12px",
                 color: "var(--fg)",
                 textAlign: "center",
               }}
@@ -310,9 +311,9 @@ export default async function SkillDetailPage({ params }: Props) {
               { label: "License", value: LICENSE_LABEL[skill.license] },
               {
                 label: isClawhubSource(skill.source) ? "ClawHub" : "Installs",
-                value: skill.stats?.installs?.toLocaleString() ?? "—",
+                value: skill.stats?.installs?.toLocaleString() ?? "-",
               },
-              { label: "Stars", value: skill.stats?.stars?.toLocaleString() ?? "—" },
+              { label: "Stars", value: skill.stats?.stars?.toLocaleString() ?? "-" },
               {
                 label: "Published",
                 value: new Date(skill.createdAt).toLocaleDateString("en-US", {
@@ -336,7 +337,7 @@ export default async function SkillDetailPage({ params }: Props) {
                 <span
                   style={{
                     fontFamily: "var(--font-jetbrains-mono), monospace",
-                    fontSize: "10px",
+                    fontSize: "12px",
                     color: "var(--fg)",
                     letterSpacing: "0.06em",
                     textTransform: "uppercase",
@@ -348,7 +349,7 @@ export default async function SkillDetailPage({ params }: Props) {
                 <span
                   style={{
                     fontFamily: "var(--font-jetbrains-mono), monospace",
-                    fontSize: "11px",
+                    fontSize: "12px",
                     color: "var(--fg)",
                     textAlign: "right",
                   }}
@@ -364,7 +365,7 @@ export default async function SkillDetailPage({ params }: Props) {
                   marginTop: "10px",
                   fontFamily: "var(--font-jetbrains-mono), monospace",
                   fontSize: "9px",
-                  color: "var(--ink-2)",
+                  color: "var(--muted-dim)",
                   letterSpacing: "0.04em",
                 }}
               >
@@ -391,7 +392,7 @@ export default async function SkillDetailPage({ params }: Props) {
                   rel="noopener noreferrer"
                   style={{
                     fontFamily: "var(--font-jetbrains-mono), monospace",
-                    fontSize: "11px",
+                    fontSize: "12px",
                     color: "var(--fg)",
                     textDecoration: "none",
                     display: "flex",
@@ -409,7 +410,7 @@ export default async function SkillDetailPage({ params }: Props) {
                   rel="noopener noreferrer"
                   style={{
                     fontFamily: "var(--font-jetbrains-mono), monospace",
-                    fontSize: "11px",
+                    fontSize: "12px",
                     color: "var(--fg)",
                     textDecoration: "none",
                     display: "flex",
@@ -439,7 +440,7 @@ export default async function SkillDetailPage({ params }: Props) {
             <div
               style={{
                 fontFamily: "var(--font-jetbrains-mono), monospace",
-                fontSize: "10px",
+                fontSize: "12px",
                 fontWeight: 600,
                 color: "var(--fg)",
                 letterSpacing: "0.08em",
@@ -505,7 +506,7 @@ export default async function SkillDetailPage({ params }: Props) {
           {/* Add to Grok -- consumer app install (flat .skill upload) */}
           {getGrokBundle(skill.slug) && (
             <div style={{ backgroundColor: "var(--bg)", border: "1px solid var(--bg)", borderRadius: "6px", padding: "16px 20px", marginBottom: "32px" }}>
-              <div style={{ fontFamily: "var(--font-jetbrains-mono), monospace", fontSize: "10px", fontWeight: 600, color: "var(--fg)", letterSpacing: "0.08em", textTransform: "uppercase", marginBottom: "10px" }}>
+              <div style={{ fontFamily: "var(--font-jetbrains-mono), monospace", fontSize: "12px", fontWeight: 600, color: "var(--fg)", letterSpacing: "0.08em", textTransform: "uppercase", marginBottom: "10px" }}>
                 Add to Grok
               </div>
               <a href={`/skills/${skill.slug}/grok.skill`} download style={{ fontFamily: "var(--font-jetbrains-mono), monospace", fontSize: "13px", color: "var(--fg)", textDecoration: "none" }}>
@@ -534,7 +535,7 @@ export default async function SkillDetailPage({ params }: Props) {
                 <div
                   style={{
                     fontFamily: "var(--font-jetbrains-mono), monospace",
-                    fontSize: "10px",
+                    fontSize: "12px",
                     fontWeight: 600,
                     color: "var(--fg)",
                     letterSpacing: "0.08em",
@@ -555,7 +556,7 @@ export default async function SkillDetailPage({ params }: Props) {
                   }}
                 >
                   The author hasn&apos;t declared a license upstream. No usage rights are
-                  granted by default — verify with the source before commercial use.
+                  granted by default. Verify with the source before commercial use.
                 </p>
               )}
             </div>
@@ -587,7 +588,8 @@ export default async function SkillDetailPage({ params }: Props) {
                 fontSize: "14px",
                 color: "var(--fg)",
                 lineHeight: "1.75",
-                maxWidth: "640px",
+                maxWidth: "70ch",
+                textWrap: "pretty",
               }}
               dangerouslySetInnerHTML={{
                 __html: skill.longDescription
@@ -608,7 +610,7 @@ export default async function SkillDetailPage({ params }: Props) {
               <div
                 style={{
                   fontFamily: "var(--font-jetbrains-mono), monospace",
-                  fontSize: "10px",
+                  fontSize: "12px",
                   fontWeight: 600,
                   color: "var(--fg)",
                   letterSpacing: "0.08em",
@@ -624,7 +626,7 @@ export default async function SkillDetailPage({ params }: Props) {
                     key={tag}
                     style={{
                       fontFamily: "var(--font-jetbrains-mono), monospace",
-                      fontSize: "11px",
+                      fontSize: "12px",
                       color: "var(--fg)",
                       backgroundColor: "var(--bg)",
                       border: "1px solid var(--bg)",
@@ -639,16 +641,16 @@ export default async function SkillDetailPage({ params }: Props) {
             </div>
           )}
 
-          {/* Kits — only on our own free skills */}
+          {/* Kits, only on our own free skills */}
           {isFreeLabel && skill.kind === "original" && (
             <div style={{ border: "1px solid var(--border)", padding: "24px", marginBottom: "32px" }}>
               <div
                 style={{
                   fontFamily: "var(--font-jetbrains-mono), monospace",
-                  fontSize: "10px",
+                  fontSize: "12px",
                   letterSpacing: "0.12em",
                   textTransform: "uppercase",
-                  color: "var(--ink-2)",
+                  color: "var(--muted-dim)",
                   marginBottom: "12px",
                 }}
               >

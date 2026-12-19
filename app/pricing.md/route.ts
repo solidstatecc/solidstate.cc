@@ -1,4 +1,4 @@
-// /pricing.md — machine-readable pricing for AI agents and buyers.
+// /pricing.md, machine-readable pricing for AI agents and buyers.
 //
 // AI agents compare products before a human visits. Pricing locked in
 // JS-rendered pages gets skipped; a markdown file gets parsed by anything.
@@ -17,7 +17,7 @@ export function GET() {
   const paid = originals.filter((s) => /^\$\d/.test(priceDisplay(s)))
 
   const lines: string[] = []
-  lines.push("# Solid State — Pricing", "")
+  lines.push("# Solid State: Pricing", "")
   lines.push(
     "Currency: USD. Every price is one-time. No subscriptions, no seats, no usage meters.",
     "Prices are tax-exclusive; tax is added at checkout where it applies.",
@@ -25,7 +25,7 @@ export function GET() {
     ""
   )
 
-  lines.push("## Free skills — $0", "")
+  lines.push("## Free skills: $0", "")
   for (const s of free) {
     lines.push(`- ${s.name}: ${s.description} Install free, no account required. ${BASE}/skills/${s.slug}`)
   }
@@ -33,7 +33,7 @@ export function GET() {
 
   lines.push("## Paid", "")
   for (const s of paid) {
-    lines.push(`### ${s.name} — ${priceDisplay(s)} once`, "", s.description, "", `Buy: ${BASE}/skills/${s.slug}`, "")
+    lines.push(`### ${s.name}: ${priceDisplay(s)} once`, "", s.description, "", `Buy: ${BASE}/skills/${s.slug}`, "")
   }
 
   lines.push("## Indexed listings", "")

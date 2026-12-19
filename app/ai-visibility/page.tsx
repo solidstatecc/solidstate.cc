@@ -2,12 +2,12 @@ import type { Metadata } from "next"
 import Link from "next/link"
 
 export const metadata: Metadata = {
-  title: "AI Visibility Scorecard — where five engines cite us",
+  title: "AI Visibility Scorecard: where five engines cite us",
   description:
     "We ran our own AI SEO Kit on Solid State. The verdict, dated and unedited: 0 of 20 discovery citations across ChatGPT, Perplexity, Google AI Overviews, Claude, and Copilot. No fake numbers.",
   alternates: { canonical: "/ai-visibility" },
   openGraph: {
-    title: "Solid State — AI Visibility Scorecard",
+    title: "Solid State: AI Visibility Scorecard",
     description:
       "We ran our own kit on ourselves. 0 of 20 discovery citations across five AI engines, dated and unedited. The honest proof.",
     url: "https://solidstate.cc/ai-visibility",
@@ -16,11 +16,11 @@ export const metadata: Metadata = {
 }
 
 const mono = "var(--font-jetbrains-mono), monospace"
-const kicker: React.CSSProperties = { fontFamily: mono, fontSize: "11px", color: "var(--ink-4)", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "16px" }
+const kicker: React.CSSProperties = { fontFamily: mono, fontSize: "12px", color: "var(--ink-4)", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "16px" }
 const h2: React.CSSProperties = { fontFamily: mono, fontSize: "22px", fontWeight: 700, letterSpacing: "-0.02em", margin: "0 0 16px" }
 const body: React.CSSProperties = { fontSize: "15px", color: "var(--ink-7)", lineHeight: 1.65, maxWidth: "620px" }
 const cell: React.CSSProperties = { fontFamily: mono, fontSize: "13px", padding: "10px 12px", borderBottom: "1px solid var(--border)" }
-const head: React.CSSProperties = { ...cell, color: "var(--ink-4)", fontSize: "11px", textTransform: "uppercase", letterSpacing: "0.05em" }
+const head: React.CSSProperties = { ...cell, color: "var(--ink-4)", fontSize: "12px", textTransform: "uppercase", letterSpacing: "0.05em" }
 
 const engines = [
   { e: "ChatGPT search", v: "PARTIAL", c: "1 / 6" },
@@ -44,7 +44,7 @@ export default function AiVisibilityPage() {
       <div style={{ maxWidth: "820px", margin: "0 auto", padding: "96px 24px 64px" }}>
         <div style={kicker}>Solid State · AI Visibility Scorecard</div>
         <h1 style={{ fontFamily: mono, fontSize: "clamp(30px, 5vw, 44px)", fontWeight: 700, letterSpacing: "-0.03em", lineHeight: 1.1, margin: "0 0 16px" }}>
-          Where five AI engines cite us — and where they don&apos;t.
+          Where five AI engines cite us, and where they don&apos;t.
         </h1>
         <p style={{ fontFamily: mono, fontSize: "13px", color: "var(--ink-4)", marginBottom: "40px" }}>
           Snapshot 2026-06-13 · 6 queries × 5 engines · run with our own AI SEO Kit · not re-run since
@@ -58,7 +58,7 @@ export default function AiVisibilityPage() {
             Visible when you know us. Invisible when you don&apos;t.
           </div>
           <p style={{ ...body, color: "var(--ink-6)", margin: 0 }}>
-            Across the four category queries — &ldquo;best AI agent skills marketplace,&rdquo; &ldquo;tools to audit a site for AI SEO,&rdquo; and two more — on all five engines, Solid State was named zero times. Every citation we earned came on a query that already contained our name. We ran this on ourselves. We publish it because the kit&apos;s whole promise is no fake numbers.
+            Across the four category queries, &ldquo;best AI agent skills marketplace,&rdquo; &ldquo;tools to audit a site for AI SEO,&rdquo; and two more, on all five engines, Solid State was named zero times. Every citation we earned came on a query that already contained our name. We ran this on ourselves. We publish it because the kit&apos;s whole promise is no fake numbers.
           </p>
         </div>
 
@@ -77,7 +77,7 @@ export default function AiVisibilityPage() {
           </tbody>
         </table>
         <p style={{ fontFamily: mono, fontSize: "12px", color: "var(--ink-4)", maxWidth: "620px", marginBottom: "40px" }}>
-          No engine recommended Solid State for a job. The strongest result anywhere was CITED — and only on navigational queries.
+          No engine recommended Solid State for a job. The strongest result anywhere was CITED, and only on navigational queries.
         </p>
 
         <div style={kicker}>The split that matters</div>
@@ -97,20 +97,20 @@ export default function AiVisibilityPage() {
         <div style={kicker}>Where the gap is</div>
         <h2 style={h2}>Discovery, not retrieval.</h2>
         <p style={body}>
-          The engines pull discovery answers from third-party roundups — kdnuggets, agensi.io, presenc.ai, awesome-agent-skills. Competitors named there get cited; we&apos;re in none of them. Retrieval already works: Perplexity quoted &ldquo;packaged judgment,&rdquo; Copilot quoted &ldquo;one install, three channels, no lock-in,&rdquo; Claude read our live catalog exactly. Once an engine reaches the site, it parses it correctly. The gap is being named in the sources engines trust — not the site itself.
+          The engines pull discovery answers from third-party roundups: kdnuggets, agensi.io, presenc.ai, awesome-agent-skills. Competitors named there get cited; we&apos;re in none of them. Retrieval already works: Perplexity quoted &ldquo;packaged judgment,&rdquo; Copilot quoted &ldquo;one install, three channels, no lock-in,&rdquo; Claude read our live catalog exactly. Once an engine reaches the site, it parses it correctly. The gap is being named in the sources engines trust, not the site itself.
         </p>
 
         <div style={{ marginTop: "48px", paddingTop: "32px", borderTop: "1px solid var(--border)" }}>
           <p style={{ ...body, marginBottom: "16px" }}>
-            This scorecard is the output of one skill in the kit — <span style={{ fontFamily: mono }}>ai-visibility-check</span>. Same run, any site.
+            This scorecard is the output of one skill in the kit: <span style={{ fontFamily: mono }}>ai-visibility-check</span>. Same run, any site.
           </p>
           <Link href="/ai-seo-kit" style={{ display: "inline-block", fontFamily: mono, fontSize: "12px", fontWeight: 700, padding: "12px 22px", backgroundColor: "var(--fg)", color: "var(--bg)", borderRadius: "4px", textDecoration: "none", letterSpacing: "0.04em" }}>
             See the AI SEO Kit →
           </Link>
         </div>
 
-        <p style={{ fontFamily: mono, fontSize: "11px", color: "var(--ink-4)", marginTop: "40px", lineHeight: 1.6 }}>
-          Method: 6 queries × 5 engines, run 2026-06-13, scored from full transcripts including sources. Cells without transcripts are UNTESTED — none here. Nothing inferred. Citation shares move weekly; this is a dated snapshot, not a promise.
+        <p style={{ fontFamily: mono, fontSize: "12px", color: "var(--ink-4)", marginTop: "40px", lineHeight: 1.6 }}>
+          Method: 6 queries × 5 engines, run 2026-06-13, scored from full transcripts including sources. Cells without transcripts are UNTESTED. None here. Nothing inferred. Citation shares move weekly; this is a dated snapshot, not a promise.
         </p>
       </div>
     </div>

@@ -1,7 +1,7 @@
 "use client"
 
 /**
- * /account — the buyer library.
+ * /account, the buyer library.
  *
  * Sign in with the email you used at checkout (magic link, no passwords).
  * Lists purchases from the `sales` table (RLS: you only see your own rows)
@@ -45,14 +45,6 @@ type Sale = {
   created_at: string
 }
 
-const label: React.CSSProperties = {
-  fontFamily: mono,
-  fontSize: "11px",
-  color: "var(--ink-4)",
-  letterSpacing: "0.1em",
-  textTransform: "uppercase",
-}
-
 const input: React.CSSProperties = {
   fontFamily: mono,
   fontSize: "14px",
@@ -62,7 +54,6 @@ const input: React.CSSProperties = {
   color: "var(--fg)",
   width: "100%",
   maxWidth: "360px",
-  outline: "none",
 }
 
 const button: React.CSSProperties = {
@@ -136,7 +127,6 @@ export default function AccountPage() {
   return (
     <div style={{ backgroundColor: "var(--bg)", minHeight: "100vh", color: "var(--fg)" }}>
       <div style={{ maxWidth: "720px", margin: "0 auto", padding: "96px 24px" }}>
-        <div style={{ ...label, marginBottom: "16px" }}>Account</div>
         <h1
           style={{
             fontFamily: mono,
@@ -161,12 +151,12 @@ export default function AccountPage() {
         {supabase && ready && !session && (
           <>
             <p style={{ fontSize: "15px", color: "var(--ink-7)", lineHeight: 1.6, maxWidth: "480px", marginBottom: "28px" }}>
-              Sign in with the email you used at checkout. We send a one-time link — no passwords,
+              Sign in with the email you used at checkout. We send a one-time link. No passwords,
               nothing to remember.
             </p>
             {sent ? (
               <p style={{ fontFamily: mono, fontSize: "14px", color: "var(--fg)" }}>
-                Link sent. Check {email.trim().toLowerCase()} — it signs you straight in.
+                Link sent. Check {email.trim().toLowerCase()}. It signs you straight in.
               </p>
             ) : (
               <form onSubmit={sendLink} style={{ display: "flex", flexWrap: "wrap", gap: "12px" }}>
@@ -174,6 +164,8 @@ export default function AccountPage() {
                   style={input}
                   type="email"
                   required
+                  aria-label="Email address"
+                  autoComplete="email"
                   placeholder="you@company.com"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
@@ -225,7 +217,7 @@ export default function AccountPage() {
               <div>
                 <p style={{ fontSize: "15px", color: "var(--ink-7)", lineHeight: 1.6, maxWidth: "480px" }}>
                   No purchases under this email. If you bought with a different address, sign in
-                  with that one — or forward your receipt to hi@solidstate.cc and we&apos;ll move it.
+                  with that one, or forward your receipt to hi@solidstate.cc and we&apos;ll move it.
                 </p>
                 <p style={{ marginTop: "20px" }}>
                   <Link href="/ship-kit" style={{ color: "var(--fg)", fontFamily: mono, fontSize: "13px" }}>
@@ -279,7 +271,7 @@ export default function AccountPage() {
             )}
 
             <p style={{ fontFamily: mono, fontSize: "12px", color: "var(--ink-4)", marginTop: "40px" }}>
-              Downloads always serve the current v1.x build — updates included with your purchase.
+              Downloads always serve the current v1.x build. Updates included with your purchase.
             </p>
           </>
         )}

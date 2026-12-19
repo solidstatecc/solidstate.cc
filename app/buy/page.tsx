@@ -3,7 +3,7 @@
 import { useState } from "react"
 
 /**
- * /buy — single-page pricing.
+ * /buy, single-page pricing.
  * Shows the three current SKUs and routes to Stripe Checkout via the API.
  * Lives off the main nav for now (revealed when revenue path is ready).
  */
@@ -26,7 +26,7 @@ const SKUS: Sku[] = [
     cadence: "one-time",
     hook: "10,000 oracle calls. No subscription. No token.",
     bullets: [
-      "Prepaid credit — yours to spend.",
+      "Prepaid credit: yours to spend.",
       "Routes through Solid State's runtime.",
       "Receipts logged. No vendor lock-in.",
     ],
@@ -148,7 +148,7 @@ export default function BuyPage() {
               <div
                 style={{
                   fontFamily: "var(--font-jetbrains-mono), monospace",
-                  fontSize: "11px",
+                  fontSize: "12px",
                   color: "var(--ink-4)",
                   letterSpacing: "0.1em",
                   textTransform: "uppercase",
@@ -182,7 +182,7 @@ export default function BuyPage() {
               <div
                 style={{
                   fontFamily: "var(--font-jetbrains-mono), monospace",
-                  fontSize: "11px",
+                  fontSize: "12px",
                   color: "var(--ink-4)",
                   marginBottom: "20px",
                   letterSpacing: "0.04em",
@@ -206,7 +206,7 @@ export default function BuyPage() {
                       position: "relative",
                     }}
                   >
-                    <span style={{ position: "absolute", left: 0, color: "var(--ink-1)" }}>—</span>
+                    <span style={{ position: "absolute", left: 0, color: "var(--muted-dim)" }}>-</span>
                     {b}
                   </li>
                 ))}
@@ -239,8 +239,8 @@ export default function BuyPage() {
           style={{
             marginTop: "32px",
             fontFamily: "var(--font-jetbrains-mono), monospace",
-            fontSize: "11px",
-            color: "var(--ink-1)",
+            fontSize: "12px",
+            color: "var(--muted-dim)",
             letterSpacing: "0.04em",
           }}
         >

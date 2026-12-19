@@ -1,6 +1,6 @@
-// AUTO-GENERATED — security audit verdicts mirrored from skills.sh partners
+// AUTO-GENERATED, security audit verdicts mirrored from skills.sh partners
 // (Gen Agent Trust Hub, Socket, Snyk), captured 2026-05-29. Verdicts are theirs,
-// not ours — we surface them with attribution. Skills not listed are not yet audited.
+// not ours. We surface them with attribution. Skills not listed are not yet audited.
 export interface AuditRow {
   id: string
   name: string

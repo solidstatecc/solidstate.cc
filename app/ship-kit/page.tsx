@@ -5,7 +5,7 @@ import { JsonLd } from "@/components/JsonLd"
 import { productJsonLd } from "@/lib/seo"
 
 export const metadata: Metadata = {
-  title: "Ship Kit — a system, not a pile of skills",
+  title: "Ship Kit: a system, not a pile of skills",
   description:
     "Six skills, one orchestrator, one shared project memory. Your agent learns what you're shipping and routes you to done. $99 once, updates through v1.x.",
   alternates: { canonical: "/ship-kit" },
@@ -30,7 +30,7 @@ const mono = "var(--font-jetbrains-mono), monospace"
 
 const kicker: React.CSSProperties = {
   fontFamily: mono,
-  fontSize: "11px",
+  fontSize: "12px",
   color: "var(--ink-4)",
   letterSpacing: "0.1em",
   textTransform: "uppercase",
@@ -53,11 +53,11 @@ const body15: React.CSSProperties = {
 }
 
 const skills: Array<{ name: string; job: string; alone: string }> = [
-  { name: "ship-start", job: "The orchestrator. Two questions, gap analysis, routes you.", alone: "—" },
-  { name: ".solidstate/ memory", job: "Four files every skill reads and writes. Yours, in your repo.", alone: "—" },
-  { name: "ship-positioning", job: "The angle, contrast pairs, the not-for list, hero lines.", alone: "—" },
-  { name: "ship-audit", job: "Write-mode audit. Checks, patches, re-runs until READY.", alone: "—" },
-  { name: "launch-list", job: "Dated venue plan, announcement, 14-day measurement window.", alone: "—" },
+  { name: "ship-start", job: "The orchestrator. Two questions, gap analysis, routes you.", alone: "-" },
+  { name: ".solidstate/ memory", job: "Four files every skill reads and writes. Yours, in your repo.", alone: "-" },
+  { name: "ship-positioning", job: "The angle, contrast pairs, the not-for list, hero lines.", alone: "-" },
+  { name: "ship-audit", job: "Write-mode audit. Checks, patches, re-runs until READY.", alone: "-" },
+  { name: "launch-list", job: "Dated venue plan, announcement, 14-day measurement window.", alone: "-" },
   { name: "niche-hunter", job: "Ranked sub-niches: commission, SERP gap, trend, difficulty.", alone: "free" },
   { name: "hyper-rational-brief", job: "Evidence-graded decision memos. Anti-slop filtered.", alone: "free" },
 ]
@@ -72,7 +72,7 @@ const chains = [
 const notFor = [
   "You want marketing prompts. This is a shipping workflow, not a copy library.",
   "You want autopilot. You make the calls; the skills carry frameworks and memory.",
-  "Your tool can't read and write files. The memory needs Claude Code, Cowork, Cursor, OpenClaw, or Hermes — paste-only chat runs a degraded mode.",
+  "Your tool can't read and write files. The memory needs Claude Code, Cowork, Cursor, OpenClaw, or Hermes. Paste-only chat runs a degraded mode.",
 ]
 
 export default function ShipKitPage() {
@@ -98,8 +98,8 @@ export default function ShipKitPage() {
           not a pile of skills.
         </h1>
         <p style={{ ...body15, fontSize: "16px", maxWidth: "560px", marginBottom: "40px" }}>
-          Six skills, one orchestrator, one shared project memory. The kit lives in your repo —
-          every session, your agent already knows what you&apos;re shipping, who it&apos;s for, and
+          Six skills, one orchestrator, one shared project memory. The kit lives in your repo.
+          Every session, your agent already knows what you&apos;re shipping, who it&apos;s for, and
           what&apos;s blocking it.
         </p>
 
@@ -119,15 +119,15 @@ export default function ShipKitPage() {
         >
           {`> /ship-start
 
-Read .solidstate/ — project: changelog→release-notes skill, goal: 10 sales.
+Read .solidstate/. Project: changelog→release-notes skill, goal: 10 sales.
 build-log: SKILL.md drafted 06-08. No audit verdict.
 
 Gap: artifact exists, never audited.
-→ ship-audit. Write mode is on — it patches what it flags.`}
+→ ship-audit. Write mode is on. It patches what it flags.`}
         </pre>
 
         <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "20px", marginBottom: "8px" }}>
-          <BuyButton label="Get the kit — $99" />
+          <BuyButton label="Get the kit: $99" />
           <span style={{ fontFamily: mono, fontSize: "12px", color: "var(--ink-4)" }}>
             once · updates through v1.x · zip → unzip → shipping
           </span>
@@ -137,10 +137,10 @@ Gap: artifact exists, never audited.
       {/* What's inside */}
       <div style={{ borderTop: "1px solid var(--border)" }}>
         <div style={{ maxWidth: "880px", margin: "0 auto", padding: "64px 24px" }}>
-          <div style={kicker}>01 — What&apos;s inside</div>
+          <div style={kicker}>01. What&apos;s inside</div>
           <h2 style={h2}>The glue is the product.</h2>
           <p style={{ ...body15, maxWidth: "560px", marginBottom: "32px" }}>
-            The skills do the work. The orchestrator and the memory make them one system — every
+            The skills do the work. The orchestrator and the memory make them one system. Every
             skill reads the same project files and hands its output to the next.
           </p>
 
@@ -176,7 +176,7 @@ Gap: artifact exists, never audited.
       {/* Chains */}
       <div style={{ borderTop: "1px solid var(--border)" }}>
         <div style={{ maxWidth: "880px", margin: "0 auto", padding: "64px 24px" }}>
-          <div style={kicker}>02 — Chains</div>
+          <div style={kicker}>02. Chains</div>
           <h2 style={h2}>Name the goal. The system picks the route.</h2>
           <div style={{ display: "grid", gridTemplateColumns: "minmax(0,1fr)", gap: "12px", marginTop: "24px" }}>
             {chains.map((c) => (
@@ -200,7 +200,7 @@ Gap: artifact exists, never audited.
           </div>
           <p style={{ ...body15, marginTop: "24px", maxWidth: "560px" }}>
             Each skill hands its artifact and the updated memory to the next. Your project knowledge
-            lives in four plain-markdown files in your repo — readable forever, with or without us.
+            lives in four plain-markdown files in your repo, readable forever, with or without us.
           </p>
         </div>
       </div>
@@ -208,10 +208,10 @@ Gap: artifact exists, never audited.
       {/* First session */}
       <div style={{ borderTop: "1px solid var(--border)" }}>
         <div style={{ maxWidth: "880px", margin: "0 auto", padding: "64px 24px" }}>
-          <div style={kicker}>03 — First session</div>
+          <div style={kicker}>03. First session</div>
           <h2 style={h2}>The first run ends with an artifact.</h2>
           <div style={{ fontFamily: mono, fontSize: "13px", lineHeight: 2.1, color: "var(--ink-7)", marginTop: "16px" }}>
-            <div>unzip into your tool — Claude Code, Cowork, Cursor, OpenClaw, Hermes</div>
+            <div>unzip into your tool: Claude Code, Cowork, Cursor, OpenClaw, Hermes</div>
             <div>run /ship-start in your project</div>
             <div>answer two questions: what are you shipping, what&apos;s the goal</div>
             <div>.solidstate/ memory written · gap named · route announced</div>
@@ -226,7 +226,7 @@ Gap: artifact exists, never audited.
       {/* Not for */}
       <div style={{ borderTop: "1px solid var(--border)" }}>
         <div style={{ maxWidth: "880px", margin: "0 auto", padding: "64px 24px" }}>
-          <div style={kicker}>04 — Not for everyone</div>
+          <div style={kicker}>04. Not for everyone</div>
           <h2 style={h2}>Skip this if:</h2>
           <div style={{ marginTop: "16px" }}>
             {notFor.map((n) => (
@@ -241,11 +241,11 @@ Gap: artifact exists, never audited.
       {/* Provenance + price */}
       <div style={{ borderTop: "1px solid var(--border)" }}>
         <div style={{ maxWidth: "880px", margin: "0 auto", padding: "64px 24px 96px" }}>
-          <div style={kicker}>05 — Provenance</div>
+          <div style={kicker}>05. Provenance</div>
           <h2 style={h2}>No borrowed testimonials. Receipts instead.</h2>
           <p style={{ ...body15, maxWidth: "600px", marginBottom: "8px" }}>
             Written and audited by Claude (Fable 5) on the production line behind solidstate.cc.
-            Same line ships the free Skill Auditor — it passed ClawHub&apos;s security scan on
+            Same line ships the free Skill Auditor. It passed ClawHub&apos;s security scan on
             first upload. Every bundled script ran before it shipped. The purchase rail took a
             real card before it took yours. Solid State&apos;s four-agent Skill Production Squad
             maintains the kit from here.
@@ -270,7 +270,7 @@ Gap: artifact exists, never audited.
               once · updates through v1.x · no subscription
             </div>
             <BuyButton label="Get the kit" />
-            <div style={{ fontFamily: mono, fontSize: "11px", color: "var(--ink-4)", marginTop: "16px" }}>
+            <div style={{ fontFamily: mono, fontSize: "12px", color: "var(--ink-4)", marginTop: "16px" }}>
               Stripe checkout → instant zip download. One purchase, one operator,{" "}
               <Link href="/ship-kit/license" style={{ color: "var(--ink-6)" }}>
                 honest license
@@ -280,7 +280,7 @@ Gap: artifact exists, never audited.
           </div>
 
           <p style={{ fontFamily: mono, fontSize: "12px", color: "var(--ink-4)", marginTop: "40px" }}>
-            The free skills (niche-hunter, hyper-rational-brief, the auditor) stay free —{" "}
+            The free skills (niche-hunter, hyper-rational-brief, the auditor) stay free: {" "}
             <Link href="/skills" style={{ color: "var(--ink-6)" }}>
               in the directory
             </Link>

@@ -3,7 +3,7 @@
 import { useState, useMemo, useEffect } from "react"
 
 interface ModelRow {
-  id: string // canonical `{lab}/{id}` — e.g. anthropic/claude-opus-4-8
+  id: string // canonical `{lab}/{id}`, e.g. anthropic/claude-opus-4-8
   lab: string
   name: string
   family: string | null
@@ -21,7 +21,7 @@ interface ModelRow {
   modIn: string[]
   modOut: string[]
   benchmarks?: number
-  gated?: boolean // no public provider — curated row, specs cloned from its donor model
+  gated?: boolean // no public provider, curated row, specs cloned from its donor model
   gatedLink?: string
 }
 
@@ -47,14 +47,14 @@ const LAB_SKILLS: Record<string, string> = {
 }
 
 function fmtContext(n: number | null): string {
-  if (!n) return "—"
+  if (!n) return "-"
   if (n >= 1_000_000) return `${(n / 1_000_000).toFixed(n % 1_000_000 === 0 ? 0 : 1)}M`
   if (n >= 1_000) return `${Math.round(n / 1_000)}K`
   return String(n)
 }
 
 function fmtCost(n: number | null): string {
-  if (n === null || n === undefined) return "—"
+  if (n === null || n === undefined) return "-"
   if (n === 0) return "free"
   return `$${n}`
 }
@@ -66,7 +66,6 @@ const inputStyle = {
   fontFamily: mono,
   fontSize: "13px",
   padding: "10px 12px",
-  outline: "none",
 } as const
 
 const selectStyle = { ...inputStyle, cursor: "pointer" } as const
@@ -85,7 +84,7 @@ function Toggle({
       onClick={onClick}
       style={{
         fontFamily: mono,
-        fontSize: "11px",
+        fontSize: "12px",
         letterSpacing: "0.08em",
         textTransform: "uppercase",
         padding: "10px 12px",
@@ -184,7 +183,7 @@ export function ModelsBrowser({ initial }: { initial?: ModelsData }) {
 
   if (!data) {
     return (
-      <p style={{ fontFamily: mono, color: "var(--ink-1)", fontSize: "13px", padding: "48px 0" }}>
+      <p style={{ fontFamily: mono, color: "var(--muted-dim)", fontSize: "13px", padding: "48px 0" }}>
         Loading {""}index…
       </p>
     )
@@ -194,8 +193,8 @@ export function ModelsBrowser({ initial }: { initial?: ModelsData }) {
 
   const th = {
     fontFamily: mono,
-    fontSize: "10px",
-    color: "var(--ink-1)",
+    fontSize: "12px",
+    color: "var(--muted-dim)",
     letterSpacing: "0.12em",
     textTransform: "uppercase" as const,
     textAlign: "left" as const,
@@ -218,7 +217,7 @@ export function ModelsBrowser({ initial }: { initial?: ModelsData }) {
       <style>{`
         a.ms-link { color: inherit; text-decoration: none; }
         a.ms-link:hover { text-decoration: underline; text-underline-offset: 2px; }
-        a.ms-out { color: var(--ink-1); text-decoration: none; }
+        a.ms-out { color: var(--muted-dim); text-decoration: none; }
         a.ms-out:hover { color: var(--fg); }
       `}</style>
 
@@ -226,12 +225,13 @@ export function ModelsBrowser({ initial }: { initial?: ModelsData }) {
       <div style={{ display: "flex", flexWrap: "wrap", gap: "8px", marginBottom: "24px" }}>
         <input
           type="text"
+          aria-label="Search models, labs, families"
           placeholder="Search models, labs, families…"
           value={search}
           onChange={(e) => updateSearch(e.target.value)}
           style={{ ...inputStyle, flex: "1 1 260px", borderColor: "var(--border)" }}
         />
-        <select value={lab} onChange={(e) => updateLab(e.target.value)} style={selectStyle}>
+        <select aria-label="Lab" value={lab} onChange={(e) => updateLab(e.target.value)} style={selectStyle}>
           <option value="">All labs</option>
           {data.labs.map((l) => (
             <option key={l} value={l}>
@@ -239,12 +239,12 @@ export function ModelsBrowser({ initial }: { initial?: ModelsData }) {
             </option>
           ))}
         </select>
-        <select value={sortBy} onChange={(e) => updateSort(e.target.value)} style={selectStyle}>
+        <select aria-label="Sort models" value={sortBy} onChange={(e) => updateSort(e.target.value)} style={selectStyle}>
           <option value="newest">Newest</option>
           <option value="context">Longest context</option>
           <option value="cheapest">Cheapest input</option>
           <option value="priciest">Priciest input</option>
-          <option value="name">Name A–Z</option>
+          <option value="name">Name A-Z</option>
         </select>
         <Toggle on={reasoningOnly} label="Reasoning" onClick={toggleReasoning} />
         <Toggle on={toolsOnly} label="Tools" onClick={toggleTools} />
@@ -255,8 +255,8 @@ export function ModelsBrowser({ initial }: { initial?: ModelsData }) {
       <div
         style={{
           fontFamily: mono,
-          fontSize: "11px",
-          color: "var(--ink-1)",
+          fontSize: "12px",
+          color: "var(--muted-dim)",
           letterSpacing: "0.08em",
           textTransform: "uppercase",
           marginBottom: "12px",
@@ -290,15 +290,15 @@ export function ModelsBrowser({ initial }: { initial?: ModelsData }) {
                     href={m.gated && m.gatedLink ? m.gatedLink : `${DEV}/models/${m.id}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    title={m.gated ? `${m.name} — trusted access only` : `${m.name} on models.dev`}
+                    title={m.gated ? `${m.name}, trusted access only` : `${m.name} on models.dev`}
                   >
                     {m.name}
                   </a>
                   {m.openWeights && (
-                    <span style={{ color: "var(--ink-1)", marginLeft: "8px", fontSize: "10px" }}>OW</span>
+                    <span style={{ color: "var(--muted-dim)", marginLeft: "8px", fontSize: "12px" }}>OW</span>
                   )}
                   {m.gated && (
-                    <span style={{ color: "var(--ink-1)", marginLeft: "8px", fontSize: "10px", letterSpacing: "0.08em" }}>GATED</span>
+                    <span style={{ color: "var(--muted-dim)", marginLeft: "8px", fontSize: "12px", letterSpacing: "0.08em" }}>GATED</span>
                   )}
                 </td>
                 <td style={{ ...td, color: "var(--ink-4)" }}>
@@ -316,7 +316,7 @@ export function ModelsBrowser({ initial }: { initial?: ModelsData }) {
                       className="ms-link"
                       href={LAB_SKILLS[m.lab]}
                       title={`Skills that run on ${m.lab}'s agent runtime`}
-                      style={{ color: "var(--ink-1)", marginLeft: "8px", fontSize: "10px", letterSpacing: "0.08em" }}
+                      style={{ color: "var(--muted-dim)", marginLeft: "8px", fontSize: "12px", letterSpacing: "0.08em" }}
                     >
                       SKILLS
                     </a>
@@ -325,15 +325,15 @@ export function ModelsBrowser({ initial }: { initial?: ModelsData }) {
                 <td style={td}>{fmtContext(m.context)}</td>
                 <td style={td}>{fmtCost(m.costIn)}</td>
                 <td style={td}>{fmtCost(m.costOut)}</td>
-                <td style={{ ...td, color: "var(--ink-4)", fontSize: "10px", letterSpacing: "0.06em" }}>
+                <td style={{ ...td, color: "var(--ink-4)", fontSize: "12px", letterSpacing: "0.06em" }}>
                   {[m.reasoning && "RSN", m.toolCall && "TOOL", m.attachment && "FILE"]
                     .filter(Boolean)
-                    .join(" · ") || "—"}
+                    .join(" · ") || "-"}
                 </td>
-                <td style={{ ...td, color: "var(--ink-4)", fontSize: "10px" }}>
+                <td style={{ ...td, color: "var(--ink-4)", fontSize: "12px" }}>
                   {m.modIn.join("+")}→{m.modOut.join("+")}
                 </td>
-                <td style={{ ...td, color: "var(--ink-4)" }}>{m.released ?? "—"}</td>
+                <td style={{ ...td, color: "var(--ink-4)" }}>{m.released ?? "-"}</td>
                 <td style={td}>
                   {m.gated ? (
                     <a
@@ -341,7 +341,7 @@ export function ModelsBrowser({ initial }: { initial?: ModelsData }) {
                       href={m.gatedLink ?? "#"}
                       target="_blank"
                       rel="noopener noreferrer"
-                      title="No public provider — trusted access program only"
+                      title="No public provider, trusted access program only"
                     >
                       gated ↗
                     </a>
@@ -368,7 +368,7 @@ export function ModelsBrowser({ initial }: { initial?: ModelsData }) {
           onClick={() => setLimit(limit + PAGE)}
           style={{
             fontFamily: mono,
-            fontSize: "11px",
+            fontSize: "12px",
             letterSpacing: "0.08em",
             textTransform: "uppercase",
             padding: "12px 24px",

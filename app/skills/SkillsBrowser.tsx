@@ -76,7 +76,7 @@ export function SkillsBrowser({ skills, categories, platforms }: SkillsBrowserPr
       result = result.filter((s) => priceDisplay(s) === "Free")
     } else if (priceFilter === "paid") {
       // Paid = a concrete non-free price. Unpriced/indexed listings are neither
-      // free nor paid — they must not be swept into "Paid only".
+      // free nor paid. They must not be swept into "Paid only".
       result = result.filter((s) => !isUnpriced(s) && priceDisplay(s) !== "Free")
     }
 
@@ -123,13 +123,12 @@ export function SkillsBrowser({ skills, categories, platforms }: SkillsBrowserPr
     fontFamily: "var(--font-jetbrains-mono), monospace",
     fontSize: "12px",
     padding: "7px 10px",
-    outline: "none",
     width: "100%",
   } as React.CSSProperties
 
   const labelStyle = {
     fontFamily: "var(--font-jetbrains-mono), monospace",
-    fontSize: "10px",
+    fontSize: "12px",
     fontWeight: 600,
     color: "var(--fg)",
     letterSpacing: "0.08em",
@@ -155,8 +154,9 @@ export function SkillsBrowser({ skills, categories, platforms }: SkillsBrowserPr
       <aside style={{ position: "sticky", top: "72px" }}>
         {/* Search */}
         <div style={{ marginBottom: "24px" }}>
-          <label style={labelStyle}>Search</label>
+          <label htmlFor="skills-search" style={labelStyle}>Search</label>
           <input
+            id="skills-search"
             type="text"
             placeholder="skill name, tag, author…"
             value={search}
@@ -167,8 +167,9 @@ export function SkillsBrowser({ skills, categories, platforms }: SkillsBrowserPr
 
         {/* Category */}
         <div style={{ marginBottom: "24px" }}>
-          <label style={labelStyle}>Category</label>
+          <label htmlFor="skills-category" style={labelStyle}>Category</label>
           <select
+            id="skills-category"
             value={selectedCategory}
             onChange={(e) => setSelectedCategory(e.target.value)}
             style={{ ...inputStyle, cursor: "pointer" }}
@@ -184,8 +185,9 @@ export function SkillsBrowser({ skills, categories, platforms }: SkillsBrowserPr
 
         {/* Platform */}
         <div style={{ marginBottom: "24px" }}>
-          <label style={labelStyle}>Platform</label>
+          <label htmlFor="skills-platform" style={labelStyle}>Platform</label>
           <select
+            id="skills-platform"
             value={selectedPlatform}
             onChange={(e) => setSelectedPlatform(e.target.value)}
             style={{ ...inputStyle, cursor: "pointer" }}
@@ -286,7 +288,7 @@ export function SkillsBrowser({ skills, categories, platforms }: SkillsBrowserPr
             onClick={clearFilters}
             style={{
               fontFamily: "var(--font-jetbrains-mono), monospace",
-              fontSize: "11px",
+              fontSize: "12px",
               color: "var(--fg)",
               backgroundColor: "transparent",
               border: "1px solid var(--bg)",
@@ -305,14 +307,7 @@ export function SkillsBrowser({ skills, categories, platforms }: SkillsBrowserPr
       {/* Main grid */}
       <div>
         {/* Sort + count row */}
-        <div
-          style={{
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "space-between",
-            marginBottom: "20px",
-          }}
-        >
+        <div className="ss-skills-toolbar">
           <span
             style={{
               fontFamily: "var(--font-jetbrains-mono), monospace",
@@ -321,14 +316,15 @@ export function SkillsBrowser({ skills, categories, platforms }: SkillsBrowserPr
               display: "flex",
               flexDirection: "column",
               gap: "2px",
+              minWidth: 0,
             }}
           >
             {filtered.length} results
-            <span style={{ fontSize: "10px", color: "var(--ink-2)" }}>
+            <span style={{ fontSize: "12px", color: "var(--muted-dim)" }}>
               Install &amp; star counts are periodic snapshots, not live
             </span>
           </span>
-          <div style={{ display: "flex", alignItems: "center", gap: "14px" }}>
+          <div className="ss-skills-toolbar-controls">
             {/* View toggle */}
             <div style={{ display: "flex", border: "1px solid var(--border)", borderRadius: "4px", overflow: "hidden" }}>
               {(["grid", "leaderboard"] as const).map((v) => (
@@ -337,7 +333,7 @@ export function SkillsBrowser({ skills, categories, platforms }: SkillsBrowserPr
                   onClick={() => setView(v)}
                   style={{
                     fontFamily: "var(--font-jetbrains-mono), monospace",
-                    fontSize: "10px",
+                    fontSize: "12px",
                     letterSpacing: "0.06em",
                     textTransform: "uppercase",
                     padding: "5px 10px",
@@ -353,17 +349,19 @@ export function SkillsBrowser({ skills, categories, platforms }: SkillsBrowserPr
             </div>
 
             <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
-              <span
+              <label
+                htmlFor="skills-sort"
                 style={{
                   fontFamily: "var(--font-jetbrains-mono), monospace",
-                  fontSize: "10px",
+                  fontSize: "12px",
                   color: "var(--fg)",
                   letterSpacing: "0.06em",
                 }}
               >
                 SORT
-              </span>
+              </label>
               <select
+                id="skills-sort"
                 value={sortBy}
                 onChange={(e) => setSortBy(e.target.value)}
                 style={{
@@ -372,16 +370,15 @@ export function SkillsBrowser({ skills, categories, platforms }: SkillsBrowserPr
                   borderRadius: "4px",
                   color: "var(--fg)",
                   fontFamily: "var(--font-jetbrains-mono), monospace",
-                  fontSize: "11px",
+                  fontSize: "12px",
                   padding: "5px 8px",
                   cursor: "pointer",
-                  outline: "none",
                 }}
               >
                 <option value="installs">Most installed</option>
                 <option value="trend">Trending ↑</option>
                 <option value="stars">Most starred</option>
-                <option value="name">Name A–Z</option>
+                <option value="name">Name A-Z</option>
                 <option value="newest">Newest</option>
               </select>
             </div>
@@ -411,7 +408,7 @@ export function SkillsBrowser({ skills, categories, platforms }: SkillsBrowserPr
               onClick={clearFilters}
               style={{
                 fontFamily: "var(--font-jetbrains-mono), monospace",
-                fontSize: "11px",
+                fontSize: "12px",
                 color: "var(--fg)",
                 backgroundColor: "transparent",
                 border: "none",

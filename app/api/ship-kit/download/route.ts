@@ -6,17 +6,17 @@
  * Supabase signed URL for the Ship Kit zip.
  *
  * Verification: session exists, payment_status === "paid", and a line item
- * matches the ship-kit price ID. No accounts, no cookies — the session id
+ * matches the ship-kit price ID. No accounts, no cookies, the session id
  * in the buyer's redirect URL is the proof of purchase. Sessions are
  * retrievable long-term, so the download link in the receipt keeps working.
  *
  * Env (Vercel, server-only):
- *   STRIPE_SECRET_KEY          — already required by the checkout rail
- *   SUPABASE_SERVICE_ROLE_KEY  — storage signing (private bucket)
- *   NEXT_PUBLIC_SUPABASE_URL   — already set
+ *   STRIPE_SECRET_KEY         , already required by the checkout rail
+ *   SUPABASE_SERVICE_ROLE_KEY , storage signing (private bucket)
+ *   NEXT_PUBLIC_SUPABASE_URL  , already set
  *
  * Storage object: products/ship-kit/ship-kit-v1.0.0.zip (private bucket
- * "products" — see scripts/upload-ship-kit.mjs).
+ * "products", see scripts/upload-ship-kit.mjs).
  */
 
 import { NextResponse } from "next/server"

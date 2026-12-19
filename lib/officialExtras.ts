@@ -1,15 +1,15 @@
-// HAND-CURATED — official makers shipping first-party skills that skills.sh
+// HAND-CURATED, official makers shipping first-party skills that skills.sh
 // has NOT (yet) flagged on its /official page. Counts are real, pulled from
-// each maker's skills.sh maker page — we never invent.
+// each maker's skills.sh maker page. We never invent.
 //
 // NOT touched by scripts/refresh-official.mjs. If skills.sh later adds a maker
-// to /official, the weekly refresh picks it up — delete the duplicate here.
+// to /official, the weekly refresh picks it up, delete the duplicate here.
 // Re-verify counts when touching this file (see `verified` per entry).
 
 import type { OfficialMaker } from "./official"
 
 export interface OfficialExtra extends OfficialMaker {
-  /** Maker homepage — primary card link. */
+  /** Maker homepage, primary card link. */
   site: string
   /** The first-party agent/product the skills teach. Rendered as a second link. */
   product?: { label: string; url: string }

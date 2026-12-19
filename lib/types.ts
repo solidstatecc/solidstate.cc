@@ -1,4 +1,4 @@
-// Solid State — Skill type definitions
+// Solid State: Skill type definitions
 // Replaces lib/types.ts on solidstatecc/solidstate.cc.
 //
 // Changes from the old version:
@@ -8,7 +8,7 @@
 //   3. Adds `status` so we can ship a skill record before the build is done
 //      ("planned" → "alpha" → "stable").
 //   4. Removes the `verified: true` boolean facade in favor of a `provenance`
-//      enum — verification is meaningful, a checkbox is decorative.
+//      enum, verification is meaningful, a checkbox is decorative.
 //   5. Stats are now optional. No record may carry a non-zero install count
 //      that isn't backed by a real telemetry source.
 
@@ -26,7 +26,7 @@ export type Platform =
   | "generic"
 
 /**
- * Display names for platforms — the real agent names, matching lib/agents.ts.
+ * Display names for platforms, the real agent names, matching lib/agents.ts.
  * "generic" is a skill tag (runs on any spec-compliant runtime), not a runtime.
  */
 export const PLATFORM_LABEL: Record<Platform, string> = {
@@ -68,10 +68,10 @@ export type Status = "planned" | "alpha" | "beta" | "stable" | "deprecated"
 /**
  * Provenance replaces the old `verified` boolean. It's a single source of
  * truth for "what do we actually know about this skill?"
- *   - "first-party"  — Solid State authored, repo under our control
- *   - "audited"      — third-party, but we read the code and stand behind it
- *   - "indexed"      — third-party, listed for discovery, no audit
- *   - "mirrored"     — third-party MIT/Apache, hosted by us, attribution intact
+ *   - "first-party" : Solid State authored, repo under our control
+ *   - "audited"     , third-party, but we read the code and stand behind it
+ *   - "indexed"     , third-party, listed for discovery, no audit
+ *   - "mirrored"    , third-party MIT/Apache, hosted by us, attribution intact
  */
 export type Provenance = "first-party" | "audited" | "indexed" | "mirrored"
 

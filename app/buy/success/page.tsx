@@ -19,7 +19,7 @@ function SuccessInner() {
       <div
         style={{
           fontFamily: "var(--font-jetbrains-mono), monospace",
-          fontSize: "11px",
+          fontSize: "12px",
           color: "var(--ink-4)",
           letterSpacing: "0.1em",
           textTransform: "uppercase",

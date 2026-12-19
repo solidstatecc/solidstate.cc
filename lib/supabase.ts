@@ -1,7 +1,7 @@
 import { createClient, type SupabaseClient } from "@supabase/supabase-js"
 
 /**
- * Public Supabase client. Uses the publishable (anon) key — safe for
+ * Public Supabase client. Uses the publishable (anon) key, safe for
  * client-side use. RLS policies enforce what each role can do.
  *
  * Lazy-initialized so module evaluation never throws at build time

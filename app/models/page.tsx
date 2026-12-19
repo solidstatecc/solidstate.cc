@@ -11,7 +11,7 @@ const initial = { ...full, rows: full.rows.slice(0, 100) }
 export const metadata: Metadata = {
   title: "Model Index",
   description:
-    "Every AI model your agent can run — context windows, pricing, reasoning and tool support. Indexed from the open models.dev database.",
+    "Every AI model your agent can run: context windows, pricing, reasoning and tool support. Indexed from the open models.dev database.",
 }
 
 const mono = "var(--font-jetbrains-mono), monospace"
@@ -28,18 +28,6 @@ export default function ModelsPage() {
           borderBottom: "1px solid var(--border)",
         }}
       >
-        <div
-          style={{
-            fontFamily: mono,
-            fontSize: "11px",
-            color: "var(--ink-1)",
-            letterSpacing: "0.16em",
-            textTransform: "uppercase",
-            marginBottom: "20px",
-          }}
-        >
-          Models
-        </div>
         <h1
           style={{
             fontFamily: mono,
@@ -56,7 +44,7 @@ export default function ModelsPage() {
           one table.
         </h1>
         <p style={{ fontSize: "15px", color: "var(--ink-4)", maxWidth: "580px", lineHeight: 1.6, margin: 0 }}>
-          Skills run on models. This is the catalog —{" "}
+          Skills run on models. This is the catalog:{" "}
           {MODELS_META.models.toLocaleString("en-US")} models from {MODELS_META.labs} labs,
           served across {MODELS_META.providers} providers. Context, capabilities, and the
           maker&apos;s first-party price. Rows link to{" "}
@@ -64,7 +52,7 @@ export default function ModelsPage() {
             models.dev
           </a>{" "}
           for full provider pricing. Last capture {MODELS_META.captured}.
-          Labs with a skills-capable runtime carry a SKILLS link —{" "}
+          Labs with a skills-capable runtime carry a SKILLS link:{" "}
           <a href="/skills?platform=grok" style={{ color: "var(--ink-8)" }}>
             Grok
           </a>{" "}

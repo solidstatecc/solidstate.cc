@@ -1,4 +1,4 @@
-// Solid State — sitemap, generated from the same lib data as the site.
+// Solid State, sitemap, generated from the same lib data as the site.
 // Add a skill, a glossary term, or an agent and this updates on the next build.
 
 import type { MetadataRoute } from "next"

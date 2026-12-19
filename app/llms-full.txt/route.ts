@@ -1,7 +1,7 @@
 import { buildLlmsFull } from "@/lib/llms"
 
 // Built from lib data, assembled per request. Was weekly ISR, but Vercel's
-// ISR cache persists across deploys — content changes sat stale up to 7 days
+// ISR cache persists across deploys, content changes sat stale up to 7 days
 // after shipping. Pure in-memory string build, so per-request costs nothing.
 export const dynamic = "force-dynamic"
 

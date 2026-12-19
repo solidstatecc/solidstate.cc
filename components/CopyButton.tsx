@@ -25,7 +25,7 @@ export function CopyButton({ text, label = "Copy" }: CopyButtonProps) {
       onClick={handleCopy}
       style={{
         fontFamily: "var(--font-jetbrains-mono), monospace",
-        fontSize: "11px",
+        fontSize: "12px",
         fontWeight: 600,
         color: copied ? "var(--fg)" : "var(--fg)",
         backgroundColor: "transparent",

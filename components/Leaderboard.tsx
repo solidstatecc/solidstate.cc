@@ -7,7 +7,7 @@ import { formatInstalls, isClawhubSource } from "@/lib/format"
  * Ranked leaderboard, inspired by skills.sh. Honest by construction:
  * every number shown is real. Install counts come from skills.sh telemetry
  * (or first-party stats); "Trending" is a real flag (on the live 24h board),
- * not a modeled curve. Rows without a measured install count show "—".
+ * not a modeled curve. Rows without a measured install count show "-".
  */
 export function Leaderboard({ skills }: { skills: Skill[] }) {
   return (
@@ -22,10 +22,10 @@ export function Leaderboard({ skills }: { skills: Skill[] }) {
           padding: "10px 16px",
           borderBottom: "1px solid var(--border)",
           fontFamily: "var(--font-jetbrains-mono), monospace",
-          fontSize: "10px",
+          fontSize: "12px",
           letterSpacing: "0.08em",
           textTransform: "uppercase",
-          color: "var(--ink-2)",
+          color: "var(--muted-dim)",
         }}
       >
         <span>#</span>
@@ -59,7 +59,7 @@ export function Leaderboard({ skills }: { skills: Skill[] }) {
               style={{
                 fontFamily: "var(--font-jetbrains-mono), monospace",
                 fontSize: "12px",
-                color: i < 3 ? "var(--fg)" : "var(--ink-1)",
+                color: i < 3 ? "var(--fg)" : "var(--muted-dim)",
                 fontWeight: i < 3 ? 700 : 400,
               }}
             >
@@ -85,8 +85,8 @@ export function Leaderboard({ skills }: { skills: Skill[] }) {
                 style={{
                   display: "block",
                   fontFamily: "var(--font-jetbrains-mono), monospace",
-                  fontSize: "11px",
-                  color: "var(--ink-2)",
+                  fontSize: "12px",
+                  color: "var(--muted-dim)",
                   overflow: "hidden",
                   textOverflow: "ellipsis",
                   whiteSpace: "nowrap",
@@ -101,7 +101,7 @@ export function Leaderboard({ skills }: { skills: Skill[] }) {
                 <span
                   style={{
                     fontFamily: "var(--font-jetbrains-mono), monospace",
-                    fontSize: "10px",
+                    fontSize: "12px",
                     color: "var(--fg)",
                     border: "1px solid var(--border-2)",
                     borderRadius: "3px",
@@ -113,7 +113,7 @@ export function Leaderboard({ skills }: { skills: Skill[] }) {
                   ↑<span className="ss-lb-trendword"> Trending</span>
                 </span>
               ) : (
-                <span style={{ color: "var(--border-2)", fontSize: "11px" }}>—</span>
+                <span style={{ color: "var(--border-2)", fontSize: "12px" }}>-</span>
               )}
             </span>
 
@@ -131,7 +131,7 @@ export function Leaderboard({ skills }: { skills: Skill[] }) {
                   {formatInstalls(installs)}
                   {isClawhubSource(skill.source) ? " ClawHub" : ""}
                 </span>
-              ) : "—"}
+              ) : "-"}
             </span>
           </Link>
         )

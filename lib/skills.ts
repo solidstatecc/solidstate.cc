@@ -1,4 +1,4 @@
-// Solid State — Skills directory data
+// Solid State: Skills directory data
 // Replaces lib/skills.ts on solidstatecc/solidstate.cc.
 //
 // Honesty rules baked in:
@@ -15,7 +15,7 @@ import { hermesListings } from "./hermes"
 import { mcpServers } from "./mcp"
 
 // ---------------------------------------------------------------------------
-// ORIGINALS — Solid State authored. Start with the three flagships from the
+// ORIGINALS: Solid State authored. Start with the three flagships from the
 // audit. Status = "planned" until the SKILL.md is published to a real repo.
 // ---------------------------------------------------------------------------
 
@@ -26,16 +26,16 @@ const originals: Skill[] = [
     slug: "skill-provenance",
     kind: "original",
     description:
-      "Vet a third-party agent skill before you install or run it. Checks provenance, license, pinning, hidden or injected instructions, dependency/supply-chain risks, and dangerous capabilities — then returns RUN / REVIEW / DO NOT RUN.",
-    longDescription: `Skill Provenance reads a third-party skill before it runs with your agent's hands — and tells you whether to trust it.
+      "Vet a third-party agent skill before you install or run it. Checks provenance, license, pinning, hidden or injected instructions, dependency/supply-chain risks, and dangerous capabilities, then returns RUN / REVIEW / DO NOT RUN.",
+    longDescription: `Skill Provenance reads a third-party skill before it runs with your agent's hands, and tells you whether to trust it.
 
 **Inputs:** a skill folder (the one with SKILL.md) or a repo you've already cloned.
 
 **Checks:** provenance (real, reachable source; pinned to a commit or floating), license (declared, a recognized SPDX id), instruction integrity (injected or override directives in the skill's own text), hidden & obfuscated text (zero-width characters, encoded payloads), capabilities / blast radius (shell, network, secrets, file writes), dependencies & supply chain (install hooks, typosquats, unpinned or off-registry deps), declared-vs-actual (does the code do more than the description admits), exfiltration paths (a secret read plus an outbound call), and trigger scope.
 
-**Output:** a line-per-check report and one verdict — RUN / REVIEW / DO NOT RUN — with the exact reasons and what to resolve first, plus a machine-readable JSON verdict for CI. Read-only: no network, no credentials.
+**Output:** a line-per-check report and one verdict: RUN / REVIEW / DO NOT RUN, with the exact reasons and what to resolve first, plus a machine-readable JSON verdict for CI. Read-only: no network, no credentials.
 
-The install-side gate; its sibling publish-audit is the publish-side one. Marketplaces rank by stars — this ranks by what the code actually does. Read the skill before you run it.`,
+The install-side gate; its sibling publish-audit is the publish-side one. Marketplaces rank by stars. This ranks by what the code actually does. Read the skill before you run it.`,
     author: "Solid State",
     version: "0.3.0",
     platforms: ["claude", "openclaw", "nemoclaw", "antigravity", "generic"],
@@ -55,16 +55,16 @@ The install-side gate; its sibling publish-audit is the publish-side one. Market
     slug: "spacex-daily-briefing",
     kind: "original",
     description:
-      "A daily investor-grade briefing on SpaceX (now public as SPCX, merged with xAI). Live X + web search across the stock, Starlink, and the xAI/Grok AI segment — with Nasdaq/Yahoo analyst targets, SEC filings, and Kalshi prediction-market odds — distilled into a tight, price-moving, sourced brief.",
+      "A daily investor-grade briefing on SpaceX (now public as SPCX, merged with xAI). Live X + web search across the stock, Starlink, and the xAI/Grok AI segment, with Nasdaq/Yahoo analyst targets, SEC filings, and Kalshi prediction-market odds, distilled into a tight, price-moving, sourced brief.",
     longDescription: `SpaceX Daily Briefing turns Grok (or any Claude-compatible agent) into a daily intelligence desk for SpaceX, post-IPO ticker **SPCX**.
 
-**Scope:** the full combined entity after the February 2026 xAI merger — launch & Starship, Starlink, Starshield, Dragon, the Terafab chip effort, plus xAI/Grok and X.
+**Scope:** the full combined entity after the February 2026 xAI merger, launch & Starship, Starlink, Starshield, Dragon, the Terafab chip effort, plus xAI/Grok and X.
 
 **Sources:** a live X scrape (\`x_keyword_search\` / \`x_semantic_search\`), web search for the SPCX quote and news, Nasdaq + Yahoo Finance for analyst targets, the YouTube hashtag feeds, SEC EDGAR (8-K / Form 4 / lockup), and Kalshi prediction-market odds. Background from spacex.com and Wikipedia.
 
-**Output:** a tiered, price-moving-first brief — one-line read (≤18 words), a ≤5-bullet TL;DR, a scannable key-metrics block, what-moved-today, segment watch (Starlink and xAI/Grok lead), social & video pulse, catalysts & risks, and inline-cited sources — tight enough to read in ~2 minutes. It reads yesterday's brief and reports only the delta.
+**Output:** a tiered, price-moving-first brief, one-line read (≤18 words), a ≤5-bullet TL;DR, a scannable key-metrics block, what-moved-today, segment watch (Starlink and xAI/Grok lead), social & video pulse, catalysts & risks, and inline-cited sources, tight enough to read in ~2 minutes. It reads yesterday's brief and reports only the delta.
 
-Built with an anti-fabrication rule: it states only numbers it sourced that run, separates confirmed facts from chatter, and never invents a quote. Informational only — not financial advice. Discloses that Grok/xAI now sits inside the SPCX entity.`,
+Built with an anti-fabrication rule: it states only numbers it sourced that run, separates confirmed facts from chatter, and never invents a quote. Informational only, not financial advice. Discloses that Grok/xAI now sits inside the SPCX entity.`,
     author: "Solid State",
     version: "1.3.1",
     platforms: ["claude", "openclaw", "nemoclaw", "antigravity", "generic"],
@@ -89,9 +89,9 @@ Built with an anti-fabrication rule: it states only numbers it sourced that run,
 
 **Inputs:** a vertical (e.g. "home office gear"), an optional commission floor, an optional language/region filter.
 
-**Outputs:** a ranked CSV + markdown brief with — for each sub-niche — commission rate, top affiliate programs, current SERP top-10 snapshot, content gap analysis, trend slope (12mo), and a difficulty score. Includes a "first 5 posts" outline for the top three picks.
+**Outputs:** a ranked CSV + markdown brief with, for each sub-niche, commission rate, top affiliate programs, current SERP top-10 snapshot, content gap analysis, trend slope (12mo), and a difficulty score. Includes a "first 5 posts" outline for the top three picks.
 
-Built on Solid State's own niche-discovery workflow. Does not invent commission data — pulls from public affiliate-network listings and is explicit when a number is estimated vs. observed.
+Built on Solid State's own niche-discovery workflow. Does not invent commission data. It pulls from public affiliate-network listings and is explicit when a number is estimated vs. observed.
 
 Use when you're standing up a new affiliate site, expanding an existing one into adjacent verticals, or sanity-checking a niche idea before committing to content production.`,
     author: "Solid State",
@@ -114,7 +114,7 @@ Use when you're standing up a new affiliate site, expanding an existing one into
     kind: "original",
     description:
       "Fair, structured 1v1 comparison between two AI tools. Pricing, features, real-world performance, switching cost, who-it's-for.",
-    longDescription: `AI Tool Compare produces a head-to-head comparison between any two AI tools — no SEO fluff, no affiliate-influenced rankings.
+    longDescription: `AI Tool Compare produces a head-to-head comparison between any two AI tools, no SEO fluff, no affiliate-influenced rankings.
 
 **Outputs:** a long-form post + a tradeoff matrix + a "who should pick which" decision tree. Each claim is sourced from primary documentation, pricing pages, or a named third-party benchmark. Marketing copy from vendors is quoted, not paraphrased as fact.
 
@@ -141,7 +141,7 @@ Use when you need to publish a comparison post that survives reader scrutiny, or
     kind: "original",
     description:
       "Solid State's signature voice applied to research briefs. Anti-buzzword filter, evidence-graded claims, no corporate residue.",
-    longDescription: `Hyper-Rational Brief is the brief format Solid State actually uses internally — productized as a skill.
+    longDescription: `Hyper-Rational Brief is the brief format Solid State actually uses internally, productized as a skill.
 
 Every claim is graded: **observed** (primary source), **inferred** (reasoning chain shown), or **opinion** (labeled as such). The output strips marketing-speak and the AI-writing tells (em-dashes everywhere, "delve", "navigate the landscape", "in today's fast-paced world", etc.).
 
@@ -170,13 +170,13 @@ Use for competitive briefs, market sizings, decision memos, or any moment you'd 
       "Pre-publish audit for ClawHub skills. Nine checks, one verdict: READY or FIX FIRST. Pass the security scan on the first upload.",
     longDescription: `Skill Auditor is the check before you publish. Not after the rejection.
 
-ClawHub scans every release, and new releases stay hidden until the scan clears. The most common hold: code that reads a credential the frontmatter never declared. This skill catches that — and eight checks more — while you can still fix it.
+ClawHub scans every release, and new releases stay hidden until the scan clears. The most common hold: code that reads a credential the frontmatter never declared. This skill catches that, and eight checks more, while you can still fix it.
 
 **The nine checks:** structure, slug, required frontmatter, runtime metadata reconciliation (every env var and binary the code touches vs. what's declared), secrets, license + pricing, instructions quality, trigger quality (IF/THEN descriptions, negative triggers), and staleness resistance.
 
-**Output:** a line-by-line report with the exact fix per failure, ending in one verdict — READY or FIX FIRST. No network calls. No credentials. It reads files and reasons.
+**Output:** a line-by-line report with the exact fix per failure, ending in one verdict: READY or FIX FIRST. No network calls. No credentials. It reads files and reasons.
 
-Every skill Solid State lists passes this gate before shipping. The first skill through it: itself — scan Pass on the first upload.
+Every skill Solid State lists passes this gate before shipping. The first skill through it: itself, scan Pass on the first upload.
 
 Live on [ClawHub](https://clawhub.ai/solidstate/publish-audit). Free, MIT-0.`,
     author: "Solid State",
@@ -200,16 +200,16 @@ Live on [ClawHub](https://clawhub.ai/solidstate/publish-audit). Free, MIT-0.`,
     slug: "paper-scout",
     kind: "original",
     description:
-      "Find and verify real research papers through a keyless index — no login or API key from a normal IP. Search by topic or method, map a field's citation graph, pull the in-body passages that prove a claim, or scan GitHub for engineering prior art. Grounds every answer in papers the index actually returns — never invents titles or arXiv IDs.",
+      "Find and verify real research papers through a keyless index, no login or API key from a normal IP. Search by topic or method, map a field's citation graph, pull the in-body passages that prove a claim, or scan GitHub for engineering prior art. Grounds every answer in papers the index actually returns, never invents titles or arXiv IDs.",
     longDescription: `Agents hallucinate citations. Paper Scout reads the papers first.
 
-**Five moves over one keyless index:** \`search\` (semantic search over abstracts), \`similar\` (turn one hit into its family — references, citers, or neighbours), \`inspect\` (canonical metadata for one paper), \`read\` (the in-body passages that answer a specific question — this is how you verify), and \`github\` (issues / PRs / READMEs for engineering prior art).
+**Five moves over one keyless index:** \`search\` (semantic search over abstracts), \`similar\` (turn one hit into its family, references, citers, or neighbours), \`inspect\` (canonical metadata for one paper), \`read\` (the in-body passages that answer a specific question. This is how you verify), and \`github\` (issues / PRs / READMEs for engineering prior art).
 
-**Six use cases:** find the paper, map a field or related-work, ground a claim before you assert it (the anti-hallucination move for any writing agent), find prior art, scan what's new, and build a reading list — references are the prerequisites, citers are the frontier.
+**Six use cases:** find the paper, map a field or related-work, ground a claim before you assert it (the anti-hallucination move for any writing agent), find prior art, scan what's new, and build a reading list, references are the prerequisites, citers are the frontier.
 
-**Honest by construction:** stdlib Python, one file, no dependencies. It returns only ids, titles, and numbers the index actually returned — never an invented arXiv id. Passages come back scored, and a low score is treated as unconfirmed, not laundered into a citation. When the index can't answer, \`search\` degrades out loud to the public arXiv API with a stderr banner; the other moves print the error instead of guessing.
+**Honest by construction:** stdlib Python, one file, no dependencies. It returns only ids, titles, and numbers the index actually returned, never an invented arXiv id. Passages come back scored, and a low score is treated as unconfirmed, not laundered into a citation. When the index can't answer, \`search\` degrades out loud to the public arXiv API with a stderr banner; the other moves print the error instead of guessing.
 
-**Keyless from a normal IP.** The research index answers over plain HTTP — no login, no API key — capped per IP per day. From a datacenter or agent host it may return a 403 and ask for a key; set the free FIRECRAWL_API_KEY env var (no card) and the script adds it automatically. Optional, never a paywall. Data backend is Firecrawl's public research index — the skill, method, engine, and voice are Solid State's own.`,
+**Keyless from a normal IP.** The research index answers over plain HTTP, no login, no API key, capped per IP per day. From a datacenter or agent host it may return a 403 and ask for a key; set the free FIRECRAWL_API_KEY env var (no card) and the script adds it automatically. Optional, never a paywall. Data backend is Firecrawl's public research index, the skill, method, engine, and voice are Solid State's own.`,
     author: "Solid State",
     version: "0.1.0",
     platforms: ["claude", "openclaw", "nemoclaw", "antigravity", "generic"],
@@ -230,11 +230,11 @@ Live on [ClawHub](https://clawhub.ai/solidstate/publish-audit). Free, MIT-0.`,
     kind: "original",
     description:
       "A system, not a pile of skills. Six skills + orchestrator + shared project memory: validate, position, audit (write-mode), launch. $99 once.",
-    longDescription: `The Ship Kit is Solid State's first system-class original — the difference between owning ten tools and running one workflow.
+    longDescription: `The Ship Kit is Solid State's first system-class original, the difference between owning ten tools and running one workflow.
 
-**The glue:** a \`/ship-start\` orchestrator (two intake questions, eight-step gap analysis, four chains) and a \`.solidstate/\` project memory — four plain-markdown files every skill reads and writes. Your agent stops asking what you're building.
+**The glue:** a \`/ship-start\` orchestrator (two intake questions, eight-step gap analysis, four chains) and a \`.solidstate/\` project memory, four plain-markdown files every skill reads and writes. Your agent stops asking what you're building.
 
-**The skills:** ship-positioning (the angle, contrast pairs, the not-for list), ship-audit (write mode — patches what it flags, re-runs until READY), launch-list (fit-ranked venues + 14-day measurement window), niche-hunter, hyper-rational-brief.
+**The skills:** ship-positioning (the angle, contrast pairs, the not-for list), ship-audit (write mode, patches what it flags, re-runs until READY), launch-list (fit-ranked venues + 14-day measurement window), niche-hunter, hyper-rational-brief.
 
 niche-hunter and hyper-rational-brief are free on their own; the rest ships only in the kit. $99, one-time, updates through v1.x. Delivered as a zip; installs in Claude Code, Cowork, Cursor, OpenClaw, and Hermes.
 
@@ -275,11 +275,11 @@ The free skills stay free. This is the system around them, not a paywall in fron
 
 **The five rule families:** reasoning-display triggers (refusal risk), prescriptive step-lists (quality), missing output discipline (cost), missing boundaries (surprises), mechanics drift (rejected params, stale model strings, timeout assumptions). Every rule in rules.md carries an evidence grade and a source. Diffed against Anthropic's own migration guide and Fable fallback cookbook.
 
-**The split:** a deterministic stdlib scanner catches what regexes can catch — reproducibly. The model judges what regexes can't. Patches are approval-gated; meaning-changing patches are never auto-applied. Ends in a dated FABLE-READY verdict; re-run after patching and the verdict updates.
+**The split:** a deterministic stdlib scanner catches what regexes can catch, reproducibly. The model judges what regexes can't. Patches are approval-gated; meaning-changing patches are never auto-applied. Ends in a dated FABLE-READY verdict; re-run after patching and the verdict updates.
 
 Also inside: effort-map.md (task type → effort level, with the cost math), long-run.md (verifier subagents, anti-fabrication), memory-bootstrap.md (the lesson-file system).
 
-Built, validated, and audited via Ship Kit on the Solid State production line — Fable 5 patched its own migration. The full run is published as a case study. Rules dated 2026-06; v1.x updates included.`,
+Built, validated, and audited via Ship Kit on the Solid State production line: Fable 5 patched its own migration. The full run is published as a case study. Rules dated 2026-06; v1.x updates included.`,
     author: "Solid State",
     version: "1.0.1",
     platforms: ["claude", "hermes", "openclaw", "nemoclaw", "generic"],
@@ -309,14 +309,14 @@ Built, validated, and audited via Ship Kit on the Solid State production line �
     slug: "ai-seo-kit",
     kind: "original",
     description:
-      "Answer and generative engine optimization (AEO / GEO). Nine skills make a site legible to AI engines: audit, patch, verify — dated verdicts, every output re-checkable, zero API keys. $149 once.",
-    longDescription: `AI engines don't rank pages — they cite sources they can read, trust, and verify. Some call this AEO or GEO — answer engine optimization, generative engine optimization. Same goal: get cited. The AI SEO Kit audits your site against that standard, patches the gaps, and stamps a dated verdict.
+      "Answer and generative engine optimization (AEO / GEO). Nine skills make a site legible to AI engines: audit, patch, verify, dated verdicts, every output re-checkable, zero API keys. $149 once.",
+    longDescription: `AI engines don't rank pages. They cite sources they can read, trust, and verify. Some call this AEO or GEO, answer engine optimization, generative engine optimization. Same goal: get cited. The AI SEO Kit audits your site against that standard, patches the gaps, and stamps a dated verdict.
 
 **The nine skills:** seo-orchestrator (routes and sequences the work), ai-seo-audit (evidence-tiered findings, every row re-checkable), schema-patcher (writes JSON-LD in your stack's idiom), agent-files (llms.txt, llms-full.txt, pricing.md, AI bot groups), ai-visibility-check (runs money queries across five AI engines + recommendation strength column), index-rail (sitemap, canonicals, GSC, IndexNow), brand-clarity-check (diagnoses the gap between what AI says you are and what you are), authority-map (identifies which third-party sources AI cites in your category), ninety-day-rail (turns findings into a dated 90-day operating plan).
 
-**The framework:** Discoverability, Clarity, Authority, Trust (DCAT) — the AI Search OS model published by Semrush. Their courses sell a Semrush stack. This kit needs none of it.
+**The framework:** Discoverability, Clarity, Authority, Trust (DCAT), the AI Search OS model published by Semrush. Their courses sell a Semrush stack. This kit needs none of it.
 
-**The proof run:** solidstate.cc, 2026-06-11. Ten faults found, fourteen fixes shipped same session. 431/431 pages built clean. The eval fixtures ship with the kit — same ten faults seeded in a mini-site, a clean twin, and canned engine transcripts.
+**The proof run:** solidstate.cc, 2026-06-11. Ten faults found, fourteen fixes shipped same session. 431/431 pages built clean. The eval fixtures ship with the kit, same ten faults seeded in a mini-site, a clean twin, and canned engine transcripts.
 
 **The rules:** evidence tiers on every platform claim. No fabrication. No FAQ schema without a visible FAQ. No ratings we don't have. These are hard rules inside the skills.
 
@@ -347,7 +347,7 @@ What it does not do: content writing, keyword research, backlinks, rank tracking
 ]
 
 // ---------------------------------------------------------------------------
-// LISTINGS — Third-party, indexed for discovery only. We do not claim
+// LISTINGS: Third-party, indexed for discovery only. We do not claim
 // authorship, do not mirror code, do not proxy installs. Each entry is a
 // link to the upstream repo. License field is required.
 //
@@ -384,7 +384,7 @@ const listings: Skill[] = [
     slug: "anthropic-brand-guidelines",
     kind: "listing",
     description:
-      "Apply Anthropic's brand colors and typography to artifacts. Apache 2.0 — fork it for your own brand.",
+      "Apply Anthropic's brand colors and typography to artifacts. Apache 2.0, fork it for your own brand.",
     longDescription:
       "Anthropic's example skill that imposes brand colors, typography, and visual conventions on generated artifacts. Apache 2.0, so it's the cleanest starting point for a Visionaire / Solid State / Calibre brand-voice skill.",
     author: "anthropics",
@@ -521,7 +521,7 @@ const listings: Skill[] = [
     description:
       "Opinionated frontend design guidance for agents writing UI code. Apache 2.0.",
     longDescription:
-      "Anthropic's skill for producing reasonable frontend design defaults — layout, spacing, color, typography — when generating UI. Apache 2.0.",
+      "Anthropic's skill for producing reasonable frontend design defaults, layout, spacing, color, typography, when generating UI. Apache 2.0.",
     author: "anthropics",
     version: "see upstream",
     platforms: ["claude", "generic"],
@@ -587,7 +587,7 @@ const listings: Skill[] = [
     description:
       "Structured workflow for co-writing docs / proposals / specs with iterative refinement. Apache 2.0.",
     longDescription:
-      "Anthropic's skill for collaborative document drafting — context transfer, refinement loops, reader-fit checks. Useful as a base for any structured writing workflow.",
+      "Anthropic's skill for collaborative document drafting, context transfer, refinement loops, reader-fit checks. Useful as a base for any structured writing workflow.",
     author: "anthropics",
     version: "see upstream",
     platforms: ["claude", "generic"],
@@ -646,7 +646,7 @@ const listings: Skill[] = [
     createdAt: "2026-04-27",
   },
 
-  // -------- Anthropic source-available document skills (link only — DO NOT mirror) --------
+  // -------- Anthropic source-available document skills (link only: DO NOT mirror) --------
 
   {
     id: "anthropic-docx",
@@ -786,7 +786,7 @@ const listings: Skill[] = [
     createdAt: "2026-04-27",
   },
 
-  // -------- MIT-licensed cookbook (the entire repo is MIT — fork-friendly) --------
+  // -------- MIT-licensed cookbook (the entire repo is MIT, fork-friendly) --------
 
   {
     id: "anthropic-claude-cookbooks",
@@ -796,7 +796,7 @@ const listings: Skill[] = [
     description:
       "MIT-licensed Jupyter cookbooks: agent patterns, Agent SDK tutorials, Managed Agents, tool use, RAG, evals, the Fable 5 fallback guide. 55K+ stars (2026-11-24).",
     longDescription:
-      "Anthropic's official recipe collection — ~80 notebooks, fully MIT. The 2026 layer is the value: the Agent SDK tutorial series (00–06), the Managed Agents series (Outcomes self-grading, multiagent coordination, vault credentials), context engineering, programmatic tool calling, and the Fable 5 fallback-and-billing guide. A skills/ subfolder teaches running skills over the Messages API. registry.yaml is a machine-readable catalog of every recipe — title, path, date, categories — consumable as a feed. Every notebook is a wrap candidate.",
+      "Anthropic's official recipe collection, ~80 notebooks, fully MIT. The 2026 layer is the value: the Agent SDK tutorial series (00-06), the Managed Agents series (Outcomes self-grading, multiagent coordination, vault credentials), context engineering, programmatic tool calling, and the Fable 5 fallback-and-billing guide. A skills/ subfolder teaches running skills over the Messages API. registry.yaml is a machine-readable catalog of every recipe, title, path, date, categories, consumable as a feed. Every notebook is a wrap candidate.",
     author: "anthropics",
     version: "see upstream",
     platforms: ["claude", "generic"],
@@ -814,13 +814,13 @@ const listings: Skill[] = [
 
   {
     id: "anthropic-claude-plugins-community",
-    name: "Claude Plugins — Community Marketplace",
+    name: "Claude Plugins: Community Marketplace",
     slug: "anthropic-claude-plugins-community",
     kind: "listing",
     description:
       "Read-only mirror of Anthropic's curated community plugin marketplace for Claude Cowork & Code. Apache 2.0. Synced nightly.",
     longDescription:
-      "Hundreds of community plugins, each pre-approved by Anthropic's automated security pipeline. Single canonical marketplace.json (~1MB) that Solid State can consume as a feed and surface as listings. The fastest path to a credible directory size — and it's already vetted.",
+      "Hundreds of community plugins, each pre-approved by Anthropic's automated security pipeline. Single canonical marketplace.json (~1MB) that Solid State can consume as a feed and surface as listings. The fastest path to a credible directory size, and it's already vetted.",
     author: "anthropics",
     version: "see upstream",
     platforms: ["claude", "generic"],
@@ -835,20 +835,20 @@ const listings: Skill[] = [
   },
   {
     id: "anthropic-claude-plugins-official",
-    name: "Claude Plugins — Official Directory",
+    name: "Claude Plugins: Official Directory",
     slug: "anthropic-claude-plugins-official",
     kind: "listing",
     description:
       "Anthropic's official directory of high-quality Claude Code plugins. ~48k stars (2026-11-24). Internal plugins plus an external_plugins folder. Per-plugin licenses vary.",
     longDescription:
-      "Internal plugins built by Anthropic (agent-sdk-dev, code-review, feature-dev, mcp-server-dev, plugin-dev, pr-review-toolkit, security-guidance, skill-creator, math-olympiad, plus a full set of LSP plugins for major languages). README explicitly notes there is no top-level LICENSE — read each linked plugin's LICENSE before mirroring or installing.",
+      "Internal plugins built by Anthropic (agent-sdk-dev, code-review, feature-dev, mcp-server-dev, plugin-dev, pr-review-toolkit, security-guidance, skill-creator, math-olympiad, plus a full set of LSP plugins for major languages). README explicitly notes there is no top-level LICENSE, read each linked plugin's LICENSE before mirroring or installing.",
     author: "anthropics",
     version: "see upstream",
     platforms: ["claude", "generic"],
     categories: ["Coding", "DevOps", "AI"],
     repoUrl: "https://github.com/anthropics/claude-plugins-official",
     docsUrl: "https://code.claude.com/docs/en/plugins",
-    license: "unknown", // checked 2026-04-27: no top-level LICENSE; per-plugin licenses vary — verify each before mirroring
+    license: "unknown", // checked 2026-04-27: no top-level LICENSE; per-plugin licenses vary, verify each before mirroring
     status: "stable",
     provenance: "indexed",
     featured: false,
@@ -863,7 +863,7 @@ const listings: Skill[] = [
     description:
       "Apache 2.0 role-based plugin bundles (sales, marketing, legal, finance, data, design, etc.) for Claude Cowork. ~36.7k stars (2026-11-24).",
     longDescription:
-      "17 plugins (counted 2026-11-24) — each bundles skills, MCP connectors, and slash commands for a specific function: productivity, sales, customer-support, product-management, marketing, legal, finance, data, enterprise-search, bio-research, cowork-plugin-management, design, engineering, human-resources, operations, small-business, pdf-viewer. Plus a partner-built subdirectory. Apache 2.0, fork-friendly. These are the upstream of most plugins running in Cowork sessions today.",
+      "17 plugins (counted 2026-11-24), each bundles skills, MCP connectors, and slash commands for a specific function: productivity, sales, customer-support, product-management, marketing, legal, finance, data, enterprise-search, bio-research, cowork-plugin-management, design, engineering, human-resources, operations, small-business, pdf-viewer. Plus a partner-built subdirectory. Apache 2.0, fork-friendly. These are the upstream of most plugins running in Cowork sessions today.",
     author: "anthropics",
     version: "see upstream",
     platforms: ["claude", "generic"],
@@ -952,7 +952,7 @@ const listings: Skill[] = [
     description:
       "OpenClaw's official skill and plugin registry. Browse and install community skills. MIT.",
     longDescription:
-      "ClawHub is the upstream registry for OpenClaw skills — the canonical source-of-truth. Solid State indexes it; we are not it.",
+      "ClawHub is the upstream registry for OpenClaw skills, the canonical source-of-truth. Solid State indexes it; we are not it.",
     author: "openclaw",
     version: "see upstream",
     platforms: ["openclaw", "nemoclaw"],
@@ -974,7 +974,7 @@ const listings: Skill[] = [
     description:
       "Terminal-native email client with IMAP/SMTP. Wrap as an OpenClaw skill for agent email workflows.",
     longDescription:
-      "Maintained by soywod (now under the pimalaya org). A robust IMAP/SMTP CLI that's a good base for an email-handling skill. Solid State does not author or maintain Himalaya — this listing is a pointer to the upstream project.",
+      "Maintained by soywod (now under the pimalaya org). A robust IMAP/SMTP CLI that's a good base for an email-handling skill. Solid State does not author or maintain Himalaya. This listing is a pointer to the upstream project.",
     author: "pimalaya",
     version: "see upstream",
     platforms: ["openclaw", "nemoclaw", "generic"],
@@ -988,12 +988,12 @@ const listings: Skill[] = [
     createdAt: "2026-04-26",
   },
   // -------------------------------------------------------------------------
-  // GOOGLE — github.com/google/skills (Apache 2.0). Indexed 2026-05-28.
+  // GOOGLE, github.com/google/skills (Apache 2.0). Indexed 2026-05-28.
   // Curated subset: LLM (Gemini), data (BigQuery), compute (Cloud Run),
   // app platform (Firebase), governance (WAF: Cost Optimization).
   // Skipped: AlloyDB, Cloud SQL, GKE, the recipes, WAF Security/Reliability.
   // Position: Solid State is the runtime layer. Google's open skills run
-  // here, first-class. Not featured — originals keep the hero.
+  // here, first-class. Not featured, originals keep the hero.
   // -------------------------------------------------------------------------
   {
     id: "google-gemini-api",
@@ -1003,7 +1003,7 @@ const listings: Skill[] = [
     description:
       "Google's first-party skill for calling the Gemini API from agents. Apache 2.0.",
     longDescription:
-      "Reference for invoking Gemini models inside an agent loop — request shape, streaming, tool use, error handling. Maintained by Google as part of github.com/google/skills. Runs on Solid State alongside OpenClaw and Antigravity skills with no format conversion.",
+      "Reference for invoking Gemini models inside an agent loop, request shape, streaming, tool use, error handling. Maintained by Google as part of github.com/google/skills. Runs on Solid State alongside OpenClaw and Antigravity skills with no format conversion.",
     author: "google",
     version: "see upstream",
     platforms: ["generic"],
@@ -1025,7 +1025,7 @@ const listings: Skill[] = [
     description:
       "Google's first-party skill for agents working with BigQuery. Apache 2.0.",
     longDescription:
-      "Teaches an agent how to write, run, and reason about BigQuery jobs — dataset shape, SQL idioms, pricing-aware query patterns, common pitfalls. Maintained by Google as part of github.com/google/skills. Pairs with Solid State's data-analysis originals.",
+      "Teaches an agent how to write, run, and reason about BigQuery jobs, dataset shape, SQL idioms, pricing-aware query patterns, common pitfalls. Maintained by Google as part of github.com/google/skills. Pairs with Solid State's data-analysis originals.",
     author: "google",
     version: "see upstream",
     platforms: ["generic"],
@@ -1047,7 +1047,7 @@ const listings: Skill[] = [
     description:
       "Google's first-party skill for deploying and managing Cloud Run services. Apache 2.0.",
     longDescription:
-      "Reference for an agent operating Cloud Run — service definitions, revisions, env vars, scaling, IAM. Maintained by Google as part of github.com/google/skills. The fast path for agents that need to ship a container without becoming Kubernetes engineers.",
+      "Reference for an agent operating Cloud Run, service definitions, revisions, env vars, scaling, IAM. Maintained by Google as part of github.com/google/skills. The fast path for agents that need to ship a container without becoming Kubernetes engineers.",
     author: "google",
     version: "see upstream",
     platforms: ["generic"],
@@ -1069,7 +1069,7 @@ const listings: Skill[] = [
     description:
       "Google's first-party skill for agents building on Firebase. Apache 2.0.",
     longDescription:
-      "Teaches an agent the Firebase surface area — Auth, Firestore, Cloud Functions, Hosting. Maintained by Google as part of github.com/google/skills. Useful when the agent's job is to scaffold an app, not just describe one.",
+      "Teaches an agent the Firebase surface area: Auth, Firestore, Cloud Functions, Hosting. Maintained by Google as part of github.com/google/skills. Useful when the agent's job is to scaffold an app, not just describe one.",
     author: "google",
     version: "see upstream",
     platforms: ["generic"],
@@ -1115,7 +1115,7 @@ const listings: Skill[] = [
 // 2026-06-07), ranked together.
 
 /**
- * Grok Build is fully Claude Code-compatible with zero configuration — it
+ * Grok Build is fully Claude Code-compatible with zero configuration. It
  * reads ~/.claude/skills/, Claude plugins, and Claude marketplaces as-is
  * (docs.x.ai/build/features/skills-plugins-marketplaces, verified 2026-06-12).
  * So every skill that runs on Claude Code runs on Grok Build. Derived here,
@@ -1149,7 +1149,7 @@ export function getListings(): Skill[] {
 
 /**
  * Top skills in a category, ranked by measured installs (skills.sh telemetry).
- * Only skills with real install counts qualify — no telemetry, no rank.
+ * Only skills with real install counts qualify, no telemetry, no rank.
  */
 export function getTopByCategory(category: string, n = 5): Skill[] {
   // Rank on a skill's PRIMARY category. Secondary tags from the skills.sh
@@ -1190,7 +1190,7 @@ export const CATEGORIES = Array.from(
 
 /**
  * The 10 agent runtimes from lib/agents.ts, in directory order.
- * "generic" is intentionally not listed here — it's a skill tag meaning
+ * "generic" is intentionally not listed here. It's a skill tag meaning
  * "any spec-compliant runtime", and generic skills match every platform filter.
  */
 export const PLATFORMS = [

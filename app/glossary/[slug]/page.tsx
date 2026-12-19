@@ -65,8 +65,8 @@ export default async function GlossaryTermPage({ params }: Props) {
           <nav
             style={{
               fontFamily: "var(--font-jetbrains-mono), monospace",
-              fontSize: "11px",
-              color: "var(--ink-1)",
+              fontSize: "12px",
+              color: "var(--muted-dim)",
               display: "flex",
               alignItems: "center",
               gap: "8px",
@@ -98,8 +98,8 @@ export default async function GlossaryTermPage({ params }: Props) {
           <div
             style={{
               fontFamily: "var(--font-jetbrains-mono), monospace",
-              fontSize: "11px",
-              color: "var(--ink-1)",
+              fontSize: "12px",
+              color: "var(--muted-dim)",
               letterSpacing: "0.12em",
               textTransform: "uppercase",
               marginBottom: "16px",
@@ -166,8 +166,8 @@ export default async function GlossaryTermPage({ params }: Props) {
               <div
                 style={{
                   fontFamily: "var(--font-jetbrains-mono), monospace",
-                  fontSize: "10px",
-                  color: "var(--ink-1)",
+                  fontSize: "12px",
+                  color: "var(--muted-dim)",
                   letterSpacing: "0.12em",
                   textTransform: "uppercase",
                   marginBottom: "16px",
@@ -212,7 +212,7 @@ export default async function GlossaryTermPage({ params }: Props) {
               href="/glossary"
               style={{
                 fontFamily: "var(--font-jetbrains-mono), monospace",
-                fontSize: "11px",
+                fontSize: "12px",
                 color: "var(--ink-5)",
                 letterSpacing: "0.08em",
                 textTransform: "uppercase",

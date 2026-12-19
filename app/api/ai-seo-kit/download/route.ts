@@ -8,13 +8,13 @@
  * proof of purchase; receipt links keep working long-term.
  *
  * Env (Vercel, server-only):
- *   STRIPE_SECRET_KEY            — already required by the checkout rail
- *   STRIPE_PRICE_AI_SEO_KIT     — set after confirming the price (Dashboard)
- *   SUPABASE_SERVICE_ROLE_KEY    — storage signing (private bucket)
- *   NEXT_PUBLIC_SUPABASE_URL     — already set
+ *   STRIPE_SECRET_KEY           , already required by the checkout rail
+ *   STRIPE_PRICE_AI_SEO_KIT    , set after confirming the price (Dashboard)
+ *   SUPABASE_SERVICE_ROLE_KEY   , storage signing (private bucket)
+ *   NEXT_PUBLIC_SUPABASE_URL    , already set
  *
  * Storage object: products/ai-seo-kit/ai-seo-kit-v1.0.0.zip (private
- * bucket "products" — upload via one-shot edge-function relay or Dashboard).
+ * bucket "products", upload via one-shot edge-function relay or Dashboard).
  * Thor: upload drafts/ai-seo-kit-v1.0.0.zip to the "products" bucket under
  * the path ai-seo-kit/ai-seo-kit-v1.0.0.zip before go-live.
  */

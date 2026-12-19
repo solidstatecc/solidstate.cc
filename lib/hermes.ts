@@ -1,9 +1,9 @@
-// Solid State — Hermes Agent first-party skills, indexed 2026-06-07; paths re-verified 2026-11-24
+// Solid State: Hermes Agent first-party skills, indexed 2026-06-07; paths re-verified 2026-11-24
 // against hermes-agent@b9b36c9 (excalidraw moved to optional; ocr-and-documents and
 // duckduckgo-search removed upstream, so dropped here).
 // Source: github.com/NousResearch/hermes-agent (184K★, #1 OpenRouter app).
 // License MIT verified against the repo's actual LICENSE file (Copyright (c) 2025
-// Nous Research) — not a badge. All skills below live in that repo, so the
+// Nous Research), not a badge. All skills below live in that repo, so the
 // repo-level grant covers them. Exception: hermes-self-evolution lives in its
 // own repo (NousResearch/hermes-agent-self-evolution, MIT, added 2026-06-07).
 //
@@ -11,7 +11,7 @@
 //   - EXCLUDED red-teaming (godmode) and refusal-removal (obliteratus).
 //   - EXCLUDED Hermes-internal plumbing (kanban-*, hermes-*, yuanbao, openclaw-migration).
 //   - EXCLUDED vendor-funnel skills (blackbox, inference-sh-cli, parallel-cli).
-//   - EXCLUDED humanizer — already indexed via ClawHub (clawhub-humanizer).
+//   - EXCLUDED humanizer, already indexed via ClawHub (clawhub-humanizer).
 //   - provenance "indexed" = listed for discovery, NOT Solid-State-audited.
 //   - No per-skill install telemetry exists upstream, so no stats block. Honest > full.
 //
@@ -33,7 +33,7 @@ export const hermesListings: Skill[] = [
     kind: "listing",
     description: "YouTube transcripts to summaries, threads, and blog posts.",
     longDescription:
-      "Turns YouTube transcripts into summaries, X threads, and blog drafts. Bundled with Hermes Agent (ships pre-installed); portable to other agentskills.io-compliant runtimes. Indexed from the NousResearch/hermes-agent repo for discovery — Solid State has not audited this skill.",
+      "Turns YouTube transcripts into summaries, X threads, and blog drafts. Bundled with Hermes Agent (ships pre-installed); portable to other agentskills.io-compliant runtimes. Indexed from the NousResearch/hermes-agent repo for discovery: Solid State has not audited this skill.",
     author: "NousResearch",
     version: "0.0.0",
     platforms: ["hermes", "generic"],
@@ -57,7 +57,7 @@ export const hermesListings: Skill[] = [
     kind: "listing",
     description: "4-phase root-cause debugging: understand bugs before fixing them.",
     longDescription:
-      "A 4-phase root-cause debugging discipline — reproduce, isolate, understand, then fix. Bundled with Hermes Agent; portable to other agentskills.io-compliant runtimes. Indexed from the NousResearch/hermes-agent repo for discovery — Solid State has not audited this skill.",
+      "A 4-phase root-cause debugging discipline, reproduce, isolate, understand, then fix. Bundled with Hermes Agent; portable to other agentskills.io-compliant runtimes. Indexed from the NousResearch/hermes-agent repo for discovery: Solid State has not audited this skill.",
     author: "NousResearch",
     version: "0.0.0",
     platforms: ["hermes", "generic"],
@@ -81,7 +81,7 @@ export const hermesListings: Skill[] = [
     kind: "listing",
     description: "Enforce RED-GREEN-REFACTOR: tests before code, every time.",
     longDescription:
-      "Enforces the RED-GREEN-REFACTOR loop — failing test first, minimal pass, then refactor. Bundled with Hermes Agent; portable to other agentskills.io-compliant runtimes. Indexed from the NousResearch/hermes-agent repo for discovery — Solid State has not audited this skill.",
+      "Enforces the RED-GREEN-REFACTOR loop, failing test first, minimal pass, then refactor. Bundled with Hermes Agent; portable to other agentskills.io-compliant runtimes. Indexed from the NousResearch/hermes-agent repo for discovery: Solid State has not audited this skill.",
     author: "NousResearch",
     version: "0.0.0",
     platforms: ["hermes", "generic"],
@@ -105,7 +105,7 @@ export const hermesListings: Skill[] = [
     kind: "listing",
     description: "Hand-drawn-style Excalidraw JSON diagrams: architecture, flow, sequence.",
     longDescription:
-      "Generates hand-drawn-style Excalidraw JSON diagrams — architecture, flowcharts, sequence diagrams — ready to open or embed. Optional Hermes skill (moved out of the bundled set upstream): `hermes skills install official/creative/excalidraw`. Portable to other agentskills.io-compliant runtimes. Indexed from the NousResearch/hermes-agent repo for discovery — Solid State has not audited this skill.",
+      "Generates hand-drawn-style Excalidraw JSON diagrams, architecture, flowcharts, sequence diagrams, ready to open or embed. Optional Hermes skill (moved out of the bundled set upstream): `hermes skills install official/creative/excalidraw`. Portable to other agentskills.io-compliant runtimes. Indexed from the NousResearch/hermes-agent repo for discovery: Solid State has not audited this skill.",
     author: "NousResearch",
     version: "0.0.0",
     platforms: ["hermes", "generic"],
@@ -130,7 +130,7 @@ export const hermesListings: Skill[] = [
     kind: "listing",
     description: "54 real design systems (Stripe, Linear, Vercel) reproduced as HTML/CSS.",
     longDescription:
-      "Reproduces 54 real-world design systems — Stripe, Linear, Vercel and more — as clean HTML/CSS starting points. Bundled with Hermes Agent; portable to other agentskills.io-compliant runtimes. Indexed from the NousResearch/hermes-agent repo for discovery — Solid State has not audited this skill.",
+      "Reproduces 54 real-world design systems: Stripe, Linear, Vercel and more, as clean HTML/CSS starting points. Bundled with Hermes Agent; portable to other agentskills.io-compliant runtimes. Indexed from the NousResearch/hermes-agent repo for discovery: Solid State has not audited this skill.",
     author: "NousResearch",
     version: "0.0.0",
     platforms: ["hermes", "generic"],
@@ -154,7 +154,7 @@ export const hermesListings: Skill[] = [
     kind: "listing",
     description: "Manim CE animations: 3Blue1Brown-style math and algorithm videos.",
     longDescription:
-      "Produces 3Blue1Brown-style math and algorithm explainer videos with Manim Community Edition. Bundled with Hermes Agent; portable to other agentskills.io-compliant runtimes. Indexed from the NousResearch/hermes-agent repo for discovery — Solid State has not audited this skill.",
+      "Produces 3Blue1Brown-style math and algorithm explainer videos with Manim Community Edition. Bundled with Hermes Agent; portable to other agentskills.io-compliant runtimes. Indexed from the NousResearch/hermes-agent repo for discovery: Solid State has not audited this skill.",
     author: "NousResearch",
     version: "0.0.0",
     platforms: ["hermes", "generic"],
@@ -178,7 +178,7 @@ export const hermesListings: Skill[] = [
     kind: "listing",
     description: "Geocode, POIs, routes, and timezones via OpenStreetMap/OSRM. No API key.",
     longDescription:
-      "Geocoding, points of interest, routing, and timezone lookups via OpenStreetMap and OSRM — no API key required. Bundled with Hermes Agent; portable to other agentskills.io-compliant runtimes. Indexed from the NousResearch/hermes-agent repo for discovery — Solid State has not audited this skill.",
+      "Geocoding, points of interest, routing, and timezone lookups via OpenStreetMap and OSRM, no API key required. Bundled with Hermes Agent; portable to other agentskills.io-compliant runtimes. Indexed from the NousResearch/hermes-agent repo for discovery: Solid State has not audited this skill.",
     author: "NousResearch",
     version: "0.0.0",
     platforms: ["hermes", "generic"],
@@ -202,7 +202,7 @@ export const hermesListings: Skill[] = [
     kind: "listing",
     description: "Search arXiv papers by keyword, author, category, or ID.",
     longDescription:
-      "Searches arXiv by keyword, author, category, or paper ID. Bundled with Hermes Agent; portable to other agentskills.io-compliant runtimes. Indexed from the NousResearch/hermes-agent repo for discovery — Solid State has not audited this skill.",
+      "Searches arXiv by keyword, author, category, or paper ID. Bundled with Hermes Agent; portable to other agentskills.io-compliant runtimes. Indexed from the NousResearch/hermes-agent repo for discovery: Solid State has not audited this skill.",
     author: "NousResearch",
     version: "0.0.0",
     platforms: ["hermes", "generic"],
@@ -227,7 +227,7 @@ export const hermesListings: Skill[] = [
     kind: "listing",
     description: "Passive domain recon: subdomains, SSL certs, WHOIS, DNS. Python stdlib only.",
     longDescription:
-      "Passive domain reconnaissance with the Python standard library — subdomain discovery, SSL certificate inspection, WHOIS, DNS records, availability checks, bulk analysis. No API keys. Optional Hermes skill: `hermes skills install official/research/domain-intel`. Indexed from the NousResearch/hermes-agent repo for discovery — Solid State has not audited this skill.",
+      "Passive domain reconnaissance with the Python standard library, subdomain discovery, SSL certificate inspection, WHOIS, DNS records, availability checks, bulk analysis. No API keys. Optional Hermes skill: `hermes skills install official/research/domain-intel`. Indexed from the NousResearch/hermes-agent repo for discovery: Solid State has not audited this skill.",
     author: "NousResearch",
     version: "0.0.0",
     platforms: ["hermes", "generic"],
@@ -252,7 +252,7 @@ export const hermesListings: Skill[] = [
     kind: "listing",
     description: "Supply-chain forensics for GitHub repos: deleted commits, force-pushes, IOCs.",
     longDescription:
-      "Supply-chain investigation for GitHub repositories — deleted-commit recovery, force-push detection, IOC extraction, multi-source evidence collection. Optional Hermes skill: `hermes skills install official/security/oss-forensics`. Indexed from the NousResearch/hermes-agent repo for discovery — Solid State has not audited this skill.",
+      "Supply-chain investigation for GitHub repositories, deleted-commit recovery, force-push detection, IOC extraction, multi-source evidence collection. Optional Hermes skill: `hermes skills install official/security/oss-forensics`. Indexed from the NousResearch/hermes-agent repo for discovery: Solid State has not audited this skill.",
     author: "NousResearch",
     version: "0.0.0",
     platforms: ["hermes", "generic"],
@@ -277,7 +277,7 @@ export const hermesListings: Skill[] = [
     kind: "listing",
     description: "Build, test, and deploy MCP servers with FastMCP in Python.",
     longDescription:
-      "Build, test, inspect, install, and deploy MCP servers with FastMCP in Python — wrap any API or database as MCP tools. Optional Hermes skill: `hermes skills install official/mcp/fastmcp`. Indexed from the NousResearch/hermes-agent repo for discovery — Solid State has not audited this skill.",
+      "Build, test, inspect, install, and deploy MCP servers with FastMCP in Python, wrap any API or database as MCP tools. Optional Hermes skill: `hermes skills install official/mcp/fastmcp`. Indexed from the NousResearch/hermes-agent repo for discovery: Solid State has not audited this skill.",
     author: "NousResearch",
     version: "0.0.0",
     platforms: ["hermes", "generic"],
@@ -302,7 +302,7 @@ export const hermesListings: Skill[] = [
     kind: "listing",
     description: "Generate real meme PNGs: pick a template, overlay text with Pillow.",
     longDescription:
-      "Generates actual .png meme files — picks a template and overlays text with Pillow. Optional Hermes skill: `hermes skills install official/creative/meme-generation`. Indexed from the NousResearch/hermes-agent repo for discovery — Solid State has not audited this skill.",
+      "Generates actual .png meme files, picks a template and overlays text with Pillow. Optional Hermes skill: `hermes skills install official/creative/meme-generation`. Indexed from the NousResearch/hermes-agent repo for discovery: Solid State has not audited this skill.",
     author: "NousResearch",
     version: "0.0.0",
     platforms: ["hermes", "generic"],
@@ -327,7 +327,7 @@ export const hermesListings: Skill[] = [
     kind: "listing",
     description: "Query Solana chain data with USD pricing: wallets, tokens, NFTs, whales. No API key.",
     longDescription:
-      "Queries Solana blockchain data with USD pricing — wallet balances, token portfolios, transaction details, NFTs, whale detection, live network stats. Uses Solana RPC + CoinGecko, no API key. Read-only: it queries chain data, it does not move funds. Optional Hermes skill: `hermes skills install official/blockchain/solana`. Indexed from the NousResearch/hermes-agent repo for discovery — Solid State has not audited this skill.",
+      "Queries Solana blockchain data with USD pricing, wallet balances, token portfolios, transaction details, NFTs, whale detection, live network stats. Uses Solana RPC + CoinGecko, no API key. Read-only: it queries chain data, it does not move funds. Optional Hermes skill: `hermes skills install official/blockchain/solana`. Indexed from the NousResearch/hermes-agent repo for discovery: Solid State has not audited this skill.",
     author: "NousResearch",
     version: "0.0.0",
     platforms: ["hermes", "generic"],
@@ -346,7 +346,7 @@ export const hermesListings: Skill[] = [
     external: true,
   },
   // ---- tooling ------------------------------------------------------------
-  // NOT a SKILL.md — a Python tool that evolves Hermes skills. Lives in its
+  // NOT a SKILL.md, a Python tool that evolves Hermes skills. Lives in its
   // own repo (NousResearch/hermes-agent-self-evolution, MIT verified against
   // the README's license section 2026-06-07, 3.3K★). Indexed because it
   // operates ON the skill layer this directory exists for.
@@ -356,9 +356,9 @@ export const hermesListings: Skill[] = [
     slug: "hermes-self-evolution",
     kind: "listing",
     description:
-      "Evolve Hermes skills and prompts with DSPy + GEPA. No GPU — API calls only, ~$2-10 per run.",
+      "Evolve Hermes skills and prompts with DSPy + GEPA. No GPU: API calls only, ~$2-10 per run.",
     longDescription:
-      "Evolutionary self-improvement for Hermes Agent. Uses DSPy + GEPA (Genetic-Pareto Prompt Evolution, ICLR 2026 Oral) to mutate, evaluate, and select better versions of skills, tool descriptions, and prompts — reading execution traces to understand why variants fail. Phase 1 (SKILL.md evolution) is implemented; tool descriptions, system prompts, and code evolution are planned. Guardrails: full test suite must pass, size limits enforced, every change ships as a PR for human review — never a direct commit. Not a SKILL.md skill — a Python tool that operates on them. Install: clone the repo, `pip install -e \".[dev]\"`, point HERMES_AGENT_REPO at your hermes-agent checkout. Indexed from the NousResearch/hermes-agent-self-evolution repo for discovery — Solid State has not audited this tool.",
+      "Evolutionary self-improvement for Hermes Agent. Uses DSPy + GEPA (Genetic-Pareto Prompt Evolution, ICLR 2026 Oral) to mutate, evaluate, and select better versions of skills, tool descriptions, and prompts, reading execution traces to understand why variants fail. Phase 1 (SKILL.md evolution) is implemented; tool descriptions, system prompts, and code evolution are planned. Guardrails: full test suite must pass, size limits enforced, every change ships as a PR for human review, never a direct commit. Not a SKILL.md skill, a Python tool that operates on them. Install: clone the repo, `pip install -e \".[dev]\"`, point HERMES_AGENT_REPO at your hermes-agent checkout. Indexed from the NousResearch/hermes-agent-self-evolution repo for discovery: Solid State has not audited this tool.",
     author: "NousResearch",
     version: "see upstream",
     platforms: ["hermes"],

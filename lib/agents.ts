@@ -1,4 +1,4 @@
-// Solid State — Agent directory data.
+// Solid State: Agent directory data.
 //
 // One record per agent runtime that runs skills. Same honesty rules as
 // lib/skills.ts:
@@ -40,7 +40,7 @@ export interface AgentRuntime {
     source: string
     /** How to add it on this runtime, one line. */
     how: string
-    /** Honest scope note — what installs, and when it was verified. */
+    /** Honest scope note, what installs, and when it was verified. */
     note: string
   }
   /** Open source? Informational only. */
@@ -96,7 +96,7 @@ export const agents: AgentRuntime[] = [
     description:
       "The self-improving agent from Nous Research. Built-in learning loop: it creates skills from experience, improves them during use, and remembers across sessions. Runs local, Docker, SSH, or serverless (Daytona, Modal), and talks through 20+ messaging platforms.",
     skillInstall:
-      "Five verified rails (Hermes skills docs, 2026-06-06). Skills Hub: `hermes skills install clawhub/<skill>` — Solid State originals publish to ClawHub, an integrated Hermes source. Well-known: `hermes skills install well-known:https://solidstate.cc/.well-known/skills/<name>` serves our first-party catalog directly. Direct URL: `hermes skills install https://solidstate.cc/.well-known/skills/<name>/SKILL.md`. GitHub tap: `hermes skills tap add solidstatecc/skills`. Or drop a folder into ~/.hermes/skills/ — one folder, one SKILL.md. Hub installs run Hermes' security scan; community-source warnings are normal.",
+      "Five verified rails (Hermes skills docs, 2026-06-06). Skills Hub: `hermes skills install clawhub/<skill>`: Solid State originals publish to ClawHub, an integrated Hermes source. Well-known: `hermes skills install well-known:https://solidstate.cc/.well-known/skills/<name>` serves our first-party catalog directly. Direct URL: `hermes skills install https://solidstate.cc/.well-known/skills/<name>/SKILL.md`. GitHub tap: `hermes skills tap add solidstatecc/skills`. Or drop a folder into ~/.hermes/skills/, one folder, one SKILL.md. Hub installs run Hermes' security scan; community-source warnings are normal.",
     skillsDir: "~/.hermes/skills/ · skills.external_dirs in config.yaml",
     catalogPlatform: "hermes",
     specCompliant: true,
@@ -143,7 +143,7 @@ export const agents: AgentRuntime[] = [
     description:
       "Google's Gemini-powered agent development platform. Spawns parallel agents that browse, type, and verify their own work through artifacts.",
     skillInstall:
-      "Skills follow the Agent Skills spec layout. Check upstream docs for the current skills directory — the platform iterates fast and paths move.",
+      "Skills follow the Agent Skills spec layout. Check upstream docs for the current skills directory, the platform iterates fast and paths move.",
     catalogPlatform: "antigravity",
     specCompliant: true,
     siteUrl: "https://antigravity.google",
@@ -188,7 +188,7 @@ export const agents: AgentRuntime[] = [
     vendor: "Open source",
     surfaces: ["terminal", "ide", "desktop"],
     description:
-      "Open-source coding agent that runs across terminal, editor, and desktop. Provider-agnostic — works with hosted models and local ones (Ollama included).",
+      "Open-source coding agent that runs across terminal, editor, and desktop. Provider-agnostic, works with hosted models and local ones (Ollama included).",
     skillInstall:
       "Skills follow the Agent Skills spec layout. Check upstream docs for the current skills directory.",
     catalogPlatform: "opencode",
@@ -221,7 +221,7 @@ export function getAgentBySlug(slug: string): AgentRuntime | undefined {
 /**
  * Honest ranking metric: how many catalog skills run on each runtime.
  * Skills tagged "generic" run on any spec-compliant runtime, so they
- * count toward every agent. Computed from lib/skills.ts — no usage
+ * count toward every agent. Computed from lib/skills.ts, no usage
  * numbers we haven't measured.
  */
 export function getRankedAgents(

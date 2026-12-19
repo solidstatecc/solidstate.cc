@@ -2,7 +2,7 @@ import type { Metadata } from "next"
 import Link from "next/link"
 
 export const metadata: Metadata = {
-  title: "Ship Kit — license",
+  title: "Ship Kit: license",
   description: "One purchase, one operator, unlimited own projects. The Ship Kit license in plain language.",
 }
 
@@ -30,7 +30,7 @@ export default function ShipKitLicensePage() {
         <div
           style={{
             fontFamily: mono,
-            fontSize: "11px",
+            fontSize: "12px",
             color: "var(--ink-4)",
             letterSpacing: "0.1em",
             textTransform: "uppercase",
@@ -48,8 +48,8 @@ export default function ShipKitLicensePage() {
 
         <h2 style={h2}>You may</h2>
         <p style={p}>
-          Use the kit on any number of your own projects, commercial or personal. Modify any file —
-          it&apos;s markdown, make it yours. Keep everything it writes: the memory, the briefs, the
+          Use the kit on any number of your own projects, commercial or personal. Modify any file.
+          It&apos;s markdown. Make it yours. Keep everything it writes: the memory, the briefs, the
           plans, the patches. Your outputs are yours. Use it inside client work you deliver, as a
           tool you operate.
         </p>
@@ -69,14 +69,14 @@ export default function ShipKitLicensePage() {
 
         <h2 style={h2}>Updates</h2>
         <p style={p}>
-          Updates through v1.x are included. Major versions are new products — v1 buyers get a
+          Updates through v1.x are included. Major versions are new products, v1 buyers get a
           discount, not an obligation. Your <code style={{ fontFamily: mono }}>.solidstate/</code>{" "}
           memory is never touched by updates.
         </p>
 
         <h2 style={h2}>The parts that stay free</h2>
         <p style={p}>
-          niche-hunter and hyper-rational-brief also exist standalone under MIT — those stay MIT.
+          niche-hunter and hyper-rational-brief also exist standalone under MIT. Those stay MIT.
           This license covers the kit packaging, the system skills, and the memory spec as
           integrated here. The free Solid State skills stay free in{" "}
           <Link href="/skills" style={{ color: "var(--ink-6)" }}>

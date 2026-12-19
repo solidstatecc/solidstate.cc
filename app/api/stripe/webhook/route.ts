@@ -16,7 +16,7 @@ import { NextResponse } from "next/server"
 import { stripe, getSku } from "@/lib/stripe"
 import { createClient } from "@supabase/supabase-js"
 
-// Service-role client — full write access. Never expose to browser.
+// Service-role client, full write access. Never expose to browser.
 const supabaseAdmin = process.env.SUPABASE_SERVICE_ROLE_KEY
   ? createClient(
       process.env.NEXT_PUBLIC_SUPABASE_URL || "",
@@ -50,7 +50,7 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: `Signature verify failed: ${msg}` }, { status: 400 })
   }
 
-  // Persist event idempotently — primary key on stripe_event_id avoids dupes.
+  // Persist event idempotently, primary key on stripe_event_id avoids dupes.
   if (event.type === "checkout.session.completed") {
     const session = event.data.object
     const amount = session.amount_total ?? 0
@@ -75,7 +75,7 @@ export async function POST(req: Request) {
 
     // Zip-product delivery email (Ship Kit, fable-ready). Payment-link
     // sessions carry no metadata.sku, so also detect by line-item price.
-    // Failure here never fails the webhook — the buyer's thanks-page link
+    // Failure here never fails the webhook, the buyer's thanks-page link
     // still works.
     try {
       const items = await stripe.checkout.sessions.listLineItems(session.id, { limit: 10 })
@@ -104,7 +104,7 @@ export async function POST(req: Request) {
 
 /**
  * Delivery email: the durable download link. The Stripe receipt does NOT
- * contain it — this email is how a buyer who closed the tab gets back in.
+ * contain it. This email is how a buyer who closed the tab gets back in.
  * Requires the solidstate.cc domain verified in Resend; DELIVERY_FROM
  * overrides the sender.
  */
@@ -115,7 +115,7 @@ const DELIVERY: Record<
   { subject: string; title: string; blurb: string; cta: string; path: string; firstRun: string }
 > = {
   "ship-kit": {
-    subject: "Ship Kit — your download",
+    subject: "Ship Kit: your download",
     title: "Ship Kit is yours.",
     blurb: "One zip. Six skills, the orchestrator, the memory spec.",
     cta: "Download Ship Kit",
@@ -123,7 +123,7 @@ const DELIVERY: Record<
     firstRun: "Unzip into your tool, run <code>/ship-start</code>, answer two questions.",
   },
   "fable-ready": {
-    subject: "fable-ready — your download",
+    subject: "fable-ready: your download",
     title: "fable-ready is yours.",
     blurb: "One zip. The skill, the rules, the scanner.",
     cta: "Download fable-ready",
@@ -131,19 +131,19 @@ const DELIVERY: Record<
     firstRun: "Unzip into your tool, point it at your repo, approve the patches.",
   },
   "ai-seo-kit": {
-    subject: "AI SEO Kit — your download",
+    subject: "AI SEO Kit: your download",
     title: "AI SEO Kit is yours.",
     blurb: "Nine skills. Audit, patch, verify. Dated verdict. Zero API keys.",
     cta: "Download AI SEO Kit",
     path: "/ai-seo-kit/thanks",
-    firstRun: "Unzip into your skills directory. Say \"audit my AI SEO\" — the orchestrator routes the rest.",
+    firstRun: "Unzip into your skills directory. Say \"audit my AI SEO\", the orchestrator routes the rest.",
   },
 }
 
 async function sendDeliveryEmail(zip: ZipSku, to: string, sessionId: string) {
   const key = process.env.RESEND_API_KEY?.trim()
   if (!key) {
-    console.error("[webhook] RESEND_API_KEY missing — delivery email skipped")
+    console.error("[webhook] RESEND_API_KEY missing, delivery email skipped")
     return
   }
   const d = DELIVERY[zip]
@@ -222,5 +222,5 @@ async function sendDeliveryEmail(zip: ZipSku, to: string, sessionId: string) {
   }
 }
 
-// Stripe sends raw bytes — disable Next's body parser.
+// Stripe sends raw bytes, disable Next's body parser.
 export const runtime = "nodejs"

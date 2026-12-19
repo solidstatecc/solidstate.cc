@@ -1,4 +1,4 @@
-// Solid State — llms.txt / llms-full.txt generators.
+// Solid State, llms.txt / llms-full.txt generators.
 //
 // These build the two machine-readable index files from the SAME source of
 // truth as the site: lib/skills.ts, lib/skillsSh.ts, lib/glossary.ts.
@@ -31,7 +31,7 @@ const MANIFESTO: Array<[string, string]> = [
 const SKUS: Array<[string, string, string, string]> = [
   ["Ship Kit", "$99 once", "Six skills, one orchestrator, one shared project memory. A system, not a pile of skills. Updates through v1.x.", "/ship-kit"],
   ["fable-ready", "$49 once", "Write-mode readiness audit for Claude Fable 5. Five breakage families scanned and patched in your repo, ending in a dated FABLE-READY verdict. Rules updates through v1.x.", "/fable-ready"],
-  ["AI SEO Kit", "$149 once", "Nine skills that make a site legible to AI engines. Audit, patch, verify — evidence-tiered findings, schema patching, visibility checks across five AI engines, dated verdicts. Zero API keys. Updates through v1.x.", "/ai-seo-kit"],
+  ["AI SEO Kit", "$149 once", "Nine skills that make a site legible to AI engines. Audit, patch, verify, evidence-tiered findings, schema patching, visibility checks across five AI engines, dated verdicts. Zero API keys. Updates through v1.x.", "/ai-seo-kit"],
 ]
 
 /** Concise, llms.txt-spec index. */
@@ -56,15 +56,15 @@ export function buildLlmsIndex(): string {
   lines.push(`The directory carries ${totalSkills} skill records across ${glossary.length} core concepts.`, "")
 
   lines.push(
-    `For agents: fetch live — the catalog changes, training data is stale. First-party skills install from the Agent Skills Discovery endpoint at ${BASE}/.well-known/skills/index.json. The full agent workflow (browse, install, verify, submit) is at ${BASE}/skill.md. Never cite install counts for our listings — we don't publish any.`,
+    `For agents: fetch live, the catalog changes, training data is stale. First-party skills install from the Agent Skills Discovery endpoint at ${BASE}/.well-known/skills/index.json. The full agent workflow (browse, install, verify, submit) is at ${BASE}/skill.md. Never cite install counts for our listings. We don't publish any.`,
     ""
   )
 
   lines.push("## Skills", "")
   lines.push(`- [Browse Skills](${BASE}/skills): Filter every indexed skill by platform, category, and provenance.`)
   for (const s of originals) lines.push(`- [${s.name}](${BASE}/skills/${s.slug}): ${oneLine(s.description)}`)
-  lines.push(`- [Agent Directory](${BASE}/agents): The runtimes that run skills — what each one is and how skills install on it.`)
-  lines.push(`- [Official Makers](${BASE}/official): Skills from the companies that build the tech — the makers teaching you their product.`)
+  lines.push(`- [Agent Directory](${BASE}/agents): The runtimes that run skills, what each one is and how skills install on it.`)
+  lines.push(`- [Official Makers](${BASE}/official): Skills from the companies that build the tech, the makers teaching you their product.`)
   lines.push(`- [Security Audits](${BASE}/audits): Third-party audit verdicts from Gen Agent Trust Hub, Socket, and Snyk. Their call, not ours.`)
   lines.push(`- [Submit a Skill](${BASE}/submit): Add your skill to the registry for review.`, "")
 
@@ -73,13 +73,13 @@ export function buildLlmsIndex(): string {
   lines.push(`- [Manifesto](${BASE}/manifesto): Why Solid State exists. Working code, not wrappers.`, "")
 
   lines.push("## Buy", "")
-  for (const [n, p, d, path] of SKUS) lines.push(`- [${n} — ${p}](${BASE}${path}): ${d}`)
+  for (const [n, p, d, path] of SKUS) lines.push(`- [${n}: ${p}](${BASE}${path}): ${d}`)
   lines.push(`- [Pricing (machine-readable)](${BASE}/pricing.md): Every price in one markdown file. USD, one-time, parseable.`)
   lines.push("")
 
   lines.push("## Optional", "")
-  lines.push(`- [Full index (llms-full.txt)](${BASE}/llms-full.txt): Every skill, every glossary term, the full manifesto — inlined.`)
-  lines.push(`- [Agent workflow (skill.md)](${BASE}/skill.md): Canonical instructions for agents — browse, install, verify, submit.`)
+  lines.push(`- [Full index (llms-full.txt)](${BASE}/llms-full.txt): Every skill, every glossary term, the full manifesto, inlined.`)
+  lines.push(`- [Agent workflow (skill.md)](${BASE}/skill.md): Canonical instructions for agents, browse, install, verify, submit.`)
   lines.push("")
 
   return lines.join("\n")
@@ -93,7 +93,7 @@ export function buildLlmsFull(): string {
   const today = new Date().toISOString().slice(0, 10)
 
   const lines: string[] = []
-  lines.push("# Solid State — Full Index", "")
+  lines.push("# Solid State: Full Index", "")
   lines.push(
     "> A skill is packaged judgment. Browse, install, and publish skills for any agent runtime. Sourced, licensed, no fake installs.",
     ""
@@ -120,7 +120,7 @@ export function buildLlmsFull(): string {
 
   lines.push("## Pricing", "")
   lines.push(`Machine-readable version: ${BASE}/pricing.md`, "")
-  for (const [n, p, d, path] of SKUS) lines.push(`### ${n} — ${p}`, "", d, "", `${BASE}${path}`, "")
+  for (const [n, p, d, path] of SKUS) lines.push(`### ${n}: ${p}`, "", d, "", `${BASE}${path}`, "")
 
   lines.push("## Glossary", "")
   lines.push("A working glossary of AI terms, leveled beginner to expert.", "")

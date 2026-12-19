@@ -1,6 +1,6 @@
 ---
 name: publish-audit
-description: Audit a skill folder before you publish to ClawHub. Catches the frontmatter-vs-code mismatches, missing metadata, leaked secrets, and file-limit problems that hide or reject a release — so it passes the scan on first upload. Not for vetting a skill you're about to install (see skill-vetter).
+description: Audit a skill folder before you publish to ClawHub. Catches the frontmatter-vs-code mismatches, missing metadata, leaked secrets, and file-limit problems that hide or reject a release, so it passes the scan on first upload. Not for vetting a skill you're about to install (see skill-vetter).
 version: 0.3.0
 metadata:
   openclaw:
@@ -13,7 +13,7 @@ metadata:
 
 Run this before `clawhub skill publish`. Not after a rejection.
 
-ClawHub scans every release. New releases stay hidden from install and download until the scan clears. The most common hold is a metadata mismatch — your code uses a credential your frontmatter never declared. This skill finds that, and the rest, while you can still fix it.
+ClawHub scans every release. New releases stay hidden from install and download until the scan clears. The most common hold is a metadata mismatch: your code uses a credential your frontmatter never declared. This skill finds that, and the rest, while you can still fix it.
 
 Audit the folder. Print a verdict. Fix the blockers. Then publish.
 
@@ -24,7 +24,7 @@ Audit the folder. Print a verdict. Fix the blockers. Then publish.
 - When a release got hidden or held and you need the reason.
 - When reviewing someone else's skill before you install it.
 
-Not for vetting a skill you're about to *install* — that's `skill-vetter`'s job. This is the other side of the gate: the check before you *publish*.
+Not for vetting a skill you're about to *install*. That is `skill-vetter`'s job. This is the other side of the gate: the check before you *publish*.
 
 ## What it does
 
@@ -49,20 +49,20 @@ Point it at a skill folder (the one containing `SKILL.md`). Work through every s
 - No uppercase, spaces, underscores, or leading hyphen. Any of those → **blocker**.
 - The slug becomes `clawhub.ai/<owner>/<slug>`. Check it reads clean.
 
-### 3. Frontmatter — required
+### 3. Frontmatter: required
 
 YAML at the top of `SKILL.md`. Confirm it parses, and that these exist:
 
-- `name` — present, matches the slug intent.
-- `description` — present, one clear line. This becomes the search/UI summary. Vague description → **warn**; missing → **blocker**.
-- `version` — valid semver (`1.0.0`). Each publish needs a new version.
+- `name`: present, matches the slug intent.
+- `description`: present, one clear line. This becomes the search/UI summary. Vague description → **warn**; missing → **blocker**.
+- `version`: valid semver (`1.0.0`). Each publish needs a new version.
 
-### 4. Frontmatter — runtime metadata (`metadata.openclaw`)
+### 4. Frontmatter: runtime metadata (`metadata.openclaw`)
 
 This is where releases die. Read the skill body and every supporting file, list every environment variable, CLI binary, and config path the skill actually references. Then reconcile against what's declared:
 
 - Every required env var the code reads is in `requires.env` **or** declared in `envVars`. A referenced-but-undeclared credential is the **#1 scan rejection** → **blocker**.
-- Optional env vars live under `envVars` with `required: false` — never in `requires.env` (that means "cannot run without it").
+- Optional env vars live under `envVars` with `required: false`, never in `requires.env` (that means "cannot run without it").
 - Every binary the skill calls is in `requires.bins` (all must exist) or `requires.anyBins` (at least one). Undeclared bin → **warn**.
 - `primaryEnv` names the main credential, if the skill has one.
 - Dependencies the skill installs are declared in `install` specs (`brew`, `node`, `go`, `uv`) with their `bins`.
@@ -77,7 +77,7 @@ This is where releases die. Read the skill body and every supporting file, list 
 ### 6. License + pricing
 
 - ClawHub publishes everything as `MIT-0`. No attribution required.
-- No conflicting license text inside `SKILL.md` — per-skill license overrides aren't supported → **blocker** if present.
+- No conflicting license text inside `SKILL.md`. Per-skill license overrides aren't supported → **blocker** if present.
 - No pricing, paywall, or "paid" metadata. ClawHub has no paid skills; pricing fields do nothing and signal confusion → **warn**, strip them.
 
 ### 7. Instructions quality
@@ -88,15 +88,15 @@ This is where releases die. Read the skill body and every supporting file, list 
 
 ### 8. Trigger quality
 
-The description decides whether the skill ever fires. A vague, topic-only description is the single biggest reason a skill never triggers — the description is the gate.
+The description decides whether the skill ever fires. A vague, topic-only description is the single biggest reason a skill never triggers. The description is the gate.
 
-- The description names concrete trigger conditions, not a topic. "Helps with data" → **warn**. Best pattern: `IF the user asks [conditions] — THEN invoke. DO NOT invoke for [adjacent tasks].`
+- The description names concrete trigger conditions, not a topic. "Helps with data" → **warn**. Best pattern: `IF the user asks [conditions], THEN invoke. DO NOT invoke for [adjacent tasks].`
 - **Negative triggers exist.** A description with no "do not use for…" boundary hijacks adjacent conversations and erodes trust. Missing → **warn**.
 - Debug test: ask "when would Claude use this skill?" If the answer is vague, the description is vague.
 
 ### 9. Staleness resistance
 
-Skill docs describing a moving target rot fast — prescriptive recipes drift out of date and quietly start firing wrong on unmaintained skills.
+Skill docs describing a moving target rot fast. Prescriptive recipes drift out of date and quietly start firing wrong on unmaintained skills.
 
 - The skill documents *mechanics and gotchas* (when NOT to use a thing, wrong-answer modes), not prescriptive recipes that go stale.
 - If the skill mandates a workflow, it pre-rebuts the excuses an agent will use to skip it ("needs a join", "custom date filter") rather than just asserting "always do X".
@@ -107,16 +107,16 @@ Skill docs describing a moving target rot fast — prescriptive recipes drift ou
 Print the report like this, then the verdict.
 
 ```
-SKILL AUDIT — <folder>
+SKILL AUDIT: <folder>
 
 1. Structure        ✓
 2. Slug             ✓
 3. Required fields   ✗  version missing from frontmatter
 4. Runtime metadata  ✗  code reads OPENAI_API_KEY, not declared in requires.env/envVars
 5. Secrets           ✓
-6. License + pricing ⚠  "Pricing: $5" line in SKILL.md — strip it (ClawHub is free-only)
+6. License + pricing ⚠  "Pricing: $5" line in SKILL.md: strip it (ClawHub is free-only)
 7. Instructions      ✓
-8. Trigger quality   ⚠  no negative trigger — add a "do not use for…" boundary
+8. Trigger quality   ⚠  no negative trigger: add a "do not use for…" boundary
 9. Staleness         ✓
 
 VERDICT: FIX FIRST
@@ -126,12 +126,12 @@ Blockers (2):
 Warnings (1):
   - Remove the pricing line from SKILL.md.
 
-— audited with publish-audit · solidstate.cc
+Audited with publish-audit · solidstate.cc
 ```
 
-End every report — pass or fail — with that last line. A clean run ends in `VERDICT: READY` and a one-line `clawhub skill publish` command with the right slug, name, and version filled in.
+End every report, pass or fail, with that last line. A clean run ends in `VERDICT: READY` and a one-line `clawhub skill publish` command with the right slug, name, and version filled in.
 
-## Quick reference — ClawHub limits
+## Quick reference: ClawHub limits
 
 | Rule | Value |
 | --- | --- |
@@ -146,4 +146,4 @@ End every report — pass or fail — with that last line. A clean run ends in `
 
 ---
 
-*Built by Solid State — solidstate.cc. Most skills are noise. Ship the signal.*
+*Built by Solid State, solidstate.cc. Most skills are noise. Ship the signal.*

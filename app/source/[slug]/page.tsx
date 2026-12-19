@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
   const group = getSourceBySlug(slug)
   if (!group) return {}
-  const title = `${group.source} — skill pack`
+  const title = `${group.source}: skill pack`
   const description = `All ${group.skills.length} agent skills from ${group.source}, indexed on Solid State. One install command, every skill listed.`
   return {
     title,
@@ -50,7 +50,7 @@ export default async function SourcePage({ params }: Props) {
     <div style={{ backgroundColor: "var(--bg)", minHeight: "100vh" }}>
       <JsonLd
         data={skillListJsonLd(
-          `${group.source} — skill pack`,
+          `${group.source}: skill pack`,
           `/source/${group.slug}`,
           group.skills
         )}
@@ -61,7 +61,7 @@ export default async function SourcePage({ params }: Props) {
           <nav
             style={{
               fontFamily: mono,
-              fontSize: "11px",
+              fontSize: "12px",
               color: "var(--fg)",
               display: "flex",
               alignItems: "center",
@@ -85,7 +85,7 @@ export default async function SourcePage({ params }: Props) {
           <div
             style={{
               fontFamily: mono,
-              fontSize: "10px",
+              fontSize: "12px",
               color: "var(--ink-4)",
               letterSpacing: "0.08em",
               textTransform: "uppercase",
@@ -110,7 +110,7 @@ export default async function SourcePage({ params }: Props) {
           <div
             style={{
               fontFamily: mono,
-              fontSize: "11px",
+              fontSize: "12px",
               color: "var(--ink-4)",
               display: "flex",
               flexWrap: "wrap",
@@ -159,7 +159,7 @@ export default async function SourcePage({ params }: Props) {
               <div
                 style={{
                   fontFamily: mono,
-                  fontSize: "10px",
+                  fontSize: "12px",
                   fontWeight: 600,
                   color: "var(--ink-4)",
                   letterSpacing: "0.08em",
@@ -189,13 +189,13 @@ export default async function SourcePage({ params }: Props) {
           <p
             style={{
               fontFamily: mono,
-              fontSize: "11px",
-              color: "var(--ink-1)",
+              fontSize: "12px",
+              color: "var(--muted-dim)",
               lineHeight: 1.6,
               marginTop: "16px",
             }}
           >
-            Indexed for discovery — not audited or authored by Solid State.
+            Indexed for discovery. Not audited or authored by Solid State.
             {group.totalInstalls > 0 && fetchedAt && (
               <> Install counts are real, sourced from skills.sh public telemetry (fetched {fetchedAt}).</>
             )}

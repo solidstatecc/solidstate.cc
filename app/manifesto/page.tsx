@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 }
 
 // Provenance, not decoration. FOUNDED never changes. Bump REVISED only when
-// the words above the sign-off change — same commit, every time.
+// the words above the sign-off change, same commit, every time.
 const FOUNDED = "Apr 2026"
 const REVISED = "Jun 2026"
 
@@ -58,8 +58,8 @@ export default function ManifestoPage() {
         <div
           style={{
             fontFamily: "var(--font-jetbrains-mono), monospace",
-            fontSize: "11px",
-            color: "var(--ink-1)",
+            fontSize: "12px",
+            color: "var(--muted-dim)",
             letterSpacing: "0.16em",
             textTransform: "uppercase",
             marginBottom: "24px",
@@ -120,7 +120,7 @@ export default function ManifestoPage() {
               style={{
                 fontFamily: "var(--font-jetbrains-mono), monospace",
                 fontSize: "13px",
-                color: "var(--ink-1)",
+                color: "var(--muted-dim)",
                 letterSpacing: "0.04em",
               }}
             >
@@ -172,7 +172,7 @@ export default function ManifestoPage() {
             style={{
               fontFamily: "var(--font-jetbrains-mono), monospace",
               fontSize: "12px",
-              color: "var(--ink-1)",
+              color: "var(--muted-dim)",
               letterSpacing: "0.08em",
               textTransform: "uppercase",
             }}

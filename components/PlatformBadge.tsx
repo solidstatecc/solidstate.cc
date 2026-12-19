@@ -7,7 +7,7 @@ interface PlatformBadgeProps {
 
 export function PlatformBadge({ platform, size = "sm" }: PlatformBadgeProps) {
   const label = PLATFORM_LABEL[platform] ?? platform
-  const fontSize = size === "md" ? "11px" : "10px"
+  const fontSize = "12px"
   const padding = size === "md" ? "3px 8px" : "2px 6px"
 
   return (
