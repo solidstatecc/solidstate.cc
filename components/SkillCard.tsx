@@ -2,7 +2,7 @@
 import Link from "next/link"
 import type { Skill } from "@/lib/types"
 import { priceDisplay, isUnpriced } from "@/lib/x402"
-import { formatInstalls } from "@/lib/format"
+import { formatInstalls, isClawhubSource } from "@/lib/format"
 
 export function SkillCard({ skill }: { skill: Skill }) {
   const price = priceDisplay(skill)
@@ -123,7 +123,10 @@ export function SkillCard({ skill }: { skill: Skill }) {
               <span title="ClawHub stars">★ {formatInstalls(skill.stats.stars)}</span>
             ) : null}
             {skill.stats?.installs ? (
-              <span>{formatInstalls(skill.stats.installs)} installs</span>
+              <span>
+                {formatInstalls(skill.stats.installs)}{" "}
+                {isClawhubSource(skill.source) ? "ClawHub" : "installs"}
+              </span>
             ) : null}
           </span>
         </div>

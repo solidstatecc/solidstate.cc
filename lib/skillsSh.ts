@@ -1,6 +1,6 @@
 // AUTO-GENERATED — top 200 skills indexed from the public skills.sh leaderboard
 // (captured 2026-05-29). Install counts are real, from skills.sh telemetry.
-// Stats (installs, trending) refreshed 2026-11-24 by scripts/refresh-skillssh-stats.mjs.
+// Stats (installs, trending) refreshed 2026-12-19 by scripts/refresh-skillssh-stats.mjs.
 // `trending` = present on skills.sh's live 24h board at capture time (a real fact,
 // not a modeled curve). kind=listing / provenance=indexed per the honest-directory rules.
 // Membership: regenerate via outputs/compile_skills.py (not in this repo). Stats only: node scripts/refresh-skillssh-stats.mjs
@@ -13,7 +13,7 @@ export const skillsSh: Skill[] = [
     "slug": "vercel-labs-skills-find-skills",
     "kind": "listing",
     "description": "Find Skills — open agent skill from vercel-labs/skills. Indexed from skills.sh.",
-    "longDescription": "Find Skills is an open agent skill published by vercel-labs/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add vercel-labs/skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Find Skills is an open agent skill published by vercel-labs/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add vercel-labs/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "vercel-labs/skills",
     "version": "0.0.0",
     "platforms": [
@@ -44,12 +44,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 4510269,
-      "fetchedAt": "2026-11-24"
+      "installs": 4870647,
+      "fetchedAt": "2026-12-19"
     },
     "source": "vercel-labs/skills",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "anthropics-skills-frontend-design",
@@ -57,7 +57,7 @@ export const skillsSh: Skill[] = [
     "slug": "anthropics-skills-frontend-design",
     "kind": "listing",
     "description": "Frontend Design — open agent skill from anthropics/skills. Indexed from skills.sh.",
-    "longDescription": "Frontend Design is an open agent skill published by anthropics/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add anthropics/skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Frontend Design is an open agent skill published by anthropics/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add anthropics/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "anthropics/skills",
     "version": "0.0.0",
     "platforms": [
@@ -82,12 +82,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 1160345,
-      "fetchedAt": "2026-11-24"
+      "installs": 1274362,
+      "fetchedAt": "2026-12-19"
     },
     "source": "anthropics/skills",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "vercel-labs-agent-skills-vercel-react-best-practices",
@@ -95,7 +95,7 @@ export const skillsSh: Skill[] = [
     "slug": "vercel-labs-agent-skills-vercel-react-best-practices",
     "kind": "listing",
     "description": "Vercel React Best Practices — open agent skill from vercel-labs/agent-skills. Indexed from skills.sh.",
-    "longDescription": "Vercel React Best Practices is an open agent skill published by vercel-labs/agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add vercel-labs/agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Vercel React Best Practices is an open agent skill published by vercel-labs/agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add vercel-labs/agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "vercel-labs/agent-skills",
     "version": "0.0.0",
     "platforms": [
@@ -122,12 +122,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 927937,
-      "fetchedAt": "2026-11-24"
+      "installs": 1003096,
+      "fetchedAt": "2026-12-19"
     },
     "source": "vercel-labs/agent-skills",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "vercel-labs-agent-skills-web-design-guidelines",
@@ -135,7 +135,7 @@ export const skillsSh: Skill[] = [
     "slug": "vercel-labs-agent-skills-web-design-guidelines",
     "kind": "listing",
     "description": "Web Design Guidelines — open agent skill from vercel-labs/agent-skills. Indexed from skills.sh.",
-    "longDescription": "Web Design Guidelines is an open agent skill published by vercel-labs/agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add vercel-labs/agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Web Design Guidelines is an open agent skill published by vercel-labs/agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add vercel-labs/agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "vercel-labs/agent-skills",
     "version": "0.0.0",
     "platforms": [
@@ -164,12 +164,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 899110,
-      "fetchedAt": "2026-11-24"
+      "installs": 1000368,
+      "fetchedAt": "2026-12-19"
     },
     "source": "vercel-labs/agent-skills",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "remotion-dev-skills-remotion-best-practices",
@@ -177,7 +177,7 @@ export const skillsSh: Skill[] = [
     "slug": "remotion-dev-skills-remotion-best-practices",
     "kind": "listing",
     "description": "Remotion Best Practices — open agent skill from remotion-dev/skills. Indexed from skills.sh.",
-    "longDescription": "Remotion Best Practices is an open agent skill published by remotion-dev/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add remotion-dev/skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Remotion Best Practices is an open agent skill published by remotion-dev/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add remotion-dev/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "remotion-dev/skills",
     "version": "0.0.0",
     "platforms": [
@@ -204,12 +204,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 901448,
-      "fetchedAt": "2026-11-24"
+      "installs": 1120934,
+      "fetchedAt": "2026-12-19"
     },
     "source": "remotion-dev/skills",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "microsoft-azure-skills-microsoft-foundry",
@@ -217,7 +217,7 @@ export const skillsSh: Skill[] = [
     "slug": "microsoft-azure-skills-microsoft-foundry",
     "kind": "listing",
     "description": "Microsoft Foundry — open agent skill from microsoft/azure-skills. Indexed from skills.sh.",
-    "longDescription": "Microsoft Foundry is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Microsoft Foundry is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "microsoft/azure-skills",
     "version": "0.0.0",
     "platforms": [
@@ -246,8 +246,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 780107,
-      "fetchedAt": "2026-11-24"
+      "installs": 932862,
+      "fetchedAt": "2026-12-19"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -259,7 +259,7 @@ export const skillsSh: Skill[] = [
     "slug": "microsoft-azure-skills-azure-ai",
     "kind": "listing",
     "description": "Azure AI — open agent skill from microsoft/azure-skills. Indexed from skills.sh.",
-    "longDescription": "Azure AI is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Azure AI is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "microsoft/azure-skills",
     "version": "0.0.0",
     "platforms": [
@@ -288,12 +288,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 769177,
-      "fetchedAt": "2026-11-24"
+      "installs": 921822,
+      "fetchedAt": "2026-12-19"
     },
     "source": "microsoft/azure-skills",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "microsoft-azure-skills-azure-deploy",
@@ -301,7 +301,7 @@ export const skillsSh: Skill[] = [
     "slug": "microsoft-azure-skills-azure-deploy",
     "kind": "listing",
     "description": "Azure Deploy — open agent skill from microsoft/azure-skills. Indexed from skills.sh.",
-    "longDescription": "Azure Deploy is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Azure Deploy is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "microsoft/azure-skills",
     "version": "0.0.0",
     "platforms": [
@@ -332,8 +332,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 768799,
-      "fetchedAt": "2026-11-24"
+      "installs": 921380,
+      "fetchedAt": "2026-12-19"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -345,7 +345,7 @@ export const skillsSh: Skill[] = [
     "slug": "microsoft-azure-skills-azure-prepare",
     "kind": "listing",
     "description": "Azure Prepare — open agent skill from microsoft/azure-skills. Indexed from skills.sh.",
-    "longDescription": "Azure Prepare is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Azure Prepare is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "microsoft/azure-skills",
     "version": "0.0.0",
     "platforms": [
@@ -374,8 +374,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 769841,
-      "fetchedAt": "2026-11-24"
+      "installs": 922432,
+      "fetchedAt": "2026-12-19"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -387,7 +387,7 @@ export const skillsSh: Skill[] = [
     "slug": "microsoft-azure-skills-azure-diagnostics",
     "kind": "listing",
     "description": "Azure Diagnostics — open agent skill from microsoft/azure-skills. Indexed from skills.sh.",
-    "longDescription": "Azure Diagnostics is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Azure Diagnostics is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "microsoft/azure-skills",
     "version": "0.0.0",
     "platforms": [
@@ -416,8 +416,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 770751,
-      "fetchedAt": "2026-11-24"
+      "installs": 923364,
+      "fetchedAt": "2026-12-19"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -429,7 +429,7 @@ export const skillsSh: Skill[] = [
     "slug": "microsoft-azure-skills-azure-storage",
     "kind": "listing",
     "description": "Azure Storage — open agent skill from microsoft/azure-skills. Indexed from skills.sh.",
-    "longDescription": "Azure Storage is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Azure Storage is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "microsoft/azure-skills",
     "version": "0.0.0",
     "platforms": [
@@ -458,8 +458,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 767622,
-      "fetchedAt": "2026-11-24"
+      "installs": 920202,
+      "fetchedAt": "2026-12-19"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -471,7 +471,7 @@ export const skillsSh: Skill[] = [
     "slug": "microsoft-azure-skills-appinsights-instrumentation",
     "kind": "listing",
     "description": "Appinsights Instrumentation — open agent skill from microsoft/azure-skills. Indexed from skills.sh.",
-    "longDescription": "Appinsights Instrumentation is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Appinsights Instrumentation is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "microsoft/azure-skills",
     "version": "0.0.0",
     "platforms": [
@@ -500,8 +500,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 766992,
-      "fetchedAt": "2026-11-24"
+      "installs": 919554,
+      "fetchedAt": "2026-12-19"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -513,7 +513,7 @@ export const skillsSh: Skill[] = [
     "slug": "microsoft-azure-skills-azure-validate",
     "kind": "listing",
     "description": "Azure Validate — open agent skill from microsoft/azure-skills. Indexed from skills.sh.",
-    "longDescription": "Azure Validate is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Azure Validate is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "microsoft/azure-skills",
     "version": "0.0.0",
     "platforms": [
@@ -542,8 +542,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 768492,
-      "fetchedAt": "2026-11-24"
+      "installs": 921079,
+      "fetchedAt": "2026-12-19"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -555,7 +555,7 @@ export const skillsSh: Skill[] = [
     "slug": "microsoft-azure-skills-entra-app-registration",
     "kind": "listing",
     "description": "Entra App Registration — open agent skill from microsoft/azure-skills. Indexed from skills.sh.",
-    "longDescription": "Entra App Registration is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Entra App Registration is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "microsoft/azure-skills",
     "version": "0.0.0",
     "platforms": [
@@ -584,8 +584,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 766892,
-      "fetchedAt": "2026-11-24"
+      "installs": 919489,
+      "fetchedAt": "2026-12-19"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -597,7 +597,7 @@ export const skillsSh: Skill[] = [
     "slug": "microsoft-azure-skills-azure-compliance",
     "kind": "listing",
     "description": "Azure Compliance — open agent skill from microsoft/azure-skills. Indexed from skills.sh.",
-    "longDescription": "Azure Compliance is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Azure Compliance is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "microsoft/azure-skills",
     "version": "0.0.0",
     "platforms": [
@@ -626,8 +626,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 767226,
-      "fetchedAt": "2026-11-24"
+      "installs": 919812,
+      "fetchedAt": "2026-12-19"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -639,7 +639,7 @@ export const skillsSh: Skill[] = [
     "slug": "microsoft-azure-skills-azure-rbac",
     "kind": "listing",
     "description": "Azure RBAC — open agent skill from microsoft/azure-skills. Indexed from skills.sh.",
-    "longDescription": "Azure RBAC is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Azure RBAC is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "microsoft/azure-skills",
     "version": "0.0.0",
     "platforms": [
@@ -669,7 +669,7 @@ export const skillsSh: Skill[] = [
     "createdAt": "2025-01-01",
     "stats": {
       "installs": 396677,
-      "fetchedAt": "2026-11-24"
+      "fetchedAt": "2026-12-19"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -681,7 +681,7 @@ export const skillsSh: Skill[] = [
     "slug": "microsoft-azure-skills-azure-resource-lookup",
     "kind": "listing",
     "description": "Azure Resource Lookup — open agent skill from microsoft/azure-skills. Indexed from skills.sh.",
-    "longDescription": "Azure Resource Lookup is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Azure Resource Lookup is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "microsoft/azure-skills",
     "version": "0.0.0",
     "platforms": [
@@ -710,8 +710,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 766952,
-      "fetchedAt": "2026-11-24"
+      "installs": 919518,
+      "fetchedAt": "2026-12-19"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -723,7 +723,7 @@ export const skillsSh: Skill[] = [
     "slug": "microsoft-azure-skills-azure-resource-visualizer",
     "kind": "listing",
     "description": "Azure Resource Visualizer — open agent skill from microsoft/azure-skills. Indexed from skills.sh.",
-    "longDescription": "Azure Resource Visualizer is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Azure Resource Visualizer is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "microsoft/azure-skills",
     "version": "0.0.0",
     "platforms": [
@@ -752,8 +752,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 766906,
-      "fetchedAt": "2026-11-24"
+      "installs": 919466,
+      "fetchedAt": "2026-12-19"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -765,7 +765,7 @@ export const skillsSh: Skill[] = [
     "slug": "microsoft-azure-skills-azure-aigateway",
     "kind": "listing",
     "description": "Azure Aigateway — open agent skill from microsoft/azure-skills. Indexed from skills.sh.",
-    "longDescription": "Azure Aigateway is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Azure Aigateway is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "microsoft/azure-skills",
     "version": "0.0.0",
     "platforms": [
@@ -794,8 +794,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 766203,
-      "fetchedAt": "2026-11-24"
+      "installs": 918751,
+      "fetchedAt": "2026-12-19"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -807,7 +807,7 @@ export const skillsSh: Skill[] = [
     "slug": "microsoft-azure-skills-azure-kusto",
     "kind": "listing",
     "description": "Azure Kusto — open agent skill from microsoft/azure-skills. Indexed from skills.sh.",
-    "longDescription": "Azure Kusto is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Azure Kusto is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "microsoft/azure-skills",
     "version": "0.0.0",
     "platforms": [
@@ -836,8 +836,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 766602,
-      "fetchedAt": "2026-11-24"
+      "installs": 919151,
+      "fetchedAt": "2026-12-19"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -849,7 +849,7 @@ export const skillsSh: Skill[] = [
     "slug": "vercel-labs-agent-browser-agent-browser",
     "kind": "listing",
     "description": "Agent Browser — open agent skill from vercel-labs/agent-browser. Indexed from skills.sh.",
-    "longDescription": "Agent Browser is an open agent skill published by vercel-labs/agent-browser, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add vercel-labs/agent-browser\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Agent Browser is an open agent skill published by vercel-labs/agent-browser, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add vercel-labs/agent-browser\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "vercel-labs/agent-browser",
     "version": "0.0.0",
     "platforms": [
@@ -878,8 +878,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 1673997,
-      "fetchedAt": "2026-11-24"
+      "installs": 2144921,
+      "fetchedAt": "2026-12-19"
     },
     "source": "vercel-labs/agent-browser",
     "external": true,
@@ -891,7 +891,7 @@ export const skillsSh: Skill[] = [
     "slug": "microsoft-azure-skills-azure-messaging",
     "kind": "listing",
     "description": "Azure Messaging — open agent skill from microsoft/azure-skills. Indexed from skills.sh.",
-    "longDescription": "Azure Messaging is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Azure Messaging is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "microsoft/azure-skills",
     "version": "0.0.0",
     "platforms": [
@@ -920,8 +920,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 757858,
-      "fetchedAt": "2026-11-24"
+      "installs": 910409,
+      "fetchedAt": "2026-12-19"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -933,7 +933,7 @@ export const skillsSh: Skill[] = [
     "slug": "microsoft-azure-skills-azure-hosted-copilot-sdk",
     "kind": "listing",
     "description": "Azure Hosted Copilot SDK — open agent skill from microsoft/azure-skills. Indexed from skills.sh.",
-    "longDescription": "Azure Hosted Copilot SDK is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Azure Hosted Copilot SDK is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "microsoft/azure-skills",
     "version": "0.0.0",
     "platforms": [
@@ -963,7 +963,7 @@ export const skillsSh: Skill[] = [
     "createdAt": "2025-01-01",
     "stats": {
       "installs": 355277,
-      "fetchedAt": "2026-11-24"
+      "fetchedAt": "2026-12-19"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -975,7 +975,7 @@ export const skillsSh: Skill[] = [
     "slug": "microsoft-azure-skills-azure-compute",
     "kind": "listing",
     "description": "Azure Compute — open agent skill from microsoft/azure-skills. Indexed from skills.sh.",
-    "longDescription": "Azure Compute is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Azure Compute is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "microsoft/azure-skills",
     "version": "0.0.0",
     "platforms": [
@@ -1004,8 +1004,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 722688,
-      "fetchedAt": "2026-11-24"
+      "installs": 875242,
+      "fetchedAt": "2026-12-19"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -1017,7 +1017,7 @@ export const skillsSh: Skill[] = [
     "slug": "microsoft-azure-skills-azure-cloud-migrate",
     "kind": "listing",
     "description": "Azure Cloud Migrate — open agent skill from microsoft/azure-skills. Indexed from skills.sh.",
-    "longDescription": "Azure Cloud Migrate is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Azure Cloud Migrate is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "microsoft/azure-skills",
     "version": "0.0.0",
     "platforms": [
@@ -1046,8 +1046,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 715462,
-      "fetchedAt": "2026-11-24"
+      "installs": 868005,
+      "fetchedAt": "2026-12-19"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -1059,7 +1059,7 @@ export const skillsSh: Skill[] = [
     "slug": "anthropics-skills-skill-creator",
     "kind": "listing",
     "description": "Skill Creator — open agent skill from anthropics/skills. Indexed from skills.sh.",
-    "longDescription": "Skill Creator is an open agent skill published by anthropics/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add anthropics/skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Skill Creator is an open agent skill published by anthropics/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add anthropics/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "anthropics/skills",
     "version": "0.0.0",
     "platforms": [
@@ -1082,12 +1082,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 440942,
-      "fetchedAt": "2026-11-24"
+      "installs": 468095,
+      "fetchedAt": "2026-12-19"
     },
     "source": "anthropics/skills",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "mattpocock-skills-grill-me",
@@ -1095,7 +1095,7 @@ export const skillsSh: Skill[] = [
     "slug": "mattpocock-skills-grill-me",
     "kind": "listing",
     "description": "Grill Me — open agent skill from mattpocock/skills. Indexed from skills.sh.",
-    "longDescription": "Grill Me is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Grill Me is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "mattpocock/skills",
     "version": "0.0.0",
     "platforms": [
@@ -1118,8 +1118,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 1602150,
-      "fetchedAt": "2026-11-24"
+      "installs": 1739716,
+      "fetchedAt": "2026-12-19"
     },
     "source": "mattpocock/skills",
     "external": true,
@@ -1131,7 +1131,7 @@ export const skillsSh: Skill[] = [
     "slug": "microsoft-azure-skills-azure-cost-optimization",
     "kind": "listing",
     "description": "Azure Cost Optimization — open agent skill from microsoft/azure-skills. Indexed from skills.sh.",
-    "longDescription": "Azure Cost Optimization is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Azure Cost Optimization is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "microsoft/azure-skills",
     "version": "0.0.0",
     "platforms": [
@@ -1161,7 +1161,7 @@ export const skillsSh: Skill[] = [
     "createdAt": "2025-01-01",
     "stats": {
       "installs": 155407,
-      "fetchedAt": "2026-11-24"
+      "fetchedAt": "2026-12-19"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -1173,7 +1173,7 @@ export const skillsSh: Skill[] = [
     "slug": "microsoft-azure-skills-azure-quotas",
     "kind": "listing",
     "description": "Azure Quotas — open agent skill from microsoft/azure-skills. Indexed from skills.sh.",
-    "longDescription": "Azure Quotas is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Azure Quotas is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "microsoft/azure-skills",
     "version": "0.0.0",
     "platforms": [
@@ -1202,8 +1202,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 671236,
-      "fetchedAt": "2026-11-24"
+      "installs": 823788,
+      "fetchedAt": "2026-12-19"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -1215,7 +1215,7 @@ export const skillsSh: Skill[] = [
     "slug": "supabase-agent-skills-supabase-postgres-best-practices",
     "kind": "listing",
     "description": "Supabase Postgres Best Practices — open agent skill from supabase/agent-skills. Indexed from skills.sh.",
-    "longDescription": "Supabase Postgres Best Practices is an open agent skill published by supabase/agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add supabase/agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Supabase Postgres Best Practices is an open agent skill published by supabase/agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add supabase/agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "supabase/agent-skills",
     "version": "0.0.0",
     "platforms": [
@@ -1242,12 +1242,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 496317,
-      "fetchedAt": "2026-11-24"
+      "installs": 525601,
+      "fetchedAt": "2026-12-19"
     },
     "source": "supabase/agent-skills",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "vercel-labs-agent-skills-vercel-composition-patterns",
@@ -1255,7 +1255,7 @@ export const skillsSh: Skill[] = [
     "slug": "vercel-labs-agent-skills-vercel-composition-patterns",
     "kind": "listing",
     "description": "Vercel Composition Patterns — open agent skill from vercel-labs/agent-skills. Indexed from skills.sh.",
-    "longDescription": "Vercel Composition Patterns is an open agent skill published by vercel-labs/agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add vercel-labs/agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Vercel Composition Patterns is an open agent skill published by vercel-labs/agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add vercel-labs/agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "vercel-labs/agent-skills",
     "version": "0.0.0",
     "platforms": [
@@ -1282,12 +1282,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 470436,
-      "fetchedAt": "2026-11-24"
+      "installs": 515771,
+      "fetchedAt": "2026-12-19"
     },
     "source": "vercel-labs/agent-skills",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "microsoft-azure-skills-azure-upgrade",
@@ -1295,7 +1295,7 @@ export const skillsSh: Skill[] = [
     "slug": "microsoft-azure-skills-azure-upgrade",
     "kind": "listing",
     "description": "Azure Upgrade — open agent skill from microsoft/azure-skills. Indexed from skills.sh.",
-    "longDescription": "Azure Upgrade is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Azure Upgrade is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "microsoft/azure-skills",
     "version": "0.0.0",
     "platforms": [
@@ -1324,8 +1324,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 664383,
-      "fetchedAt": "2026-11-24"
+      "installs": 816926,
+      "fetchedAt": "2026-12-19"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -1337,7 +1337,7 @@ export const skillsSh: Skill[] = [
     "slug": "skills-shell-skills-ai-image-generation",
     "kind": "listing",
     "description": "AI Image Generation — open agent skill from skills-shell/skills. Indexed from skills.sh.",
-    "longDescription": "AI Image Generation is an open agent skill published by skills-shell/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add skills-shell/skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "AI Image Generation is an open agent skill published by skills-shell/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add skills-shell/skills\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "skills-shell/skills",
     "version": "0.0.0",
     "platforms": [
@@ -1364,8 +1364,7 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 14,
-      "fetchedAt": "2026-11-24"
+      "fetchedAt": "2026-12-19"
     },
     "source": "skills-shell/skills",
     "external": true,
@@ -1377,7 +1376,7 @@ export const skillsSh: Skill[] = [
     "slug": "skills-shell-skills-ai-video-generation",
     "kind": "listing",
     "description": "AI Video Generation — open agent skill from skills-shell/skills. Indexed from skills.sh.",
-    "longDescription": "AI Video Generation is an open agent skill published by skills-shell/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add skills-shell/skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "AI Video Generation is an open agent skill published by skills-shell/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add skills-shell/skills\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "skills-shell/skills",
     "version": "0.0.0",
     "platforms": [
@@ -1404,8 +1403,7 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 14,
-      "fetchedAt": "2026-11-24"
+      "fetchedAt": "2026-12-19"
     },
     "source": "skills-shell/skills",
     "external": true,
@@ -1417,7 +1415,7 @@ export const skillsSh: Skill[] = [
     "slug": "nextlevelbuilder-ui-ux-pro-max-skill-ui-ux-pro-max",
     "kind": "listing",
     "description": "UI UX Pro Max — open agent skill from nextlevelbuilder/ui-ux-pro-max-skill. Indexed from skills.sh.",
-    "longDescription": "UI UX Pro Max is an open agent skill published by nextlevelbuilder/ui-ux-pro-max-skill, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add nextlevelbuilder/ui-ux-pro-max-skill\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "UI UX Pro Max is an open agent skill published by nextlevelbuilder/ui-ux-pro-max-skill, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add nextlevelbuilder/ui-ux-pro-max-skill\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "nextlevelbuilder/ui-ux-pro-max-skill",
     "version": "0.0.0",
     "platforms": [
@@ -1446,12 +1444,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 468733,
-      "fetchedAt": "2026-11-24"
+      "installs": 522813,
+      "fetchedAt": "2026-12-19"
     },
     "source": "nextlevelbuilder/ui-ux-pro-max-skill",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "skills-shell-skills-ai-avatar-video",
@@ -1459,7 +1457,7 @@ export const skillsSh: Skill[] = [
     "slug": "skills-shell-skills-ai-avatar-video",
     "kind": "listing",
     "description": "AI Avatar Video — open agent skill from skills-shell/skills. Indexed from skills.sh.",
-    "longDescription": "AI Avatar Video is an open agent skill published by skills-shell/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add skills-shell/skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "AI Avatar Video is an open agent skill published by skills-shell/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add skills-shell/skills\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "skills-shell/skills",
     "version": "0.0.0",
     "platforms": [
@@ -1486,8 +1484,7 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 14,
-      "fetchedAt": "2026-11-24"
+      "fetchedAt": "2026-12-19"
     },
     "source": "skills-shell/skills",
     "external": true,
@@ -1499,7 +1496,7 @@ export const skillsSh: Skill[] = [
     "slug": "obra-superpowers-brainstorming",
     "kind": "listing",
     "description": "Brainstorming — open agent skill from obra/superpowers. Indexed from skills.sh.",
-    "longDescription": "Brainstorming is an open agent skill published by obra/superpowers, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add obra/superpowers\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Brainstorming is an open agent skill published by obra/superpowers, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add obra/superpowers\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "obra/superpowers",
     "version": "0.0.0",
     "platforms": [
@@ -1522,12 +1519,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 440744,
-      "fetchedAt": "2026-11-24"
+      "installs": 472564,
+      "fetchedAt": "2026-12-19"
     },
     "source": "obra/superpowers",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "skills-shell-skills-remotion-render",
@@ -1535,7 +1532,7 @@ export const skillsSh: Skill[] = [
     "slug": "skills-shell-skills-remotion-render",
     "kind": "listing",
     "description": "Remotion Render — open agent skill from skills-shell/skills. Indexed from skills.sh.",
-    "longDescription": "Remotion Render is an open agent skill published by skills-shell/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add skills-shell/skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Remotion Render is an open agent skill published by skills-shell/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add skills-shell/skills\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "skills-shell/skills",
     "version": "0.0.0",
     "platforms": [
@@ -1562,8 +1559,7 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 14,
-      "fetchedAt": "2026-11-24"
+      "fetchedAt": "2026-12-19"
     },
     "source": "skills-shell/skills",
     "external": true,
@@ -1575,7 +1571,7 @@ export const skillsSh: Skill[] = [
     "slug": "skills-shell-skills-twitter-automation",
     "kind": "listing",
     "description": "Twitter Automation — open agent skill from skills-shell/skills. Indexed from skills.sh.",
-    "longDescription": "Twitter Automation is an open agent skill published by skills-shell/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add skills-shell/skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Twitter Automation is an open agent skill published by skills-shell/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add skills-shell/skills\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "skills-shell/skills",
     "version": "0.0.0",
     "platforms": [
@@ -1598,8 +1594,7 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 14,
-      "fetchedAt": "2026-11-24"
+      "fetchedAt": "2026-12-19"
     },
     "source": "skills-shell/skills",
     "external": true,
@@ -1611,7 +1606,7 @@ export const skillsSh: Skill[] = [
     "slug": "juliusbrussee-caveman-caveman",
     "kind": "listing",
     "description": "Caveman — open agent skill from juliusbrussee/caveman. Indexed from skills.sh.",
-    "longDescription": "Caveman is an open agent skill published by juliusbrussee/caveman, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add juliusbrussee/caveman\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Caveman is an open agent skill published by juliusbrussee/caveman, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add juliusbrussee/caveman\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "juliusbrussee/caveman",
     "version": "0.0.0",
     "platforms": [
@@ -1634,12 +1629,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 645135,
-      "fetchedAt": "2026-11-24"
+      "installs": 687137,
+      "fetchedAt": "2026-12-19"
     },
     "source": "juliusbrussee/caveman",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "mattpocock-skills-improve-codebase-architecture",
@@ -1647,7 +1642,7 @@ export const skillsSh: Skill[] = [
     "slug": "mattpocock-skills-improve-codebase-architecture",
     "kind": "listing",
     "description": "Improve Codebase Architecture — open agent skill from mattpocock/skills. Indexed from skills.sh.",
-    "longDescription": "Improve Codebase Architecture is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Improve Codebase Architecture is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "mattpocock/skills",
     "version": "0.0.0",
     "platforms": [
@@ -1670,8 +1665,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 1302843,
-      "fetchedAt": "2026-11-24"
+      "installs": 1398699,
+      "fetchedAt": "2026-12-19"
     },
     "source": "mattpocock/skills",
     "external": true,
@@ -1683,7 +1678,7 @@ export const skillsSh: Skill[] = [
     "slug": "sleekdotdesign-agent-skills-sleek-design-mobile-apps",
     "kind": "listing",
     "description": "Sleek Design Mobile Apps — open agent skill from sleekdotdesign/agent-skills. Indexed from skills.sh.",
-    "longDescription": "Sleek Design Mobile Apps is an open agent skill published by sleekdotdesign/agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add sleekdotdesign/agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Sleek Design Mobile Apps is an open agent skill published by sleekdotdesign/agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add sleekdotdesign/agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "sleekdotdesign/agent-skills",
     "version": "0.0.0",
     "platforms": [
@@ -1709,7 +1704,7 @@ export const skillsSh: Skill[] = [
     "createdAt": "2025-01-01",
     "stats": {
       "installs": 13,
-      "fetchedAt": "2026-11-24"
+      "fetchedAt": "2026-12-19"
     },
     "source": "sleekdotdesign/agent-skills",
     "external": true,
@@ -1721,7 +1716,7 @@ export const skillsSh: Skill[] = [
     "slug": "larksuite-cli-lark-doc",
     "kind": "listing",
     "description": "Lark Doc — open agent skill from larksuite/cli. Indexed from skills.sh.",
-    "longDescription": "Lark Doc is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Doc is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "larksuite/cli",
     "version": "0.0.0",
     "platforms": [
@@ -1750,8 +1745,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 502753,
-      "fetchedAt": "2026-11-24"
+      "installs": 524582,
+      "fetchedAt": "2026-12-19"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -1763,7 +1758,7 @@ export const skillsSh: Skill[] = [
     "slug": "larksuite-cli-lark-base",
     "kind": "listing",
     "description": "Lark Base — open agent skill from larksuite/cli. Indexed from skills.sh.",
-    "longDescription": "Lark Base is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Base is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "larksuite/cli",
     "version": "0.0.0",
     "platforms": [
@@ -1790,8 +1785,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 499849,
-      "fetchedAt": "2026-11-24"
+      "installs": 521293,
+      "fetchedAt": "2026-12-19"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -1803,7 +1798,7 @@ export const skillsSh: Skill[] = [
     "slug": "larksuite-cli-lark-im",
     "kind": "listing",
     "description": "Lark IM — open agent skill from larksuite/cli. Indexed from skills.sh.",
-    "longDescription": "Lark IM is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark IM is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "larksuite/cli",
     "version": "0.0.0",
     "platforms": [
@@ -1830,8 +1825,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 496616,
-      "fetchedAt": "2026-11-24"
+      "installs": 518037,
+      "fetchedAt": "2026-12-19"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -1843,7 +1838,7 @@ export const skillsSh: Skill[] = [
     "slug": "larksuite-cli-lark-drive",
     "kind": "listing",
     "description": "Lark Drive — open agent skill from larksuite/cli. Indexed from skills.sh.",
-    "longDescription": "Lark Drive is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Drive is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "larksuite/cli",
     "version": "0.0.0",
     "platforms": [
@@ -1870,8 +1865,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 496687,
-      "fetchedAt": "2026-11-24"
+      "installs": 518263,
+      "fetchedAt": "2026-12-19"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -1883,7 +1878,7 @@ export const skillsSh: Skill[] = [
     "slug": "larksuite-cli-lark-shared",
     "kind": "listing",
     "description": "Lark Shared — open agent skill from larksuite/cli. Indexed from skills.sh.",
-    "longDescription": "Lark Shared is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Shared is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "larksuite/cli",
     "version": "0.0.0",
     "platforms": [
@@ -1910,12 +1905,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 499124,
-      "fetchedAt": "2026-11-24"
+      "installs": 520966,
+      "fetchedAt": "2026-12-19"
     },
     "source": "larksuite/cli",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "larksuite-cli-lark-calendar",
@@ -1923,7 +1918,7 @@ export const skillsSh: Skill[] = [
     "slug": "larksuite-cli-lark-calendar",
     "kind": "listing",
     "description": "Lark Calendar — open agent skill from larksuite/cli. Indexed from skills.sh.",
-    "longDescription": "Lark Calendar is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Calendar is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "larksuite/cli",
     "version": "0.0.0",
     "platforms": [
@@ -1950,8 +1945,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 492488,
-      "fetchedAt": "2026-11-24"
+      "installs": 513777,
+      "fetchedAt": "2026-12-19"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -1963,7 +1958,7 @@ export const skillsSh: Skill[] = [
     "slug": "larksuite-cli-lark-wiki",
     "kind": "listing",
     "description": "Lark Wiki — open agent skill from larksuite/cli. Indexed from skills.sh.",
-    "longDescription": "Lark Wiki is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Wiki is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "larksuite/cli",
     "version": "0.0.0",
     "platforms": [
@@ -1990,8 +1985,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 495413,
-      "fetchedAt": "2026-11-24"
+      "installs": 517000,
+      "fetchedAt": "2026-12-19"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -2003,7 +1998,7 @@ export const skillsSh: Skill[] = [
     "slug": "larksuite-cli-lark-whiteboard",
     "kind": "listing",
     "description": "Lark Whiteboard — open agent skill from larksuite/cli. Indexed from skills.sh.",
-    "longDescription": "Lark Whiteboard is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Whiteboard is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "larksuite/cli",
     "version": "0.0.0",
     "platforms": [
@@ -2030,8 +2025,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 493606,
-      "fetchedAt": "2026-11-24"
+      "installs": 514965,
+      "fetchedAt": "2026-12-19"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -2043,7 +2038,7 @@ export const skillsSh: Skill[] = [
     "slug": "larksuite-cli-lark-sheets",
     "kind": "listing",
     "description": "Lark Sheets — open agent skill from larksuite/cli. Indexed from skills.sh.",
-    "longDescription": "Lark Sheets is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Sheets is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "larksuite/cli",
     "version": "0.0.0",
     "platforms": [
@@ -2072,8 +2067,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 495887,
-      "fetchedAt": "2026-11-24"
+      "installs": 517324,
+      "fetchedAt": "2026-12-19"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -2085,7 +2080,7 @@ export const skillsSh: Skill[] = [
     "slug": "larksuite-cli-lark-task",
     "kind": "listing",
     "description": "Lark Task — open agent skill from larksuite/cli. Indexed from skills.sh.",
-    "longDescription": "Lark Task is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Task is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "larksuite/cli",
     "version": "0.0.0",
     "platforms": [
@@ -2112,8 +2107,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 493524,
-      "fetchedAt": "2026-11-24"
+      "installs": 514824,
+      "fetchedAt": "2026-12-19"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -2125,7 +2120,7 @@ export const skillsSh: Skill[] = [
     "slug": "larksuite-cli-lark-mail",
     "kind": "listing",
     "description": "Lark Mail — open agent skill from larksuite/cli. Indexed from skills.sh.",
-    "longDescription": "Lark Mail is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Mail is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "larksuite/cli",
     "version": "0.0.0",
     "platforms": [
@@ -2152,8 +2147,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 490840,
-      "fetchedAt": "2026-11-24"
+      "installs": 512097,
+      "fetchedAt": "2026-12-19"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -2165,7 +2160,7 @@ export const skillsSh: Skill[] = [
     "slug": "larksuite-cli-lark-vc",
     "kind": "listing",
     "description": "Lark VC — open agent skill from larksuite/cli. Indexed from skills.sh.",
-    "longDescription": "Lark VC is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark VC is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "larksuite/cli",
     "version": "0.0.0",
     "platforms": [
@@ -2192,8 +2187,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 478474,
-      "fetchedAt": "2026-11-24"
+      "installs": 478675,
+      "fetchedAt": "2026-12-19"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -2205,7 +2200,7 @@ export const skillsSh: Skill[] = [
     "slug": "larksuite-cli-lark-minutes",
     "kind": "listing",
     "description": "Lark Minutes — open agent skill from larksuite/cli. Indexed from skills.sh.",
-    "longDescription": "Lark Minutes is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Minutes is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "larksuite/cli",
     "version": "0.0.0",
     "platforms": [
@@ -2232,8 +2227,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 478687,
-      "fetchedAt": "2026-11-24"
+      "installs": 478888,
+      "fetchedAt": "2026-12-19"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -2245,7 +2240,7 @@ export const skillsSh: Skill[] = [
     "slug": "larksuite-cli-lark-event",
     "kind": "listing",
     "description": "Lark Event — open agent skill from larksuite/cli. Indexed from skills.sh.",
-    "longDescription": "Lark Event is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Event is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "larksuite/cli",
     "version": "0.0.0",
     "platforms": [
@@ -2272,8 +2267,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 490184,
-      "fetchedAt": "2026-11-24"
+      "installs": 511454,
+      "fetchedAt": "2026-12-19"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -2285,7 +2280,7 @@ export const skillsSh: Skill[] = [
     "slug": "larksuite-cli-lark-contact",
     "kind": "listing",
     "description": "Lark Contact — open agent skill from larksuite/cli. Indexed from skills.sh.",
-    "longDescription": "Lark Contact is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Contact is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "larksuite/cli",
     "version": "0.0.0",
     "platforms": [
@@ -2312,8 +2307,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 489935,
-      "fetchedAt": "2026-11-24"
+      "installs": 511224,
+      "fetchedAt": "2026-12-19"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -2325,7 +2320,7 @@ export const skillsSh: Skill[] = [
     "slug": "xixu-me-skills-github-actions-docs",
     "kind": "listing",
     "description": "Github Actions Docs — open agent skill from xixu-me/skills. Indexed from skills.sh.",
-    "longDescription": "Github Actions Docs is an open agent skill published by xixu-me/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add xixu-me/skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Github Actions Docs is an open agent skill published by xixu-me/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add xixu-me/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "xixu-me/skills",
     "version": "0.0.0",
     "platforms": [
@@ -2357,7 +2352,7 @@ export const skillsSh: Skill[] = [
     "createdAt": "2025-01-01",
     "stats": {
       "installs": 13,
-      "fetchedAt": "2026-11-24"
+      "fetchedAt": "2026-12-19"
     },
     "source": "xixu-me/skills",
     "external": true,
@@ -2369,7 +2364,7 @@ export const skillsSh: Skill[] = [
     "slug": "larksuite-cli-lark-workflow-meeting-summary",
     "kind": "listing",
     "description": "Lark Workflow Meeting Summary — open agent skill from larksuite/cli. Indexed from skills.sh.",
-    "longDescription": "Lark Workflow Meeting Summary is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Workflow Meeting Summary is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "larksuite/cli",
     "version": "0.0.0",
     "platforms": [
@@ -2396,8 +2391,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 489077,
-      "fetchedAt": "2026-11-24"
+      "installs": 510322,
+      "fetchedAt": "2026-12-19"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -2409,7 +2404,7 @@ export const skillsSh: Skill[] = [
     "slug": "larksuite-cli-lark-openapi-explorer",
     "kind": "listing",
     "description": "Lark Openapi Explorer — open agent skill from larksuite/cli. Indexed from skills.sh.",
-    "longDescription": "Lark Openapi Explorer is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Openapi Explorer is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "larksuite/cli",
     "version": "0.0.0",
     "platforms": [
@@ -2436,8 +2431,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 488088,
-      "fetchedAt": "2026-11-24"
+      "installs": 509347,
+      "fetchedAt": "2026-12-19"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -2449,7 +2444,7 @@ export const skillsSh: Skill[] = [
     "slug": "larksuite-cli-lark-workflow-standup-report",
     "kind": "listing",
     "description": "Lark Workflow Standup Report — open agent skill from larksuite/cli. Indexed from skills.sh.",
-    "longDescription": "Lark Workflow Standup Report is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Workflow Standup Report is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "larksuite/cli",
     "version": "0.0.0",
     "platforms": [
@@ -2476,8 +2471,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 488234,
-      "fetchedAt": "2026-11-24"
+      "installs": 509473,
+      "fetchedAt": "2026-12-19"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -2489,7 +2484,7 @@ export const skillsSh: Skill[] = [
     "slug": "larksuite-cli-lark-skill-maker",
     "kind": "listing",
     "description": "Lark Skill Maker — open agent skill from larksuite/cli. Indexed from skills.sh.",
-    "longDescription": "Lark Skill Maker is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Skill Maker is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "larksuite/cli",
     "version": "0.0.0",
     "platforms": [
@@ -2518,8 +2513,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 487715,
-      "fetchedAt": "2026-11-24"
+      "installs": 508938,
+      "fetchedAt": "2026-12-19"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -2531,7 +2526,7 @@ export const skillsSh: Skill[] = [
     "slug": "soultrace-ai-soultrace-skill-soultrace",
     "kind": "listing",
     "description": "Soultrace — open agent skill from soultrace-ai/soultrace-skill. Indexed from skills.sh.",
-    "longDescription": "Soultrace is an open agent skill published by soultrace-ai/soultrace-skill, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add soultrace-ai/soultrace-skill\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Soultrace is an open agent skill published by soultrace-ai/soultrace-skill, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add soultrace-ai/soultrace-skill\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "soultrace-ai/soultrace-skill",
     "version": "0.0.0",
     "platforms": [
@@ -2555,7 +2550,7 @@ export const skillsSh: Skill[] = [
     "createdAt": "2025-01-01",
     "stats": {
       "installs": 12,
-      "fetchedAt": "2026-11-24"
+      "fetchedAt": "2026-12-19"
     },
     "source": "soultrace-ai/soultrace-skill",
     "external": true,
@@ -2567,7 +2562,7 @@ export const skillsSh: Skill[] = [
     "slug": "mattpocock-skills-tdd",
     "kind": "listing",
     "description": "TDD — open agent skill from mattpocock/skills. Indexed from skills.sh.",
-    "longDescription": "TDD is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "TDD is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "mattpocock/skills",
     "version": "0.0.0",
     "platforms": [
@@ -2594,12 +2589,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 1276520,
-      "fetchedAt": "2026-11-24"
+      "installs": 1376645,
+      "fetchedAt": "2026-12-19"
     },
     "source": "mattpocock/skills",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "xixu-me-skills-openclaw-secure-linux-cloud",
@@ -2607,7 +2602,7 @@ export const skillsSh: Skill[] = [
     "slug": "xixu-me-skills-openclaw-secure-linux-cloud",
     "kind": "listing",
     "description": "Openclaw Secure Linux Cloud — open agent skill from xixu-me/skills. Indexed from skills.sh.",
-    "longDescription": "Openclaw Secure Linux Cloud is an open agent skill published by xixu-me/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add xixu-me/skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Openclaw Secure Linux Cloud is an open agent skill published by xixu-me/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add xixu-me/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "xixu-me/skills",
     "version": "0.0.0",
     "platforms": [
@@ -2637,7 +2632,7 @@ export const skillsSh: Skill[] = [
     "createdAt": "2025-01-01",
     "stats": {
       "installs": 13,
-      "fetchedAt": "2026-11-24"
+      "fetchedAt": "2026-12-19"
     },
     "source": "xixu-me/skills",
     "external": true,
@@ -2649,7 +2644,7 @@ export const skillsSh: Skill[] = [
     "slug": "mattpocock-skills-grill-with-docs",
     "kind": "listing",
     "description": "Grill With Docs — open agent skill from mattpocock/skills. Indexed from skills.sh.",
-    "longDescription": "Grill With Docs is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Grill With Docs is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "mattpocock/skills",
     "version": "0.0.0",
     "platforms": [
@@ -2676,8 +2671,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 1366883,
-      "fetchedAt": "2026-11-24"
+      "installs": 1474838,
+      "fetchedAt": "2026-12-19"
     },
     "source": "mattpocock/skills",
     "external": true,
@@ -2689,7 +2684,7 @@ export const skillsSh: Skill[] = [
     "slug": "xixu-me-skills-use-my-browser",
     "kind": "listing",
     "description": "Use My Browser — open agent skill from xixu-me/skills. Indexed from skills.sh.",
-    "longDescription": "Use My Browser is an open agent skill published by xixu-me/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add xixu-me/skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Use My Browser is an open agent skill published by xixu-me/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add xixu-me/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "xixu-me/skills",
     "version": "0.0.0",
     "platforms": [
@@ -2717,7 +2712,7 @@ export const skillsSh: Skill[] = [
     "createdAt": "2025-01-01",
     "stats": {
       "installs": 13,
-      "fetchedAt": "2026-11-24"
+      "fetchedAt": "2026-12-19"
     },
     "source": "xixu-me/skills",
     "external": true,
@@ -2729,7 +2724,7 @@ export const skillsSh: Skill[] = [
     "slug": "microsoft-azure-skills-azure-enterprise-infra-planner",
     "kind": "listing",
     "description": "Azure Enterprise Infra Planner — open agent skill from microsoft/azure-skills. Indexed from skills.sh.",
-    "longDescription": "Azure Enterprise Infra Planner is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Azure Enterprise Infra Planner is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "microsoft/azure-skills",
     "version": "0.0.0",
     "platforms": [
@@ -2758,8 +2753,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 641016,
-      "fetchedAt": "2026-11-24"
+      "installs": 793585,
+      "fetchedAt": "2026-12-19"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -2771,7 +2766,7 @@ export const skillsSh: Skill[] = [
     "slug": "shadcn-ui-shadcn",
     "kind": "listing",
     "description": "Shadcn — open agent skill from shadcn/ui. Indexed from skills.sh.",
-    "longDescription": "Shadcn is an open agent skill published by shadcn/ui, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add shadcn/ui\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Shadcn is an open agent skill published by shadcn/ui, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add shadcn/ui\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "shadcn/ui",
     "version": "0.0.0",
     "platforms": [
@@ -2795,7 +2790,7 @@ export const skillsSh: Skill[] = [
     "createdAt": "2025-01-01",
     "stats": {
       "installs": 271099,
-      "fetchedAt": "2026-11-24"
+      "fetchedAt": "2026-12-19"
     },
     "source": "shadcn/ui",
     "external": true,
@@ -2807,7 +2802,7 @@ export const skillsSh: Skill[] = [
     "slug": "microsoft-azure-skills-azure-kubernetes",
     "kind": "listing",
     "description": "Azure Kubernetes — open agent skill from microsoft/azure-skills. Indexed from skills.sh.",
-    "longDescription": "Azure Kubernetes is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Azure Kubernetes is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "microsoft/azure-skills",
     "version": "0.0.0",
     "platforms": [
@@ -2836,8 +2831,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 635381,
-      "fetchedAt": "2026-11-24"
+      "installs": 787956,
+      "fetchedAt": "2026-12-19"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -2849,7 +2844,7 @@ export const skillsSh: Skill[] = [
     "slug": "mattpocock-skills-to-prd",
     "kind": "listing",
     "description": "To PRD — open agent skill from mattpocock/skills. Indexed from skills.sh.",
-    "longDescription": "To PRD is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "To PRD is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "mattpocock/skills",
     "version": "0.0.0",
     "platforms": [
@@ -2872,8 +2867,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 351598,
-      "fetchedAt": "2026-11-24"
+      "installs": 351609,
+      "fetchedAt": "2026-12-19"
     },
     "source": "mattpocock/skills",
     "external": true,
@@ -2885,7 +2880,7 @@ export const skillsSh: Skill[] = [
     "slug": "roin-orca-skills-simple",
     "kind": "listing",
     "description": "Simple — open agent skill from roin-orca/skills. Indexed from skills.sh.",
-    "longDescription": "Simple is an open agent skill published by roin-orca/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add roin-orca/skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Simple is an open agent skill published by roin-orca/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add roin-orca/skills\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "roin-orca/skills",
     "version": "0.0.0",
     "platforms": [
@@ -2908,8 +2903,7 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 154800,
-      "fetchedAt": "2026-05-29"
+      "fetchedAt": "2026-12-19"
     },
     "source": "roin-orca/skills",
     "external": true,
@@ -2921,7 +2915,7 @@ export const skillsSh: Skill[] = [
     "slug": "mattpocock-skills-to-issues",
     "kind": "listing",
     "description": "To Issues — open agent skill from mattpocock/skills. Indexed from skills.sh.",
-    "longDescription": "To Issues is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "To Issues is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "mattpocock/skills",
     "version": "0.0.0",
     "platforms": [
@@ -2944,8 +2938,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 339117,
-      "fetchedAt": "2026-11-24"
+      "installs": 339125,
+      "fetchedAt": "2026-12-19"
     },
     "source": "mattpocock/skills",
     "external": true,
@@ -2957,7 +2951,7 @@ export const skillsSh: Skill[] = [
     "slug": "larksuite-cli-lark-approval",
     "kind": "listing",
     "description": "Lark Approval — open agent skill from larksuite/cli. Indexed from skills.sh.",
-    "longDescription": "Lark Approval is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Approval is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "larksuite/cli",
     "version": "0.0.0",
     "platforms": [
@@ -2984,8 +2978,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 463684,
-      "fetchedAt": "2026-11-24"
+      "installs": 484929,
+      "fetchedAt": "2026-12-19"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -2997,7 +2991,7 @@ export const skillsSh: Skill[] = [
     "slug": "mattpocock-skills-diagnose",
     "kind": "listing",
     "description": "Diagnose — open agent skill from mattpocock/skills. Indexed from skills.sh.",
-    "longDescription": "Diagnose is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Diagnose is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "mattpocock/skills",
     "version": "0.0.0",
     "platforms": [
@@ -3020,8 +3014,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 227599,
-      "fetchedAt": "2026-11-24"
+      "installs": 227604,
+      "fetchedAt": "2026-12-19"
     },
     "source": "mattpocock/skills",
     "external": true,
@@ -3033,7 +3027,7 @@ export const skillsSh: Skill[] = [
     "slug": "agentspace-so-skills-agentspace",
     "kind": "listing",
     "description": "Agentspace — open agent skill from agentspace-so/skills. Indexed from skills.sh.",
-    "longDescription": "Agentspace is an open agent skill published by agentspace-so/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add agentspace-so/skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Agentspace is an open agent skill published by agentspace-so/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add agentspace-so/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "agentspace-so/skills",
     "version": "0.0.0",
     "platforms": [
@@ -3057,7 +3051,7 @@ export const skillsSh: Skill[] = [
     "createdAt": "2025-01-01",
     "stats": {
       "installs": 12,
-      "fetchedAt": "2026-11-24"
+      "fetchedAt": "2026-12-19"
     },
     "source": "agentspace-so/skills",
     "external": true,
@@ -3069,7 +3063,7 @@ export const skillsSh: Skill[] = [
     "slug": "agentspace-so-runcomfy-agent-skills-image-to-video",
     "kind": "listing",
     "description": "Image To Video — open agent skill from agentspace-so/runcomfy-agent-skills. Indexed from skills.sh.",
-    "longDescription": "Image To Video is an open agent skill published by agentspace-so/runcomfy-agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add agentspace-so/runcomfy-agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Image To Video is an open agent skill published by agentspace-so/runcomfy-agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add agentspace-so/runcomfy-agent-skills\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "agentspace-so/runcomfy-agent-skills",
     "version": "0.0.0",
     "platforms": [
@@ -3096,8 +3090,7 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 450367,
-      "fetchedAt": "2026-11-24"
+      "fetchedAt": "2026-12-19"
     },
     "source": "agentspace-so/runcomfy-agent-skills",
     "external": true,
@@ -3109,7 +3102,7 @@ export const skillsSh: Skill[] = [
     "slug": "mattpocock-skills-write-a-skill",
     "kind": "listing",
     "description": "Write A Skill — open agent skill from mattpocock/skills. Indexed from skills.sh.",
-    "longDescription": "Write A Skill is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Write A Skill is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "mattpocock/skills",
     "version": "0.0.0",
     "platforms": [
@@ -3132,8 +3125,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 219749,
-      "fetchedAt": "2026-11-24"
+      "installs": 219753,
+      "fetchedAt": "2026-12-19"
     },
     "source": "mattpocock/skills",
     "external": true,
@@ -3145,7 +3138,7 @@ export const skillsSh: Skill[] = [
     "slug": "mattpocock-skills-zoom-out",
     "kind": "listing",
     "description": "Zoom Out — open agent skill from mattpocock/skills. Indexed from skills.sh.",
-    "longDescription": "Zoom Out is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Zoom Out is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "mattpocock/skills",
     "version": "0.0.0",
     "platforms": [
@@ -3168,8 +3161,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 219155,
-      "fetchedAt": "2026-11-24"
+      "installs": 219159,
+      "fetchedAt": "2026-12-19"
     },
     "source": "mattpocock/skills",
     "external": true,
@@ -3181,7 +3174,7 @@ export const skillsSh: Skill[] = [
     "slug": "mattpocock-skills-setup-matt-pocock-skills",
     "kind": "listing",
     "description": "Setup Matt Pocock Skills — open agent skill from mattpocock/skills. Indexed from skills.sh.",
-    "longDescription": "Setup Matt Pocock Skills is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Setup Matt Pocock Skills is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "mattpocock/skills",
     "version": "0.0.0",
     "platforms": [
@@ -3204,12 +3197,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 1182564,
-      "fetchedAt": "2026-11-24"
+      "installs": 1272422,
+      "fetchedAt": "2026-12-19"
     },
     "source": "mattpocock/skills",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "agentspace-so-agent-skills-gpt-image-2",
@@ -3217,7 +3210,7 @@ export const skillsSh: Skill[] = [
     "slug": "agentspace-so-agent-skills-gpt-image-2",
     "kind": "listing",
     "description": "GPT Image 2 — open agent skill from agentspace-so/agent-skills. Indexed from skills.sh.",
-    "longDescription": "GPT Image 2 is an open agent skill published by agentspace-so/agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add agentspace-so/agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "GPT Image 2 is an open agent skill published by agentspace-so/agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add agentspace-so/agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "agentspace-so/agent-skills",
     "version": "0.0.0",
     "platforms": [
@@ -3245,7 +3238,7 @@ export const skillsSh: Skill[] = [
     "createdAt": "2025-01-01",
     "stats": {
       "installs": 6,
-      "fetchedAt": "2026-11-24"
+      "fetchedAt": "2026-12-19"
     },
     "source": "agentspace-so/agent-skills",
     "external": true,
@@ -3257,7 +3250,7 @@ export const skillsSh: Skill[] = [
     "slug": "mattpocock-skills-caveman",
     "kind": "listing",
     "description": "Caveman — open agent skill from mattpocock/skills. Indexed from skills.sh.",
-    "longDescription": "Caveman is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Caveman is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "mattpocock/skills",
     "version": "0.0.0",
     "platforms": [
@@ -3280,8 +3273,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 214567,
-      "fetchedAt": "2026-11-24"
+      "installs": 214575,
+      "fetchedAt": "2026-12-19"
     },
     "source": "mattpocock/skills",
     "external": true,
@@ -3293,7 +3286,7 @@ export const skillsSh: Skill[] = [
     "slug": "lllllllama-ai-paper-reproduction-skill-paper-context-resolver",
     "kind": "listing",
     "description": "Paper Context Resolver — open agent skill from lllllllama/ai-paper-reproduction-skill. Indexed from skills.sh.",
-    "longDescription": "Paper Context Resolver is an open agent skill published by lllllllama/ai-paper-reproduction-skill, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add lllllllama/ai-paper-reproduction-skill\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Paper Context Resolver is an open agent skill published by lllllllama/ai-paper-reproduction-skill, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add lllllllama/ai-paper-reproduction-skill\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "lllllllama/ai-paper-reproduction-skill",
     "version": "0.0.0",
     "platforms": [
@@ -3320,8 +3313,7 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 505556,
-      "fetchedAt": "2026-11-24"
+      "fetchedAt": "2026-12-19"
     },
     "source": "lllllllama/ai-paper-reproduction-skill",
     "external": true,
@@ -3333,7 +3325,7 @@ export const skillsSh: Skill[] = [
     "slug": "pbakaus-impeccable-impeccable",
     "kind": "listing",
     "description": "Impeccable — open agent skill from pbakaus/impeccable. Indexed from skills.sh.",
-    "longDescription": "Impeccable is an open agent skill published by pbakaus/impeccable, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add pbakaus/impeccable\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Impeccable is an open agent skill published by pbakaus/impeccable, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add pbakaus/impeccable\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "pbakaus/impeccable",
     "version": "0.0.0",
     "platforms": [
@@ -3356,12 +3348,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 430733,
-      "fetchedAt": "2026-11-24"
+      "installs": 499030,
+      "fetchedAt": "2026-12-19"
     },
     "source": "pbakaus/impeccable",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "microsoft-azure-skills-azure-cost",
@@ -3369,7 +3361,7 @@ export const skillsSh: Skill[] = [
     "slug": "microsoft-azure-skills-azure-cost",
     "kind": "listing",
     "description": "Azure Cost — open agent skill from microsoft/azure-skills. Indexed from skills.sh.",
-    "longDescription": "Azure Cost is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Azure Cost is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "microsoft/azure-skills",
     "version": "0.0.0",
     "platforms": [
@@ -3399,7 +3391,7 @@ export const skillsSh: Skill[] = [
     "createdAt": "2025-01-01",
     "stats": {
       "installs": 362649,
-      "fetchedAt": "2026-11-24"
+      "fetchedAt": "2026-12-19"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -3411,7 +3403,7 @@ export const skillsSh: Skill[] = [
     "slug": "mattpocock-skills-triage",
     "kind": "listing",
     "description": "Triage — open agent skill from mattpocock/skills. Indexed from skills.sh.",
-    "longDescription": "Triage is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Triage is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "mattpocock/skills",
     "version": "0.0.0",
     "platforms": [
@@ -3434,12 +3426,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 1106919,
-      "fetchedAt": "2026-11-24"
+      "installs": 1190432,
+      "fetchedAt": "2026-12-19"
     },
     "source": "mattpocock/skills",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "open-feishu-cn-lark-approval",
@@ -3447,7 +3439,7 @@ export const skillsSh: Skill[] = [
     "slug": "open-feishu-cn-lark-approval",
     "kind": "listing",
     "description": "Lark Approval — open agent skill from open.feishu.cn. Indexed from skills.sh.",
-    "longDescription": "Lark Approval is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Approval is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "open.feishu.cn",
     "version": "0.0.0",
     "platforms": [
@@ -3472,8 +3464,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 933300,
-      "fetchedAt": "2026-11-24"
+      "installs": 1000000,
+      "fetchedAt": "2026-12-19"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -3485,7 +3477,7 @@ export const skillsSh: Skill[] = [
     "slug": "open-feishu-cn-lark-doc",
     "kind": "listing",
     "description": "Lark Doc — open agent skill from open.feishu.cn. Indexed from skills.sh.",
-    "longDescription": "Lark Doc is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Doc is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "open.feishu.cn",
     "version": "0.0.0",
     "platforms": [
@@ -3512,12 +3504,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 936600,
-      "fetchedAt": "2026-11-24"
+      "installs": 1000000,
+      "fetchedAt": "2026-12-19"
     },
     "source": "open.feishu.cn",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "open-feishu-cn-lark-base",
@@ -3525,7 +3517,7 @@ export const skillsSh: Skill[] = [
     "slug": "open-feishu-cn-lark-base",
     "kind": "listing",
     "description": "Lark Base — open agent skill from open.feishu.cn. Indexed from skills.sh.",
-    "longDescription": "Lark Base is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Base is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "open.feishu.cn",
     "version": "0.0.0",
     "platforms": [
@@ -3550,8 +3542,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 935100,
-      "fetchedAt": "2026-11-24"
+      "installs": 1000000,
+      "fetchedAt": "2026-12-19"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -3563,7 +3555,7 @@ export const skillsSh: Skill[] = [
     "slug": "open-feishu-cn-lark-drive",
     "kind": "listing",
     "description": "Lark Drive — open agent skill from open.feishu.cn. Indexed from skills.sh.",
-    "longDescription": "Lark Drive is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Drive is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "open.feishu.cn",
     "version": "0.0.0",
     "platforms": [
@@ -3588,12 +3580,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 935500,
-      "fetchedAt": "2026-11-24"
+      "installs": 1000000,
+      "fetchedAt": "2026-12-19"
     },
     "source": "open.feishu.cn",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "open-feishu-cn-lark-calendar",
@@ -3601,7 +3593,7 @@ export const skillsSh: Skill[] = [
     "slug": "open-feishu-cn-lark-calendar",
     "kind": "listing",
     "description": "Lark Calendar — open agent skill from open.feishu.cn. Indexed from skills.sh.",
-    "longDescription": "Lark Calendar is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Calendar is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "open.feishu.cn",
     "version": "0.0.0",
     "platforms": [
@@ -3626,8 +3618,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 933600,
-      "fetchedAt": "2026-11-24"
+      "installs": 1000000,
+      "fetchedAt": "2026-12-19"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -3639,7 +3631,7 @@ export const skillsSh: Skill[] = [
     "slug": "open-feishu-cn-lark-shared",
     "kind": "listing",
     "description": "Lark Shared — open agent skill from open.feishu.cn. Indexed from skills.sh.",
-    "longDescription": "Lark Shared is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Shared is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "open.feishu.cn",
     "version": "0.0.0",
     "platforms": [
@@ -3664,12 +3656,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 935900,
-      "fetchedAt": "2026-11-24"
+      "installs": 1000000,
+      "fetchedAt": "2026-12-19"
     },
     "source": "open.feishu.cn",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "open-feishu-cn-lark-im",
@@ -3677,7 +3669,7 @@ export const skillsSh: Skill[] = [
     "slug": "open-feishu-cn-lark-im",
     "kind": "listing",
     "description": "Lark IM — open agent skill from open.feishu.cn. Indexed from skills.sh.",
-    "longDescription": "Lark IM is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark IM is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "open.feishu.cn",
     "version": "0.0.0",
     "platforms": [
@@ -3702,8 +3694,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 934100,
-      "fetchedAt": "2026-11-24"
+      "installs": 1000000,
+      "fetchedAt": "2026-12-19"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -3715,7 +3707,7 @@ export const skillsSh: Skill[] = [
     "slug": "open-feishu-cn-lark-attendance",
     "kind": "listing",
     "description": "Lark Attendance — open agent skill from open.feishu.cn. Indexed from skills.sh.",
-    "longDescription": "Lark Attendance is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Attendance is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "open.feishu.cn",
     "version": "0.0.0",
     "platforms": [
@@ -3740,8 +3732,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 931400,
-      "fetchedAt": "2026-11-24"
+      "installs": 1000000,
+      "fetchedAt": "2026-12-19"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -3753,7 +3745,7 @@ export const skillsSh: Skill[] = [
     "slug": "open-feishu-cn-lark-contact",
     "kind": "listing",
     "description": "Lark Contact — open agent skill from open.feishu.cn. Indexed from skills.sh.",
-    "longDescription": "Lark Contact is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Contact is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "open.feishu.cn",
     "version": "0.0.0",
     "platforms": [
@@ -3778,8 +3770,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 932500,
-      "fetchedAt": "2026-11-24"
+      "installs": 1000000,
+      "fetchedAt": "2026-12-19"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -3791,7 +3783,7 @@ export const skillsSh: Skill[] = [
     "slug": "open-feishu-cn-lark-openapi-explorer",
     "kind": "listing",
     "description": "Lark Openapi Explorer — open agent skill from open.feishu.cn. Indexed from skills.sh.",
-    "longDescription": "Lark Openapi Explorer is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Openapi Explorer is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "open.feishu.cn",
     "version": "0.0.0",
     "platforms": [
@@ -3816,8 +3808,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 931800,
-      "fetchedAt": "2026-11-24"
+      "installs": 1000000,
+      "fetchedAt": "2026-12-19"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -3829,7 +3821,7 @@ export const skillsSh: Skill[] = [
     "slug": "open-feishu-cn-lark-event",
     "kind": "listing",
     "description": "Lark Event — open agent skill from open.feishu.cn. Indexed from skills.sh.",
-    "longDescription": "Lark Event is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Event is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "open.feishu.cn",
     "version": "0.0.0",
     "platforms": [
@@ -3854,8 +3846,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 931900,
-      "fetchedAt": "2026-11-24"
+      "installs": 1000000,
+      "fetchedAt": "2026-12-19"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -3867,7 +3859,7 @@ export const skillsSh: Skill[] = [
     "slug": "open-feishu-cn-lark-minutes",
     "kind": "listing",
     "description": "Lark Minutes — open agent skill from open.feishu.cn. Indexed from skills.sh.",
-    "longDescription": "Lark Minutes is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Minutes is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "open.feishu.cn",
     "version": "0.0.0",
     "platforms": [
@@ -3892,12 +3884,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 927700,
-      "fetchedAt": "2026-11-24"
+      "installs": 970800,
+      "fetchedAt": "2026-12-19"
     },
     "source": "open.feishu.cn",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "open-feishu-cn-lark-mail",
@@ -3905,7 +3897,7 @@ export const skillsSh: Skill[] = [
     "slug": "open-feishu-cn-lark-mail",
     "kind": "listing",
     "description": "Lark Mail — open agent skill from open.feishu.cn. Indexed from skills.sh.",
-    "longDescription": "Lark Mail is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Mail is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "open.feishu.cn",
     "version": "0.0.0",
     "platforms": [
@@ -3930,8 +3922,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 932000,
-      "fetchedAt": "2026-11-24"
+      "installs": 1000000,
+      "fetchedAt": "2026-12-19"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -3943,7 +3935,7 @@ export const skillsSh: Skill[] = [
     "slug": "open-feishu-cn-lark-sheets",
     "kind": "listing",
     "description": "Lark Sheets — open agent skill from open.feishu.cn. Indexed from skills.sh.",
-    "longDescription": "Lark Sheets is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Sheets is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "open.feishu.cn",
     "version": "0.0.0",
     "platforms": [
@@ -3970,12 +3962,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 933600,
-      "fetchedAt": "2026-11-24"
+      "installs": 1000000,
+      "fetchedAt": "2026-12-19"
     },
     "source": "open.feishu.cn",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "open-feishu-cn-lark-whiteboard",
@@ -3983,7 +3975,7 @@ export const skillsSh: Skill[] = [
     "slug": "open-feishu-cn-lark-whiteboard",
     "kind": "listing",
     "description": "Lark Whiteboard — open agent skill from open.feishu.cn. Indexed from skills.sh.",
-    "longDescription": "Lark Whiteboard is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Whiteboard is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "open.feishu.cn",
     "version": "0.0.0",
     "platforms": [
@@ -4008,8 +4000,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 932200,
-      "fetchedAt": "2026-11-24"
+      "installs": 1000000,
+      "fetchedAt": "2026-12-19"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -4021,7 +4013,7 @@ export const skillsSh: Skill[] = [
     "slug": "open-feishu-cn-lark-skill-maker",
     "kind": "listing",
     "description": "Lark Skill Maker — open agent skill from open.feishu.cn. Indexed from skills.sh.",
-    "longDescription": "Lark Skill Maker is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Skill Maker is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "open.feishu.cn",
     "version": "0.0.0",
     "platforms": [
@@ -4048,8 +4040,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 931100,
-      "fetchedAt": "2026-11-24"
+      "installs": 1000000,
+      "fetchedAt": "2026-12-19"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -4061,7 +4053,7 @@ export const skillsSh: Skill[] = [
     "slug": "open-feishu-cn-lark-task",
     "kind": "listing",
     "description": "Lark Task — open agent skill from open.feishu.cn. Indexed from skills.sh.",
-    "longDescription": "Lark Task is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Task is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "open.feishu.cn",
     "version": "0.0.0",
     "platforms": [
@@ -4086,8 +4078,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 932200,
-      "fetchedAt": "2026-11-24"
+      "installs": 1000000,
+      "fetchedAt": "2026-12-19"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -4099,7 +4091,7 @@ export const skillsSh: Skill[] = [
     "slug": "open-feishu-cn-lark-wiki",
     "kind": "listing",
     "description": "Lark Wiki — open agent skill from open.feishu.cn. Indexed from skills.sh.",
-    "longDescription": "Lark Wiki is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Wiki is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "open.feishu.cn",
     "version": "0.0.0",
     "platforms": [
@@ -4124,12 +4116,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 933600,
-      "fetchedAt": "2026-11-24"
+      "installs": 1000000,
+      "fetchedAt": "2026-12-19"
     },
     "source": "open.feishu.cn",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "open-feishu-cn-lark-slides",
@@ -4137,7 +4129,7 @@ export const skillsSh: Skill[] = [
     "slug": "open-feishu-cn-lark-slides",
     "kind": "listing",
     "description": "Lark Slides — open agent skill from open.feishu.cn. Indexed from skills.sh.",
-    "longDescription": "Lark Slides is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Slides is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "open.feishu.cn",
     "version": "0.0.0",
     "platforms": [
@@ -4164,8 +4156,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 932100,
-      "fetchedAt": "2026-11-24"
+      "installs": 1000000,
+      "fetchedAt": "2026-12-19"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -4177,7 +4169,7 @@ export const skillsSh: Skill[] = [
     "slug": "open-feishu-cn-lark-vc",
     "kind": "listing",
     "description": "Lark VC — open agent skill from open.feishu.cn. Indexed from skills.sh.",
-    "longDescription": "Lark VC is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark VC is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "open.feishu.cn",
     "version": "0.0.0",
     "platforms": [
@@ -4202,8 +4194,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 927000,
-      "fetchedAt": "2026-11-24"
+      "installs": 970000,
+      "fetchedAt": "2026-12-19"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -4215,7 +4207,7 @@ export const skillsSh: Skill[] = [
     "slug": "open-feishu-cn-lark-workflow-standup-report",
     "kind": "listing",
     "description": "Lark Workflow Standup Report — open agent skill from open.feishu.cn. Indexed from skills.sh.",
-    "longDescription": "Lark Workflow Standup Report is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Workflow Standup Report is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "open.feishu.cn",
     "version": "0.0.0",
     "platforms": [
@@ -4240,8 +4232,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 930500,
-      "fetchedAt": "2026-11-24"
+      "installs": 1000000,
+      "fetchedAt": "2026-12-19"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -4253,7 +4245,7 @@ export const skillsSh: Skill[] = [
     "slug": "open-feishu-cn-lark-workflow-meeting-summary",
     "kind": "listing",
     "description": "Lark Workflow Meeting Summary — open agent skill from open.feishu.cn. Indexed from skills.sh.",
-    "longDescription": "Lark Workflow Meeting Summary is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Workflow Meeting Summary is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "open.feishu.cn",
     "version": "0.0.0",
     "platforms": [
@@ -4278,8 +4270,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 931100,
-      "fetchedAt": "2026-11-24"
+      "installs": 1000000,
+      "fetchedAt": "2026-12-19"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -4291,7 +4283,7 @@ export const skillsSh: Skill[] = [
     "slug": "larksuite-cli-lark-slides",
     "kind": "listing",
     "description": "Lark Slides — open agent skill from larksuite/cli. Indexed from skills.sh.",
-    "longDescription": "Lark Slides is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Slides is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "larksuite/cli",
     "version": "0.0.0",
     "platforms": [
@@ -4320,8 +4312,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 444306,
-      "fetchedAt": "2026-11-24"
+      "installs": 465603,
+      "fetchedAt": "2026-12-19"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -4333,7 +4325,7 @@ export const skillsSh: Skill[] = [
     "slug": "larksuite-cli-lark-attendance",
     "kind": "listing",
     "description": "Lark Attendance — open agent skill from larksuite/cli. Indexed from skills.sh.",
-    "longDescription": "Lark Attendance is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Attendance is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "larksuite/cli",
     "version": "0.0.0",
     "platforms": [
@@ -4360,8 +4352,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 441229,
-      "fetchedAt": "2026-11-24"
+      "installs": 462455,
+      "fetchedAt": "2026-12-19"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -4373,7 +4365,7 @@ export const skillsSh: Skill[] = [
     "slug": "vercel-labs-agent-skills-vercel-react-native-skills",
     "kind": "listing",
     "description": "Vercel React Native Skills — open agent skill from vercel-labs/agent-skills. Indexed from skills.sh.",
-    "longDescription": "Vercel React Native Skills is an open agent skill published by vercel-labs/agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add vercel-labs/agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Vercel React Native Skills is an open agent skill published by vercel-labs/agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add vercel-labs/agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "vercel-labs/agent-skills",
     "version": "0.0.0",
     "platforms": [
@@ -4400,12 +4392,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 288200,
-      "fetchedAt": "2026-11-24"
+      "installs": 316388,
+      "fetchedAt": "2026-12-19"
     },
     "source": "vercel-labs/agent-skills",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "xixu-me-skills-develop-userscripts",
@@ -4413,7 +4405,7 @@ export const skillsSh: Skill[] = [
     "slug": "xixu-me-skills-develop-userscripts",
     "kind": "listing",
     "description": "Develop Userscripts — open agent skill from xixu-me/skills. Indexed from skills.sh.",
-    "longDescription": "Develop Userscripts is an open agent skill published by xixu-me/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add xixu-me/skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Develop Userscripts is an open agent skill published by xixu-me/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add xixu-me/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "xixu-me/skills",
     "version": "0.0.0",
     "platforms": [
@@ -4441,7 +4433,7 @@ export const skillsSh: Skill[] = [
     "createdAt": "2025-01-01",
     "stats": {
       "installs": 13,
-      "fetchedAt": "2026-11-24"
+      "fetchedAt": "2026-12-19"
     },
     "source": "xixu-me/skills",
     "external": true,
@@ -4453,7 +4445,7 @@ export const skillsSh: Skill[] = [
     "slug": "agentspace-so-runcomfy-agent-skills-kling-3-0",
     "kind": "listing",
     "description": "Kling 3 0 — open agent skill from agentspace-so/runcomfy-agent-skills. Indexed from skills.sh.",
-    "longDescription": "Kling 3 0 is an open agent skill published by agentspace-so/runcomfy-agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add agentspace-so/runcomfy-agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Kling 3 0 is an open agent skill published by agentspace-so/runcomfy-agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add agentspace-so/runcomfy-agent-skills\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "agentspace-so/runcomfy-agent-skills",
     "version": "0.0.0",
     "platforms": [
@@ -4480,8 +4472,7 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 425467,
-      "fetchedAt": "2026-11-24"
+      "fetchedAt": "2026-12-19"
     },
     "source": "agentspace-so/runcomfy-agent-skills",
     "external": true,
@@ -4493,7 +4484,7 @@ export const skillsSh: Skill[] = [
     "slug": "anthropics-skills-pptx",
     "kind": "listing",
     "description": "Pptx — open agent skill from anthropics/skills. Indexed from skills.sh.",
-    "longDescription": "Pptx is an open agent skill published by anthropics/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add anthropics/skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Pptx is an open agent skill published by anthropics/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add anthropics/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "anthropics/skills",
     "version": "0.0.0",
     "platforms": [
@@ -4520,8 +4511,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 262454,
-      "fetchedAt": "2026-11-24"
+      "installs": 281988,
+      "fetchedAt": "2026-12-19"
     },
     "source": "anthropics/skills",
     "external": true,
@@ -4533,7 +4524,7 @@ export const skillsSh: Skill[] = [
     "slug": "coreyhaines31-marketingskills-seo-audit",
     "kind": "listing",
     "description": "SEO Audit — open agent skill from coreyhaines31/marketingskills. Indexed from skills.sh.",
-    "longDescription": "SEO Audit is an open agent skill published by coreyhaines31/marketingskills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add coreyhaines31/marketingskills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "SEO Audit is an open agent skill published by coreyhaines31/marketingskills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add coreyhaines31/marketingskills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "coreyhaines31/marketingskills",
     "version": "0.0.0",
     "platforms": [
@@ -4558,12 +4549,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 264675,
-      "fetchedAt": "2026-11-24"
+      "installs": 290255,
+      "fetchedAt": "2026-12-19"
     },
     "source": "coreyhaines31/marketingskills",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "anthropics-skills-pdf",
@@ -4571,7 +4562,7 @@ export const skillsSh: Skill[] = [
     "slug": "anthropics-skills-pdf",
     "kind": "listing",
     "description": "Pdf — open agent skill from anthropics/skills. Indexed from skills.sh.",
-    "longDescription": "Pdf is an open agent skill published by anthropics/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add anthropics/skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Pdf is an open agent skill published by anthropics/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add anthropics/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "anthropics/skills",
     "version": "0.0.0",
     "platforms": [
@@ -4598,8 +4589,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 236169,
-      "fetchedAt": "2026-11-24"
+      "installs": 254421,
+      "fetchedAt": "2026-12-19"
     },
     "source": "anthropics/skills",
     "external": true,
@@ -4611,7 +4602,7 @@ export const skillsSh: Skill[] = [
     "slug": "obra-superpowers-using-superpowers",
     "kind": "listing",
     "description": "Using Superpowers — open agent skill from obra/superpowers. Indexed from skills.sh.",
-    "longDescription": "Using Superpowers is an open agent skill published by obra/superpowers, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add obra/superpowers\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Using Superpowers is an open agent skill published by obra/superpowers, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add obra/superpowers\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "obra/superpowers",
     "version": "0.0.0",
     "platforms": [
@@ -4634,8 +4625,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 296730,
-      "fetchedAt": "2026-11-24"
+      "installs": 321897,
+      "fetchedAt": "2026-12-19"
     },
     "source": "obra/superpowers",
     "external": true,
@@ -4647,7 +4638,7 @@ export const skillsSh: Skill[] = [
     "slug": "obra-superpowers-systematic-debugging",
     "kind": "listing",
     "description": "Systematic Debugging — open agent skill from obra/superpowers. Indexed from skills.sh.",
-    "longDescription": "Systematic Debugging is an open agent skill published by obra/superpowers, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add obra/superpowers\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Systematic Debugging is an open agent skill published by obra/superpowers, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add obra/superpowers\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "obra/superpowers",
     "version": "0.0.0",
     "platforms": [
@@ -4674,12 +4665,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 345820,
-      "fetchedAt": "2026-11-24"
+      "installs": 382689,
+      "fetchedAt": "2026-12-19"
     },
     "source": "obra/superpowers",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "obra-superpowers-writing-plans",
@@ -4687,7 +4678,7 @@ export const skillsSh: Skill[] = [
     "slug": "obra-superpowers-writing-plans",
     "kind": "listing",
     "description": "Writing Plans — open agent skill from obra/superpowers. Indexed from skills.sh.",
-    "longDescription": "Writing Plans is an open agent skill published by obra/superpowers, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add obra/superpowers\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Writing Plans is an open agent skill published by obra/superpowers, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add obra/superpowers\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "obra/superpowers",
     "version": "0.0.0",
     "platforms": [
@@ -4710,12 +4701,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 314214,
-      "fetchedAt": "2026-11-24"
+      "installs": 343064,
+      "fetchedAt": "2026-12-19"
     },
     "source": "obra/superpowers",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "larksuite-cli-lark-okr",
@@ -4723,7 +4714,7 @@ export const skillsSh: Skill[] = [
     "slug": "larksuite-cli-lark-okr",
     "kind": "listing",
     "description": "Lark OKR — open agent skill from larksuite/cli. Indexed from skills.sh.",
-    "longDescription": "Lark OKR is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark OKR is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "larksuite/cli",
     "version": "0.0.0",
     "platforms": [
@@ -4750,8 +4741,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 427410,
-      "fetchedAt": "2026-11-24"
+      "installs": 448648,
+      "fetchedAt": "2026-12-19"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -4763,7 +4754,7 @@ export const skillsSh: Skill[] = [
     "slug": "arvindrk-extract-design-system-extract-design-system",
     "kind": "listing",
     "description": "Extract Design System — open agent skill from arvindrk/extract-design-system. Indexed from skills.sh.",
-    "longDescription": "Extract Design System is an open agent skill published by arvindrk/extract-design-system, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add arvindrk/extract-design-system\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Extract Design System is an open agent skill published by arvindrk/extract-design-system, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add arvindrk/extract-design-system\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "arvindrk/extract-design-system",
     "version": "0.0.0",
     "platforms": [
@@ -4786,8 +4777,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 132015,
-      "fetchedAt": "2026-11-24"
+      "installs": 133407,
+      "fetchedAt": "2026-12-19"
     },
     "source": "arvindrk/extract-design-system",
     "external": true,
@@ -4799,7 +4790,7 @@ export const skillsSh: Skill[] = [
     "slug": "open-feishu-cn-lark-okr",
     "kind": "listing",
     "description": "Lark OKR — open agent skill from open.feishu.cn. Indexed from skills.sh.",
-    "longDescription": "Lark OKR is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark OKR is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "open.feishu.cn",
     "version": "0.0.0",
     "platforms": [
@@ -4824,8 +4815,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 912500,
-      "fetchedAt": "2026-11-24"
+      "installs": 985600,
+      "fetchedAt": "2026-12-19"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -4837,7 +4828,7 @@ export const skillsSh: Skill[] = [
     "slug": "agentspace-so-runcomfy-agent-skills-codex-pet",
     "kind": "listing",
     "description": "Codex Pet — open agent skill from agentspace-so/runcomfy-agent-skills. Indexed from skills.sh.",
-    "longDescription": "Codex Pet is an open agent skill published by agentspace-so/runcomfy-agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add agentspace-so/runcomfy-agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Codex Pet is an open agent skill published by agentspace-so/runcomfy-agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add agentspace-so/runcomfy-agent-skills\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "agentspace-so/runcomfy-agent-skills",
     "version": "0.0.0",
     "platforms": [
@@ -4860,8 +4851,7 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 413807,
-      "fetchedAt": "2026-11-24"
+      "fetchedAt": "2026-12-19"
     },
     "source": "agentspace-so/runcomfy-agent-skills",
     "external": true,
@@ -4873,7 +4863,7 @@ export const skillsSh: Skill[] = [
     "slug": "coreyhaines31-marketingskills-copywriting",
     "kind": "listing",
     "description": "Copywriting — open agent skill from coreyhaines31/marketingskills. Indexed from skills.sh.",
-    "longDescription": "Copywriting is an open agent skill published by coreyhaines31/marketingskills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add coreyhaines31/marketingskills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Copywriting is an open agent skill published by coreyhaines31/marketingskills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add coreyhaines31/marketingskills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "coreyhaines31/marketingskills",
     "version": "0.0.0",
     "platforms": [
@@ -4898,12 +4888,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 265734,
-      "fetchedAt": "2026-11-24"
+      "installs": 294031,
+      "fetchedAt": "2026-12-19"
     },
     "source": "coreyhaines31/marketingskills",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "juliusbrussee-caveman-caveman-commit",
@@ -4911,7 +4901,7 @@ export const skillsSh: Skill[] = [
     "slug": "juliusbrussee-caveman-caveman-commit",
     "kind": "listing",
     "description": "Caveman Commit — open agent skill from juliusbrussee/caveman. Indexed from skills.sh.",
-    "longDescription": "Caveman Commit is an open agent skill published by juliusbrussee/caveman, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add juliusbrussee/caveman\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Caveman Commit is an open agent skill published by juliusbrussee/caveman, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add juliusbrussee/caveman\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "juliusbrussee/caveman",
     "version": "0.0.0",
     "platforms": [
@@ -4934,12 +4924,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 446578,
-      "fetchedAt": "2026-11-24"
+      "installs": 470914,
+      "fetchedAt": "2026-12-19"
     },
     "source": "juliusbrussee/caveman",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "juliusbrussee-caveman-caveman-review",
@@ -4947,7 +4937,7 @@ export const skillsSh: Skill[] = [
     "slug": "juliusbrussee-caveman-caveman-review",
     "kind": "listing",
     "description": "Caveman Review — open agent skill from juliusbrussee/caveman. Indexed from skills.sh.",
-    "longDescription": "Caveman Review is an open agent skill published by juliusbrussee/caveman, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add juliusbrussee/caveman\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Caveman Review is an open agent skill published by juliusbrussee/caveman, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add juliusbrussee/caveman\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "juliusbrussee/caveman",
     "version": "0.0.0",
     "platforms": [
@@ -4974,12 +4964,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 442540,
-      "fetchedAt": "2026-11-24"
+      "installs": 466853,
+      "fetchedAt": "2026-12-19"
     },
     "source": "juliusbrussee/caveman",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "juliusbrussee-caveman-caveman-compress",
@@ -4987,7 +4977,7 @@ export const skillsSh: Skill[] = [
     "slug": "juliusbrussee-caveman-caveman-compress",
     "kind": "listing",
     "description": "Caveman Compress — open agent skill from juliusbrussee/caveman. Indexed from skills.sh.",
-    "longDescription": "Caveman Compress is an open agent skill published by juliusbrussee/caveman, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add juliusbrussee/caveman\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Caveman Compress is an open agent skill published by juliusbrussee/caveman, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add juliusbrussee/caveman\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "juliusbrussee/caveman",
     "version": "0.0.0",
     "platforms": [
@@ -5010,12 +5000,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 447429,
-      "fetchedAt": "2026-11-24"
+      "installs": 474731,
+      "fetchedAt": "2026-12-19"
     },
     "source": "juliusbrussee/caveman",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "anthropics-skills-docx",
@@ -5023,7 +5013,7 @@ export const skillsSh: Skill[] = [
     "slug": "anthropics-skills-docx",
     "kind": "listing",
     "description": "Docx — open agent skill from anthropics/skills. Indexed from skills.sh.",
-    "longDescription": "Docx is an open agent skill published by anthropics/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add anthropics/skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Docx is an open agent skill published by anthropics/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add anthropics/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "anthropics/skills",
     "version": "0.0.0",
     "platforms": [
@@ -5050,8 +5040,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 224812,
-      "fetchedAt": "2026-11-24"
+      "installs": 242126,
+      "fetchedAt": "2026-12-19"
     },
     "source": "anthropics/skills",
     "external": true,
@@ -5063,7 +5053,7 @@ export const skillsSh: Skill[] = [
     "slug": "mattpocock-skills-prototype",
     "kind": "listing",
     "description": "Prototype — open agent skill from mattpocock/skills. Indexed from skills.sh.",
-    "longDescription": "Prototype is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Prototype is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "mattpocock/skills",
     "version": "0.0.0",
     "platforms": [
@@ -5086,12 +5076,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 1113561,
-      "fetchedAt": "2026-11-24"
+      "installs": 1208153,
+      "fetchedAt": "2026-12-19"
     },
     "source": "mattpocock/skills",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "juliusbrussee-caveman-caveman-help",
@@ -5099,7 +5089,7 @@ export const skillsSh: Skill[] = [
     "slug": "juliusbrussee-caveman-caveman-help",
     "kind": "listing",
     "description": "Caveman Help — open agent skill from juliusbrussee/caveman. Indexed from skills.sh.",
-    "longDescription": "Caveman Help is an open agent skill published by juliusbrussee/caveman, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add juliusbrussee/caveman\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Caveman Help is an open agent skill published by juliusbrussee/caveman, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add juliusbrussee/caveman\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "juliusbrussee/caveman",
     "version": "0.0.0",
     "platforms": [
@@ -5122,12 +5112,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 432686,
-      "fetchedAt": "2026-11-24"
+      "installs": 456179,
+      "fetchedAt": "2026-12-19"
     },
     "source": "juliusbrussee/caveman",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "obra-superpowers-requesting-code-review",
@@ -5135,7 +5125,7 @@ export const skillsSh: Skill[] = [
     "slug": "obra-superpowers-requesting-code-review",
     "kind": "listing",
     "description": "Requesting Code Review — open agent skill from obra/superpowers. Indexed from skills.sh.",
-    "longDescription": "Requesting Code Review is an open agent skill published by obra/superpowers, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add obra/superpowers\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Requesting Code Review is an open agent skill published by obra/superpowers, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add obra/superpowers\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "obra/superpowers",
     "version": "0.0.0",
     "platforms": [
@@ -5162,12 +5152,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 291024,
-      "fetchedAt": "2026-11-24"
+      "installs": 317840,
+      "fetchedAt": "2026-12-19"
     },
     "source": "obra/superpowers",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "obra-superpowers-test-driven-development",
@@ -5175,7 +5165,7 @@ export const skillsSh: Skill[] = [
     "slug": "obra-superpowers-test-driven-development",
     "kind": "listing",
     "description": "Test Driven Development — open agent skill from obra/superpowers. Indexed from skills.sh.",
-    "longDescription": "Test Driven Development is an open agent skill published by obra/superpowers, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add obra/superpowers\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Test Driven Development is an open agent skill published by obra/superpowers, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add obra/superpowers\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "obra/superpowers",
     "version": "0.0.0",
     "platforms": [
@@ -5202,12 +5192,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 290514,
-      "fetchedAt": "2026-11-24"
+      "installs": 319358,
+      "fetchedAt": "2026-12-19"
     },
     "source": "obra/superpowers",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "open-feishu-cn-lark-markdown",
@@ -5215,7 +5205,7 @@ export const skillsSh: Skill[] = [
     "slug": "open-feishu-cn-lark-markdown",
     "kind": "listing",
     "description": "Lark Markdown — open agent skill from open.feishu.cn. Indexed from skills.sh.",
-    "longDescription": "Lark Markdown is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Markdown is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "open.feishu.cn",
     "version": "0.0.0",
     "platforms": [
@@ -5240,8 +5230,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 898600,
-      "fetchedAt": "2026-11-24"
+      "installs": 971600,
+      "fetchedAt": "2026-12-19"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -5253,7 +5243,7 @@ export const skillsSh: Skill[] = [
     "slug": "microsoft-azure-skills-azure-observability",
     "kind": "listing",
     "description": "Azure Observability — open agent skill from microsoft/azure-skills. Indexed from skills.sh.",
-    "longDescription": "Azure Observability is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Azure Observability is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "microsoft/azure-skills",
     "version": "0.0.0",
     "platforms": [
@@ -5283,7 +5273,7 @@ export const skillsSh: Skill[] = [
     "createdAt": "2025-01-01",
     "stats": {
       "installs": 86214,
-      "fetchedAt": "2026-11-24"
+      "fetchedAt": "2026-12-19"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -5295,7 +5285,7 @@ export const skillsSh: Skill[] = [
     "slug": "vercel-labs-next-skills-next-best-practices",
     "kind": "listing",
     "description": "Next Best Practices — open agent skill from vercel-labs/next-skills. Indexed from skills.sh.",
-    "longDescription": "Next Best Practices is an open agent skill published by vercel-labs/next-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add vercel-labs/next-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Next Best Practices is an open agent skill published by vercel-labs/next-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add vercel-labs/next-skills\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "vercel-labs/next-skills",
     "version": "0.0.0",
     "platforms": [
@@ -5322,8 +5312,7 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 95900,
-      "fetchedAt": "2026-05-29"
+      "fetchedAt": "2026-12-19"
     },
     "source": "vercel-labs/next-skills",
     "external": true,
@@ -5335,7 +5324,7 @@ export const skillsSh: Skill[] = [
     "slug": "anthropics-skills-xlsx",
     "kind": "listing",
     "description": "Xlsx — open agent skill from anthropics/skills. Indexed from skills.sh.",
-    "longDescription": "Xlsx is an open agent skill published by anthropics/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add anthropics/skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Xlsx is an open agent skill published by anthropics/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add anthropics/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "anthropics/skills",
     "version": "0.0.0",
     "platforms": [
@@ -5362,8 +5351,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 204852,
-      "fetchedAt": "2026-11-24"
+      "installs": 221514,
+      "fetchedAt": "2026-12-19"
     },
     "source": "anthropics/skills",
     "external": true,
@@ -5375,7 +5364,7 @@ export const skillsSh: Skill[] = [
     "slug": "supabase-agent-skills-supabase",
     "kind": "listing",
     "description": "Supabase — open agent skill from supabase/agent-skills. Indexed from skills.sh.",
-    "longDescription": "Supabase is an open agent skill published by supabase/agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add supabase/agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Supabase is an open agent skill published by supabase/agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add supabase/agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "supabase/agent-skills",
     "version": "0.0.0",
     "platforms": [
@@ -5402,12 +5391,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 373980,
-      "fetchedAt": "2026-11-24"
+      "installs": 395005,
+      "fetchedAt": "2026-12-19"
     },
     "source": "supabase/agent-skills",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "larksuite-cli-lark-markdown",
@@ -5415,7 +5404,7 @@ export const skillsSh: Skill[] = [
     "slug": "larksuite-cli-lark-markdown",
     "kind": "listing",
     "description": "Lark Markdown — open agent skill from larksuite/cli. Indexed from skills.sh.",
-    "longDescription": "Lark Markdown is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark Markdown is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "larksuite/cli",
     "version": "0.0.0",
     "platforms": [
@@ -5442,8 +5431,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 409049,
-      "fetchedAt": "2026-11-24"
+      "installs": 430383,
+      "fetchedAt": "2026-12-19"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -5455,7 +5444,7 @@ export const skillsSh: Skill[] = [
     "slug": "agentspace-so-runcomfy-agent-skills-ai-image-generation",
     "kind": "listing",
     "description": "AI Image Generation — open agent skill from agentspace-so/runcomfy-agent-skills. Indexed from skills.sh.",
-    "longDescription": "AI Image Generation is an open agent skill published by agentspace-so/runcomfy-agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add agentspace-so/runcomfy-agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "AI Image Generation is an open agent skill published by agentspace-so/runcomfy-agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add agentspace-so/runcomfy-agent-skills\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "agentspace-so/runcomfy-agent-skills",
     "version": "0.0.0",
     "platforms": [
@@ -5482,8 +5471,7 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 395459,
-      "fetchedAt": "2026-11-24"
+      "fetchedAt": "2026-12-19"
     },
     "source": "agentspace-so/runcomfy-agent-skills",
     "external": true,
@@ -5495,7 +5483,7 @@ export const skillsSh: Skill[] = [
     "slug": "agentspace-so-runcomfy-agent-skills-ai-video-generation",
     "kind": "listing",
     "description": "AI Video Generation — open agent skill from agentspace-so/runcomfy-agent-skills. Indexed from skills.sh.",
-    "longDescription": "AI Video Generation is an open agent skill published by agentspace-so/runcomfy-agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add agentspace-so/runcomfy-agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "AI Video Generation is an open agent skill published by agentspace-so/runcomfy-agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add agentspace-so/runcomfy-agent-skills\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "agentspace-so/runcomfy-agent-skills",
     "version": "0.0.0",
     "platforms": [
@@ -5522,8 +5510,7 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 395269,
-      "fetchedAt": "2026-11-24"
+      "fetchedAt": "2026-12-19"
     },
     "source": "agentspace-so/runcomfy-agent-skills",
     "external": true,
@@ -5535,7 +5522,7 @@ export const skillsSh: Skill[] = [
     "slug": "agentspace-so-runcomfy-agent-skills-runcomfy-cli",
     "kind": "listing",
     "description": "Runcomfy CLI — open agent skill from agentspace-so/runcomfy-agent-skills. Indexed from skills.sh.",
-    "longDescription": "Runcomfy CLI is an open agent skill published by agentspace-so/runcomfy-agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add agentspace-so/runcomfy-agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Runcomfy CLI is an open agent skill published by agentspace-so/runcomfy-agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add agentspace-so/runcomfy-agent-skills\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "agentspace-so/runcomfy-agent-skills",
     "version": "0.0.0",
     "platforms": [
@@ -5558,8 +5545,7 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 392399,
-      "fetchedAt": "2026-11-24"
+      "fetchedAt": "2026-12-19"
     },
     "source": "agentspace-so/runcomfy-agent-skills",
     "external": true,
@@ -5571,7 +5557,7 @@ export const skillsSh: Skill[] = [
     "slug": "agentspace-so-runcomfy-agent-skills-ai-avatar-video",
     "kind": "listing",
     "description": "AI Avatar Video — open agent skill from agentspace-so/runcomfy-agent-skills. Indexed from skills.sh.",
-    "longDescription": "AI Avatar Video is an open agent skill published by agentspace-so/runcomfy-agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add agentspace-so/runcomfy-agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "AI Avatar Video is an open agent skill published by agentspace-so/runcomfy-agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add agentspace-so/runcomfy-agent-skills\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "agentspace-so/runcomfy-agent-skills",
     "version": "0.0.0",
     "platforms": [
@@ -5598,8 +5584,7 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 392199,
-      "fetchedAt": "2026-11-24"
+      "fetchedAt": "2026-12-19"
     },
     "source": "agentspace-so/runcomfy-agent-skills",
     "external": true,
@@ -5611,7 +5596,7 @@ export const skillsSh: Skill[] = [
     "slug": "obra-superpowers-subagent-driven-development",
     "kind": "listing",
     "description": "Subagent Driven Development — open agent skill from obra/superpowers. Indexed from skills.sh.",
-    "longDescription": "Subagent Driven Development is an open agent skill published by obra/superpowers, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add obra/superpowers\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Subagent Driven Development is an open agent skill published by obra/superpowers, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add obra/superpowers\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "obra/superpowers",
     "version": "0.0.0",
     "platforms": [
@@ -5634,12 +5619,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 265814,
-      "fetchedAt": "2026-11-24"
+      "installs": 291136,
+      "fetchedAt": "2026-12-19"
     },
     "source": "obra/superpowers",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "agentspace-so-runcomfy-agent-skills-elevenlabs-music-generation",
@@ -5647,7 +5632,7 @@ export const skillsSh: Skill[] = [
     "slug": "agentspace-so-runcomfy-agent-skills-elevenlabs-music-generation",
     "kind": "listing",
     "description": "Elevenlabs Music Generation — open agent skill from agentspace-so/runcomfy-agent-skills. Indexed from skills.sh.",
-    "longDescription": "Elevenlabs Music Generation is an open agent skill published by agentspace-so/runcomfy-agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add agentspace-so/runcomfy-agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Elevenlabs Music Generation is an open agent skill published by agentspace-so/runcomfy-agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add agentspace-so/runcomfy-agent-skills\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "agentspace-so/runcomfy-agent-skills",
     "version": "0.0.0",
     "platforms": [
@@ -5674,8 +5659,7 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 389183,
-      "fetchedAt": "2026-11-24"
+      "fetchedAt": "2026-12-19"
     },
     "source": "agentspace-so/runcomfy-agent-skills",
     "external": true,
@@ -5687,7 +5671,7 @@ export const skillsSh: Skill[] = [
     "slug": "obra-superpowers-verification-before-completion",
     "kind": "listing",
     "description": "Verification Before Completion — open agent skill from obra/superpowers. Indexed from skills.sh.",
-    "longDescription": "Verification Before Completion is an open agent skill published by obra/superpowers, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add obra/superpowers\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Verification Before Completion is an open agent skill published by obra/superpowers, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add obra/superpowers\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "obra/superpowers",
     "version": "0.0.0",
     "platforms": [
@@ -5714,12 +5698,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 288179,
-      "fetchedAt": "2026-11-24"
+      "installs": 321809,
+      "fetchedAt": "2026-12-19"
     },
     "source": "obra/superpowers",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "leonxlnx-taste-skill-design-taste-frontend",
@@ -5727,7 +5711,7 @@ export const skillsSh: Skill[] = [
     "slug": "leonxlnx-taste-skill-design-taste-frontend",
     "kind": "listing",
     "description": "Design Taste Frontend — open agent skill from leonxlnx/taste-skill. Indexed from skills.sh.",
-    "longDescription": "Design Taste Frontend is an open agent skill published by leonxlnx/taste-skill, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add leonxlnx/taste-skill\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Design Taste Frontend is an open agent skill published by leonxlnx/taste-skill, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add leonxlnx/taste-skill\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "leonxlnx/taste-skill",
     "version": "0.0.0",
     "platforms": [
@@ -5752,12 +5736,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 819698,
-      "fetchedAt": "2026-11-24"
+      "installs": 917564,
+      "fetchedAt": "2026-12-19"
     },
     "source": "leonxlnx/taste-skill",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "pbakaus-impeccable-polish",
@@ -5765,7 +5749,7 @@ export const skillsSh: Skill[] = [
     "slug": "pbakaus-impeccable-polish",
     "kind": "listing",
     "description": "Polish — open agent skill from pbakaus/impeccable. Indexed from skills.sh.",
-    "longDescription": "Polish is an open agent skill published by pbakaus/impeccable, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add pbakaus/impeccable\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Polish is an open agent skill published by pbakaus/impeccable, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add pbakaus/impeccable\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "pbakaus/impeccable",
     "version": "0.0.0",
     "platforms": [
@@ -5788,8 +5772,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 85171,
-      "fetchedAt": "2026-11-24"
+      "installs": 85174,
+      "fetchedAt": "2026-12-19"
     },
     "source": "pbakaus/impeccable",
     "external": true,
@@ -5801,7 +5785,7 @@ export const skillsSh: Skill[] = [
     "slug": "obra-superpowers-receiving-code-review",
     "kind": "listing",
     "description": "Receiving Code Review — open agent skill from obra/superpowers. Indexed from skills.sh.",
-    "longDescription": "Receiving Code Review is an open agent skill published by obra/superpowers, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add obra/superpowers\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Receiving Code Review is an open agent skill published by obra/superpowers, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add obra/superpowers\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "obra/superpowers",
     "version": "0.0.0",
     "platforms": [
@@ -5828,12 +5812,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 248969,
-      "fetchedAt": "2026-11-24"
+      "installs": 274566,
+      "fetchedAt": "2026-12-19"
     },
     "source": "obra/superpowers",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "pbakaus-impeccable-critique",
@@ -5841,7 +5825,7 @@ export const skillsSh: Skill[] = [
     "slug": "pbakaus-impeccable-critique",
     "kind": "listing",
     "description": "Critique — open agent skill from pbakaus/impeccable. Indexed from skills.sh.",
-    "longDescription": "Critique is an open agent skill published by pbakaus/impeccable, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add pbakaus/impeccable\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Critique is an open agent skill published by pbakaus/impeccable, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add pbakaus/impeccable\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "pbakaus/impeccable",
     "version": "0.0.0",
     "platforms": [
@@ -5864,8 +5848,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 82637,
-      "fetchedAt": "2026-11-24"
+      "installs": 82600,
+      "fetchedAt": "2026-12-19"
     },
     "source": "pbakaus/impeccable",
     "external": true,
@@ -5877,7 +5861,7 @@ export const skillsSh: Skill[] = [
     "slug": "scrapegraphai-just-scrape-just-scrape",
     "kind": "listing",
     "description": "Just Scrape — open agent skill from scrapegraphai/just-scrape. Indexed from skills.sh.",
-    "longDescription": "Just Scrape is an open agent skill published by scrapegraphai/just-scrape, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add scrapegraphai/just-scrape\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Just Scrape is an open agent skill published by scrapegraphai/just-scrape, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add scrapegraphai/just-scrape\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "scrapegraphai/just-scrape",
     "version": "0.0.0",
     "platforms": [
@@ -5903,7 +5887,7 @@ export const skillsSh: Skill[] = [
     "createdAt": "2025-01-01",
     "stats": {
       "installs": 245017,
-      "fetchedAt": "2026-11-24"
+      "fetchedAt": "2026-12-19"
     },
     "source": "scrapegraphai/just-scrape",
     "external": true,
@@ -5915,7 +5899,7 @@ export const skillsSh: Skill[] = [
     "slug": "obra-superpowers-writing-skills",
     "kind": "listing",
     "description": "Writing Skills — open agent skill from obra/superpowers. Indexed from skills.sh.",
-    "longDescription": "Writing Skills is an open agent skill published by obra/superpowers, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add obra/superpowers\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Writing Skills is an open agent skill published by obra/superpowers, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add obra/superpowers\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "obra/superpowers",
     "version": "0.0.0",
     "platforms": [
@@ -5938,8 +5922,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 244401,
-      "fetchedAt": "2026-11-24"
+      "installs": 268991,
+      "fetchedAt": "2026-12-19"
     },
     "source": "obra/superpowers",
     "external": true,
@@ -5951,7 +5935,7 @@ export const skillsSh: Skill[] = [
     "slug": "anthropics-skills-webapp-testing",
     "kind": "listing",
     "description": "Webapp Testing — open agent skill from anthropics/skills. Indexed from skills.sh.",
-    "longDescription": "Webapp Testing is an open agent skill published by anthropics/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add anthropics/skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Webapp Testing is an open agent skill published by anthropics/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add anthropics/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "anthropics/skills",
     "version": "0.0.0",
     "platforms": [
@@ -5978,12 +5962,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 213101,
-      "fetchedAt": "2026-11-24"
+      "installs": 237710,
+      "fetchedAt": "2026-12-19"
     },
     "source": "anthropics/skills",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "coreyhaines31-marketingskills-marketing-psychology",
@@ -5991,7 +5975,7 @@ export const skillsSh: Skill[] = [
     "slug": "coreyhaines31-marketingskills-marketing-psychology",
     "kind": "listing",
     "description": "Marketing Psychology — open agent skill from coreyhaines31/marketingskills. Indexed from skills.sh.",
-    "longDescription": "Marketing Psychology is an open agent skill published by coreyhaines31/marketingskills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add coreyhaines31/marketingskills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Marketing Psychology is an open agent skill published by coreyhaines31/marketingskills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add coreyhaines31/marketingskills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "coreyhaines31/marketingskills",
     "version": "0.0.0",
     "platforms": [
@@ -6016,8 +6000,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 185305,
-      "fetchedAt": "2026-11-24"
+      "installs": 205078,
+      "fetchedAt": "2026-12-19"
     },
     "source": "coreyhaines31/marketingskills",
     "external": true,
@@ -6029,7 +6013,7 @@ export const skillsSh: Skill[] = [
     "slug": "pbakaus-impeccable-audit",
     "kind": "listing",
     "description": "Audit — open agent skill from pbakaus/impeccable. Indexed from skills.sh.",
-    "longDescription": "Audit is an open agent skill published by pbakaus/impeccable, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add pbakaus/impeccable\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Audit is an open agent skill published by pbakaus/impeccable, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add pbakaus/impeccable\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "pbakaus/impeccable",
     "version": "0.0.0",
     "platforms": [
@@ -6052,8 +6036,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 81858,
-      "fetchedAt": "2026-11-24"
+      "installs": 81900,
+      "fetchedAt": "2026-12-19"
     },
     "source": "pbakaus/impeccable",
     "external": true,
@@ -6065,7 +6049,7 @@ export const skillsSh: Skill[] = [
     "slug": "obra-superpowers-dispatching-parallel-agents",
     "kind": "listing",
     "description": "Dispatching Parallel Agents — open agent skill from obra/superpowers. Indexed from skills.sh.",
-    "longDescription": "Dispatching Parallel Agents is an open agent skill published by obra/superpowers, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add obra/superpowers\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Dispatching Parallel Agents is an open agent skill published by obra/superpowers, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add obra/superpowers\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "obra/superpowers",
     "version": "0.0.0",
     "platforms": [
@@ -6088,8 +6072,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 244770,
-      "fetchedAt": "2026-11-24"
+      "installs": 269561,
+      "fetchedAt": "2026-12-19"
     },
     "source": "obra/superpowers",
     "external": true,
@@ -6101,7 +6085,7 @@ export const skillsSh: Skill[] = [
     "slug": "obra-superpowers-using-git-worktrees",
     "kind": "listing",
     "description": "Using Git Worktrees — open agent skill from obra/superpowers. Indexed from skills.sh.",
-    "longDescription": "Using Git Worktrees is an open agent skill published by obra/superpowers, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add obra/superpowers\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Using Git Worktrees is an open agent skill published by obra/superpowers, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add obra/superpowers\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "obra/superpowers",
     "version": "0.0.0",
     "platforms": [
@@ -6124,8 +6108,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 243716,
-      "fetchedAt": "2026-11-24"
+      "installs": 268643,
+      "fetchedAt": "2026-12-19"
     },
     "source": "obra/superpowers",
     "external": true,
@@ -6137,7 +6121,7 @@ export const skillsSh: Skill[] = [
     "slug": "agentspace-so-runcomfy-agent-skills-ace-step",
     "kind": "listing",
     "description": "Ace Step — open agent skill from agentspace-so/runcomfy-agent-skills. Indexed from skills.sh.",
-    "longDescription": "Ace Step is an open agent skill published by agentspace-so/runcomfy-agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add agentspace-so/runcomfy-agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Ace Step is an open agent skill published by agentspace-so/runcomfy-agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add agentspace-so/runcomfy-agent-skills\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "agentspace-so/runcomfy-agent-skills",
     "version": "0.0.0",
     "platforms": [
@@ -6164,8 +6148,7 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 380650,
-      "fetchedAt": "2026-11-24"
+      "fetchedAt": "2026-12-19"
     },
     "source": "agentspace-so/runcomfy-agent-skills",
     "external": true,
@@ -6177,7 +6160,7 @@ export const skillsSh: Skill[] = [
     "slug": "pbakaus-impeccable-bolder",
     "kind": "listing",
     "description": "Bolder — open agent skill from pbakaus/impeccable. Indexed from skills.sh.",
-    "longDescription": "Bolder is an open agent skill published by pbakaus/impeccable, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add pbakaus/impeccable\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Bolder is an open agent skill published by pbakaus/impeccable, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add pbakaus/impeccable\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "pbakaus/impeccable",
     "version": "0.0.0",
     "platforms": [
@@ -6200,8 +6183,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 80008,
-      "fetchedAt": "2026-11-24"
+      "installs": 80000,
+      "fetchedAt": "2026-12-19"
     },
     "source": "pbakaus/impeccable",
     "external": true,
@@ -6213,7 +6196,7 @@ export const skillsSh: Skill[] = [
     "slug": "agentspace-so-runcomfy-agent-skills-ai-music",
     "kind": "listing",
     "description": "AI Music — open agent skill from agentspace-so/runcomfy-agent-skills. Indexed from skills.sh.",
-    "longDescription": "AI Music is an open agent skill published by agentspace-so/runcomfy-agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add agentspace-so/runcomfy-agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "AI Music is an open agent skill published by agentspace-so/runcomfy-agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add agentspace-so/runcomfy-agent-skills\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "agentspace-so/runcomfy-agent-skills",
     "version": "0.0.0",
     "platforms": [
@@ -6240,8 +6223,7 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 381292,
-      "fetchedAt": "2026-11-24"
+      "fetchedAt": "2026-12-19"
     },
     "source": "agentspace-so/runcomfy-agent-skills",
     "external": true,
@@ -6253,7 +6235,7 @@ export const skillsSh: Skill[] = [
     "slug": "pbakaus-impeccable-delight",
     "kind": "listing",
     "description": "Delight — open agent skill from pbakaus/impeccable. Indexed from skills.sh.",
-    "longDescription": "Delight is an open agent skill published by pbakaus/impeccable, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add pbakaus/impeccable\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Delight is an open agent skill published by pbakaus/impeccable, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add pbakaus/impeccable\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "pbakaus/impeccable",
     "version": "0.0.0",
     "platforms": [
@@ -6276,8 +6258,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 79846,
-      "fetchedAt": "2026-11-24"
+      "installs": 79800,
+      "fetchedAt": "2026-12-19"
     },
     "source": "pbakaus/impeccable",
     "external": true,
@@ -6289,7 +6271,7 @@ export const skillsSh: Skill[] = [
     "slug": "pbakaus-impeccable-distill",
     "kind": "listing",
     "description": "Distill — open agent skill from pbakaus/impeccable. Indexed from skills.sh.",
-    "longDescription": "Distill is an open agent skill published by pbakaus/impeccable, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add pbakaus/impeccable\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Distill is an open agent skill published by pbakaus/impeccable, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add pbakaus/impeccable\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "pbakaus/impeccable",
     "version": "0.0.0",
     "platforms": [
@@ -6312,8 +6294,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 79457,
-      "fetchedAt": "2026-11-24"
+      "installs": 79500,
+      "fetchedAt": "2026-12-19"
     },
     "source": "pbakaus/impeccable",
     "external": true,
@@ -6325,7 +6307,7 @@ export const skillsSh: Skill[] = [
     "slug": "microsoft-azure-skills-airunway-aks-setup",
     "kind": "listing",
     "description": "Airunway AKS Setup — open agent skill from microsoft/azure-skills. Indexed from skills.sh.",
-    "longDescription": "Airunway AKS Setup is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Airunway AKS Setup is an open agent skill published by microsoft/azure-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add microsoft/azure-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "microsoft/azure-skills",
     "version": "0.0.0",
     "platforms": [
@@ -6354,8 +6336,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 560540,
-      "fetchedAt": "2026-11-24"
+      "installs": 713086,
+      "fetchedAt": "2026-12-19"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -6367,7 +6349,7 @@ export const skillsSh: Skill[] = [
     "slug": "pbakaus-impeccable-quieter",
     "kind": "listing",
     "description": "Quieter — open agent skill from pbakaus/impeccable. Indexed from skills.sh.",
-    "longDescription": "Quieter is an open agent skill published by pbakaus/impeccable, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add pbakaus/impeccable\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Quieter is an open agent skill published by pbakaus/impeccable, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add pbakaus/impeccable\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "pbakaus/impeccable",
     "version": "0.0.0",
     "platforms": [
@@ -6390,8 +6372,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 78654,
-      "fetchedAt": "2026-11-24"
+      "installs": 78700,
+      "fetchedAt": "2026-12-19"
     },
     "source": "pbakaus/impeccable",
     "external": true,
@@ -6403,7 +6385,7 @@ export const skillsSh: Skill[] = [
     "slug": "obra-superpowers-finishing-a-development-branch",
     "kind": "listing",
     "description": "Finishing A Development Branch — open agent skill from obra/superpowers. Indexed from skills.sh.",
-    "longDescription": "Finishing A Development Branch is an open agent skill published by obra/superpowers, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add obra/superpowers\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Finishing A Development Branch is an open agent skill published by obra/superpowers, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add obra/superpowers\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "obra/superpowers",
     "version": "0.0.0",
     "platforms": [
@@ -6426,12 +6408,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 241084,
-      "fetchedAt": "2026-11-24"
+      "installs": 265776,
+      "fetchedAt": "2026-12-19"
     },
     "source": "obra/superpowers",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "open-feishu-cn-lark-vc-agent",
@@ -6439,7 +6421,7 @@ export const skillsSh: Skill[] = [
     "slug": "open-feishu-cn-lark-vc-agent",
     "kind": "listing",
     "description": "Lark VC Agent — open agent skill from open.feishu.cn. Indexed from skills.sh.",
-    "longDescription": "Lark VC Agent is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark VC Agent is an open agent skill published by open.feishu.cn, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add open.feishu.cn\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "open.feishu.cn",
     "version": "0.0.0",
     "platforms": [
@@ -6464,8 +6446,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 871600,
-      "fetchedAt": "2026-11-24"
+      "installs": 914600,
+      "fetchedAt": "2026-12-19"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -6477,7 +6459,7 @@ export const skillsSh: Skill[] = [
     "slug": "coreyhaines31-marketingskills-content-strategy",
     "kind": "listing",
     "description": "Content Strategy — open agent skill from coreyhaines31/marketingskills. Indexed from skills.sh.",
-    "longDescription": "Content Strategy is an open agent skill published by coreyhaines31/marketingskills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add coreyhaines31/marketingskills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Content Strategy is an open agent skill published by coreyhaines31/marketingskills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add coreyhaines31/marketingskills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "coreyhaines31/marketingskills",
     "version": "0.0.0",
     "platforms": [
@@ -6502,12 +6484,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 185676,
-      "fetchedAt": "2026-11-24"
+      "installs": 206371,
+      "fetchedAt": "2026-12-19"
     },
     "source": "coreyhaines31/marketingskills",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "browser-use-browser-use-browser-use",
@@ -6515,7 +6497,7 @@ export const skillsSh: Skill[] = [
     "slug": "browser-use-browser-use-browser-use",
     "kind": "listing",
     "description": "Browser Use — open agent skill from browser-use/browser-use. Indexed from skills.sh.",
-    "longDescription": "Browser Use is an open agent skill published by browser-use/browser-use, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add browser-use/browser-use\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Browser Use is an open agent skill published by browser-use/browser-use, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add browser-use/browser-use\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "browser-use/browser-use",
     "version": "0.0.0",
     "platforms": [
@@ -6540,8 +6522,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 100279,
-      "fetchedAt": "2026-11-24"
+      "installs": 101700,
+      "fetchedAt": "2026-12-19"
     },
     "source": "browser-use/browser-use",
     "external": true,
@@ -6553,7 +6535,7 @@ export const skillsSh: Skill[] = [
     "slug": "coreyhaines31-marketingskills-programmatic-seo",
     "kind": "listing",
     "description": "Programmatic SEO — open agent skill from coreyhaines31/marketingskills. Indexed from skills.sh.",
-    "longDescription": "Programmatic SEO is an open agent skill published by coreyhaines31/marketingskills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add coreyhaines31/marketingskills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Programmatic SEO is an open agent skill published by coreyhaines31/marketingskills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add coreyhaines31/marketingskills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "coreyhaines31/marketingskills",
     "version": "0.0.0",
     "platforms": [
@@ -6578,8 +6560,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 167998,
-      "fetchedAt": "2026-11-24"
+      "installs": 184556,
+      "fetchedAt": "2026-12-19"
     },
     "source": "coreyhaines31/marketingskills",
     "external": true,
@@ -6591,7 +6573,7 @@ export const skillsSh: Skill[] = [
     "slug": "leonxlnx-taste-skill-high-end-visual-design",
     "kind": "listing",
     "description": "High End Visual Design — open agent skill from leonxlnx/taste-skill. Indexed from skills.sh.",
-    "longDescription": "High End Visual Design is an open agent skill published by leonxlnx/taste-skill, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add leonxlnx/taste-skill\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "High End Visual Design is an open agent skill published by leonxlnx/taste-skill, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add leonxlnx/taste-skill\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "leonxlnx/taste-skill",
     "version": "0.0.0",
     "platforms": [
@@ -6616,8 +6598,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 458917,
-      "fetchedAt": "2026-11-24"
+      "installs": 458979,
+      "fetchedAt": "2026-12-19"
     },
     "source": "leonxlnx/taste-skill",
     "external": true,
@@ -6629,7 +6611,7 @@ export const skillsSh: Skill[] = [
     "slug": "heygen-com-hyperframes-hyperframes",
     "kind": "listing",
     "description": "Hyperframes — open agent skill from heygen-com/hyperframes. Indexed from skills.sh.",
-    "longDescription": "Hyperframes is an open agent skill published by heygen-com/hyperframes, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add heygen-com/hyperframes\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Hyperframes is an open agent skill published by heygen-com/hyperframes, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add heygen-com/hyperframes\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "heygen-com/hyperframes",
     "version": "0.0.0",
     "platforms": [
@@ -6654,12 +6636,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 1657144,
-      "fetchedAt": "2026-11-24"
+      "installs": 1959546,
+      "fetchedAt": "2026-12-19"
     },
     "source": "heygen-com/hyperframes",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "coreyhaines31-marketingskills-marketing-ideas",
@@ -6667,7 +6649,7 @@ export const skillsSh: Skill[] = [
     "slug": "coreyhaines31-marketingskills-marketing-ideas",
     "kind": "listing",
     "description": "Marketing Ideas — open agent skill from coreyhaines31/marketingskills. Indexed from skills.sh.",
-    "longDescription": "Marketing Ideas is an open agent skill published by coreyhaines31/marketingskills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add coreyhaines31/marketingskills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Marketing Ideas is an open agent skill published by coreyhaines31/marketingskills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add coreyhaines31/marketingskills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "coreyhaines31/marketingskills",
     "version": "0.0.0",
     "platforms": [
@@ -6692,8 +6674,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 164127,
-      "fetchedAt": "2026-11-24"
+      "installs": 180151,
+      "fetchedAt": "2026-12-19"
     },
     "source": "coreyhaines31/marketingskills",
     "external": true,
@@ -6705,7 +6687,7 @@ export const skillsSh: Skill[] = [
     "slug": "leonxlnx-taste-skill-redesign-existing-projects",
     "kind": "listing",
     "description": "Redesign Existing Projects — open agent skill from leonxlnx/taste-skill. Indexed from skills.sh.",
-    "longDescription": "Redesign Existing Projects is an open agent skill published by leonxlnx/taste-skill, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add leonxlnx/taste-skill\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Redesign Existing Projects is an open agent skill published by leonxlnx/taste-skill, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add leonxlnx/taste-skill\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "leonxlnx/taste-skill",
     "version": "0.0.0",
     "platforms": [
@@ -6730,8 +6712,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 458803,
-      "fetchedAt": "2026-11-24"
+      "installs": 458872,
+      "fetchedAt": "2026-12-19"
     },
     "source": "leonxlnx/taste-skill",
     "external": true,
@@ -6743,7 +6725,7 @@ export const skillsSh: Skill[] = [
     "slug": "emilkowalski-skill-emil-design-eng",
     "kind": "listing",
     "description": "Emil Design Eng — open agent skill from emilkowalski/skill. Indexed from skills.sh.",
-    "longDescription": "Emil Design Eng is an open agent skill published by emilkowalski/skill, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add emilkowalski/skill\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Emil Design Eng is an open agent skill published by emilkowalski/skill, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add emilkowalski/skill\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "emilkowalski/skill",
     "version": "0.0.0",
     "platforms": [
@@ -6768,8 +6750,7 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 476042,
-      "fetchedAt": "2026-11-24"
+      "fetchedAt": "2026-12-19"
     },
     "source": "emilkowalski/skill",
     "external": true,
@@ -6781,7 +6762,7 @@ export const skillsSh: Skill[] = [
     "slug": "heygen-com-hyperframes-hyperframes-cli",
     "kind": "listing",
     "description": "Hyperframes CLI — open agent skill from heygen-com/hyperframes. Indexed from skills.sh.",
-    "longDescription": "Hyperframes CLI is an open agent skill published by heygen-com/hyperframes, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add heygen-com/hyperframes\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Hyperframes CLI is an open agent skill published by heygen-com/hyperframes, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add heygen-com/hyperframes\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "heygen-com/hyperframes",
     "version": "0.0.0",
     "platforms": [
@@ -6806,8 +6787,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 1691494,
-      "fetchedAt": "2026-11-24"
+      "installs": 1984212,
+      "fetchedAt": "2026-12-19"
     },
     "source": "heygen-com/hyperframes",
     "external": true,
@@ -6819,7 +6800,7 @@ export const skillsSh: Skill[] = [
     "slug": "heygen-com-hyperframes-gsap",
     "kind": "listing",
     "description": "GSAP — open agent skill from heygen-com/hyperframes. Indexed from skills.sh.",
-    "longDescription": "GSAP is an open agent skill published by heygen-com/hyperframes, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add heygen-com/hyperframes\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "GSAP is an open agent skill published by heygen-com/hyperframes, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add heygen-com/hyperframes\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "heygen-com/hyperframes",
     "version": "0.0.0",
     "platforms": [
@@ -6844,8 +6825,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 92065,
-      "fetchedAt": "2026-11-24"
+      "installs": 92071,
+      "fetchedAt": "2026-12-19"
     },
     "source": "heygen-com/hyperframes",
     "external": true,
@@ -6857,7 +6838,7 @@ export const skillsSh: Skill[] = [
     "slug": "coreyhaines31-marketingskills-copy-editing",
     "kind": "listing",
     "description": "Copy Editing — open agent skill from coreyhaines31/marketingskills. Indexed from skills.sh.",
-    "longDescription": "Copy Editing is an open agent skill published by coreyhaines31/marketingskills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add coreyhaines31/marketingskills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Copy Editing is an open agent skill published by coreyhaines31/marketingskills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add coreyhaines31/marketingskills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "coreyhaines31/marketingskills",
     "version": "0.0.0",
     "platforms": [
@@ -6882,8 +6863,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 169176,
-      "fetchedAt": "2026-11-24"
+      "installs": 187895,
+      "fetchedAt": "2026-12-19"
     },
     "source": "coreyhaines31/marketingskills",
     "external": true,
@@ -6895,7 +6876,7 @@ export const skillsSh: Skill[] = [
     "slug": "leonxlnx-taste-skill-minimalist-ui",
     "kind": "listing",
     "description": "Minimalist UI — open agent skill from leonxlnx/taste-skill. Indexed from skills.sh.",
-    "longDescription": "Minimalist UI is an open agent skill published by leonxlnx/taste-skill, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add leonxlnx/taste-skill\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Minimalist UI is an open agent skill published by leonxlnx/taste-skill, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add leonxlnx/taste-skill\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "leonxlnx/taste-skill",
     "version": "0.0.0",
     "platforms": [
@@ -6920,8 +6901,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 425188,
-      "fetchedAt": "2026-11-24"
+      "installs": 425240,
+      "fetchedAt": "2026-12-19"
     },
     "source": "leonxlnx/taste-skill",
     "external": true,
@@ -6933,7 +6914,7 @@ export const skillsSh: Skill[] = [
     "slug": "heygen-com-hyperframes-website-to-hyperframes",
     "kind": "listing",
     "description": "Website To Hyperframes — open agent skill from heygen-com/hyperframes. Indexed from skills.sh.",
-    "longDescription": "Website To Hyperframes is an open agent skill published by heygen-com/hyperframes, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add heygen-com/hyperframes\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Website To Hyperframes is an open agent skill published by heygen-com/hyperframes, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add heygen-com/hyperframes\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "heygen-com/hyperframes",
     "version": "0.0.0",
     "platforms": [
@@ -6958,8 +6939,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 89314,
-      "fetchedAt": "2026-11-24"
+      "installs": 89315,
+      "fetchedAt": "2026-12-19"
     },
     "source": "heygen-com/hyperframes",
     "external": true,
@@ -6971,7 +6952,7 @@ export const skillsSh: Skill[] = [
     "slug": "heygen-com-hyperframes-hyperframes-registry",
     "kind": "listing",
     "description": "Hyperframes Registry — open agent skill from heygen-com/hyperframes. Indexed from skills.sh.",
-    "longDescription": "Hyperframes Registry is an open agent skill published by heygen-com/hyperframes, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add heygen-com/hyperframes\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Hyperframes Registry is an open agent skill published by heygen-com/hyperframes, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add heygen-com/hyperframes\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "heygen-com/hyperframes",
     "version": "0.0.0",
     "platforms": [
@@ -6996,8 +6977,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 1436658,
-      "fetchedAt": "2026-11-24"
+      "installs": 1720808,
+      "fetchedAt": "2026-12-19"
     },
     "source": "heygen-com/hyperframes",
     "external": true,
@@ -7009,7 +6990,7 @@ export const skillsSh: Skill[] = [
     "slug": "firebase-agent-skills-firebase-basics",
     "kind": "listing",
     "description": "Firebase Basics — open agent skill from firebase/agent-skills. Indexed from skills.sh.",
-    "longDescription": "Firebase Basics is an open agent skill published by firebase/agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add firebase/agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Firebase Basics is an open agent skill published by firebase/agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add firebase/agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "firebase/agent-skills",
     "version": "0.0.0",
     "platforms": [
@@ -7036,8 +7017,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 190128,
-      "fetchedAt": "2026-11-24"
+      "installs": 201169,
+      "fetchedAt": "2026-12-19"
     },
     "source": "firebase/agent-skills",
     "external": true,
@@ -7049,7 +7030,7 @@ export const skillsSh: Skill[] = [
     "slug": "coreyhaines31-marketingskills-social-content",
     "kind": "listing",
     "description": "Social Content — open agent skill from coreyhaines31/marketingskills. Indexed from skills.sh.",
-    "longDescription": "Social Content is an open agent skill published by coreyhaines31/marketingskills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add coreyhaines31/marketingskills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Social Content is an open agent skill published by coreyhaines31/marketingskills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add coreyhaines31/marketingskills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "coreyhaines31/marketingskills",
     "version": "0.0.0",
     "platforms": [
@@ -7075,7 +7056,7 @@ export const skillsSh: Skill[] = [
     "createdAt": "2025-01-01",
     "stats": {
       "installs": 67000,
-      "fetchedAt": "2026-11-24"
+      "fetchedAt": "2026-12-19"
     },
     "source": "coreyhaines31/marketingskills",
     "external": true,
@@ -7087,7 +7068,7 @@ export const skillsSh: Skill[] = [
     "slug": "firebase-agent-skills-firebase-auth-basics",
     "kind": "listing",
     "description": "Firebase Auth Basics — open agent skill from firebase/agent-skills. Indexed from skills.sh.",
-    "longDescription": "Firebase Auth Basics is an open agent skill published by firebase/agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add firebase/agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Firebase Auth Basics is an open agent skill published by firebase/agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add firebase/agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "firebase/agent-skills",
     "version": "0.0.0",
     "platforms": [
@@ -7114,8 +7095,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 189017,
-      "fetchedAt": "2026-11-24"
+      "installs": 200062,
+      "fetchedAt": "2026-12-19"
     },
     "source": "firebase/agent-skills",
     "external": true,
@@ -7127,7 +7108,7 @@ export const skillsSh: Skill[] = [
     "slug": "larksuite-cli-lark-vc-agent",
     "kind": "listing",
     "description": "Lark VC Agent — open agent skill from larksuite/cli. Indexed from skills.sh.",
-    "longDescription": "Lark VC Agent is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Lark VC Agent is an open agent skill published by larksuite/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add larksuite/cli\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "larksuite/cli",
     "version": "0.0.0",
     "platforms": [
@@ -7154,8 +7135,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 366780,
-      "fetchedAt": "2026-11-24"
+      "installs": 366980,
+      "fetchedAt": "2026-12-19"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -7167,7 +7148,7 @@ export const skillsSh: Skill[] = [
     "slug": "leonxlnx-taste-skill-full-output-enforcement",
     "kind": "listing",
     "description": "Full Output Enforcement — open agent skill from leonxlnx/taste-skill. Indexed from skills.sh.",
-    "longDescription": "Full Output Enforcement is an open agent skill published by leonxlnx/taste-skill, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add leonxlnx/taste-skill\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Full Output Enforcement is an open agent skill published by leonxlnx/taste-skill, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add leonxlnx/taste-skill\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "leonxlnx/taste-skill",
     "version": "0.0.0",
     "platforms": [
@@ -7192,8 +7173,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 401117,
-      "fetchedAt": "2026-11-24"
+      "installs": 401159,
+      "fetchedAt": "2026-12-19"
     },
     "source": "leonxlnx/taste-skill",
     "external": true,
@@ -7205,7 +7186,7 @@ export const skillsSh: Skill[] = [
     "slug": "firebase-agent-skills-firebase-hosting-basics",
     "kind": "listing",
     "description": "Firebase Hosting Basics — open agent skill from firebase/agent-skills. Indexed from skills.sh.",
-    "longDescription": "Firebase Hosting Basics is an open agent skill published by firebase/agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add firebase/agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Firebase Hosting Basics is an open agent skill published by firebase/agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add firebase/agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "firebase/agent-skills",
     "version": "0.0.0",
     "platforms": [
@@ -7232,8 +7213,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 184232,
-      "fetchedAt": "2026-11-24"
+      "installs": 195013,
+      "fetchedAt": "2026-12-19"
     },
     "source": "firebase/agent-skills",
     "external": true,
@@ -7245,7 +7226,7 @@ export const skillsSh: Skill[] = [
     "slug": "pbakaus-impeccable-typeset",
     "kind": "listing",
     "description": "Typeset — open agent skill from pbakaus/impeccable. Indexed from skills.sh.",
-    "longDescription": "Typeset is an open agent skill published by pbakaus/impeccable, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add pbakaus/impeccable\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Typeset is an open agent skill published by pbakaus/impeccable, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add pbakaus/impeccable\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "pbakaus/impeccable",
     "version": "0.0.0",
     "platforms": [
@@ -7269,7 +7250,7 @@ export const skillsSh: Skill[] = [
     "createdAt": "2025-01-01",
     "stats": {
       "installs": 64700,
-      "fetchedAt": "2026-11-24"
+      "fetchedAt": "2026-12-19"
     },
     "source": "pbakaus/impeccable",
     "external": true,
@@ -7281,7 +7262,7 @@ export const skillsSh: Skill[] = [
     "slug": "firebase-agent-skills-firebase-app-hosting-basics",
     "kind": "listing",
     "description": "Firebase App Hosting Basics — open agent skill from firebase/agent-skills. Indexed from skills.sh.",
-    "longDescription": "Firebase App Hosting Basics is an open agent skill published by firebase/agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add firebase/agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Firebase App Hosting Basics is an open agent skill published by firebase/agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add firebase/agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "firebase/agent-skills",
     "version": "0.0.0",
     "platforms": [
@@ -7308,8 +7289,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 183525,
-      "fetchedAt": "2026-11-24"
+      "installs": 194134,
+      "fetchedAt": "2026-12-19"
     },
     "source": "firebase/agent-skills",
     "external": true,
@@ -7321,7 +7302,7 @@ export const skillsSh: Skill[] = [
     "slug": "firebase-agent-skills-firebase-data-connect",
     "kind": "listing",
     "description": "Firebase Data Connect — open agent skill from firebase/agent-skills. Indexed from skills.sh.",
-    "longDescription": "Firebase Data Connect is an open agent skill published by firebase/agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add firebase/agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Firebase Data Connect is an open agent skill published by firebase/agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add firebase/agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "firebase/agent-skills",
     "version": "0.0.0",
     "platforms": [
@@ -7348,8 +7329,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 182549,
-      "fetchedAt": "2026-11-24"
+      "installs": 193106,
+      "fetchedAt": "2026-12-19"
     },
     "source": "firebase/agent-skills",
     "external": true,
@@ -7361,7 +7342,7 @@ export const skillsSh: Skill[] = [
     "slug": "anthropics-skills-mcp-builder",
     "kind": "listing",
     "description": "MCP Builder — open agent skill from anthropics/skills. Indexed from skills.sh.",
-    "longDescription": "MCP Builder is an open agent skill published by anthropics/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add anthropics/skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "MCP Builder is an open agent skill published by anthropics/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add anthropics/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "anthropics/skills",
     "version": "0.0.0",
     "platforms": [
@@ -7391,8 +7372,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 147026,
-      "fetchedAt": "2026-11-24"
+      "installs": 160125,
+      "fetchedAt": "2026-12-19"
     },
     "source": "anthropics/skills",
     "external": true,
@@ -7404,7 +7385,7 @@ export const skillsSh: Skill[] = [
     "slug": "anthropics-skills-canvas-design",
     "kind": "listing",
     "description": "Canvas Design — open agent skill from anthropics/skills. Indexed from skills.sh.",
-    "longDescription": "Canvas Design is an open agent skill published by anthropics/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add anthropics/skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Canvas Design is an open agent skill published by anthropics/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add anthropics/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "anthropics/skills",
     "version": "0.0.0",
     "platforms": [
@@ -7429,8 +7410,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 138933,
-      "fetchedAt": "2026-11-24"
+      "installs": 156759,
+      "fetchedAt": "2026-12-19"
     },
     "source": "anthropics/skills",
     "external": true,
@@ -7442,7 +7423,7 @@ export const skillsSh: Skill[] = [
     "slug": "leonxlnx-taste-skill-industrial-brutalist-ui",
     "kind": "listing",
     "description": "Industrial Brutalist UI — open agent skill from leonxlnx/taste-skill. Indexed from skills.sh.",
-    "longDescription": "Industrial Brutalist UI is an open agent skill published by leonxlnx/taste-skill, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add leonxlnx/taste-skill\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Industrial Brutalist UI is an open agent skill published by leonxlnx/taste-skill, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add leonxlnx/taste-skill\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "leonxlnx/taste-skill",
     "version": "0.0.0",
     "platforms": [
@@ -7467,8 +7448,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 396978,
-      "fetchedAt": "2026-11-24"
+      "installs": 397017,
+      "fetchedAt": "2026-12-19"
     },
     "source": "leonxlnx/taste-skill",
     "external": true,
@@ -7480,7 +7461,7 @@ export const skillsSh: Skill[] = [
     "slug": "pbakaus-impeccable-overdrive",
     "kind": "listing",
     "description": "Overdrive — open agent skill from pbakaus/impeccable. Indexed from skills.sh.",
-    "longDescription": "Overdrive is an open agent skill published by pbakaus/impeccable, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add pbakaus/impeccable\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Overdrive is an open agent skill published by pbakaus/impeccable, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add pbakaus/impeccable\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "pbakaus/impeccable",
     "version": "0.0.0",
     "platforms": [
@@ -7504,7 +7485,7 @@ export const skillsSh: Skill[] = [
     "createdAt": "2025-01-01",
     "stats": {
       "installs": 62800,
-      "fetchedAt": "2026-11-24"
+      "fetchedAt": "2026-12-19"
     },
     "source": "pbakaus/impeccable",
     "external": true,
@@ -7516,7 +7497,7 @@ export const skillsSh: Skill[] = [
     "slug": "leonxlnx-taste-skill-stitch-design-taste",
     "kind": "listing",
     "description": "Stitch Design Taste — open agent skill from leonxlnx/taste-skill. Indexed from skills.sh.",
-    "longDescription": "Stitch Design Taste is an open agent skill published by leonxlnx/taste-skill, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add leonxlnx/taste-skill\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Stitch Design Taste is an open agent skill published by leonxlnx/taste-skill, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add leonxlnx/taste-skill\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "leonxlnx/taste-skill",
     "version": "0.0.0",
     "platforms": [
@@ -7541,8 +7522,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 394933,
-      "fetchedAt": "2026-11-24"
+      "installs": 394970,
+      "fetchedAt": "2026-12-19"
     },
     "source": "leonxlnx/taste-skill",
     "external": true,
@@ -7554,7 +7535,7 @@ export const skillsSh: Skill[] = [
     "slug": "juliusbrussee-caveman-cavecrew",
     "kind": "listing",
     "description": "Cavecrew — open agent skill from juliusbrussee/caveman. Indexed from skills.sh.",
-    "longDescription": "Cavecrew is an open agent skill published by juliusbrussee/caveman, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add juliusbrussee/caveman\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Cavecrew is an open agent skill published by juliusbrussee/caveman, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add juliusbrussee/caveman\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "juliusbrussee/caveman",
     "version": "0.0.0",
     "platforms": [
@@ -7577,12 +7558,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 388459,
-      "fetchedAt": "2026-11-24"
+      "installs": 411481,
+      "fetchedAt": "2026-12-19"
     },
     "source": "juliusbrussee/caveman",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "firecrawl-cli-firecrawl",
@@ -7590,7 +7571,7 @@ export const skillsSh: Skill[] = [
     "slug": "firecrawl-cli-firecrawl",
     "kind": "listing",
     "description": "Firecrawl — open agent skill from firecrawl/cli. Indexed from skills.sh.",
-    "longDescription": "Firecrawl is an open agent skill published by firecrawl/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add firecrawl/cli\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Firecrawl is an open agent skill published by firecrawl/cli, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add firecrawl/cli\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "firecrawl/cli",
     "version": "0.0.0",
     "platforms": [
@@ -7619,8 +7600,8 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 105013,
-      "fetchedAt": "2026-11-24"
+      "installs": 106361,
+      "fetchedAt": "2026-12-19"
     },
     "source": "firecrawl/cli",
     "external": true,
@@ -7632,7 +7613,7 @@ export const skillsSh: Skill[] = [
     "slug": "juliusbrussee-caveman-caveman-stats",
     "kind": "listing",
     "description": "Caveman Stats — open agent skill from juliusbrussee/caveman. Indexed from skills.sh.",
-    "longDescription": "Caveman Stats is an open agent skill published by juliusbrussee/caveman, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add juliusbrussee/caveman\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Caveman Stats is an open agent skill published by juliusbrussee/caveman, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add juliusbrussee/caveman\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "juliusbrussee/caveman",
     "version": "0.0.0",
     "platforms": [
@@ -7655,12 +7636,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 391921,
-      "fetchedAt": "2026-11-24"
+      "installs": 417697,
+      "fetchedAt": "2026-12-19"
     },
     "source": "juliusbrussee/caveman",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "coreyhaines31-marketingskills-ai-seo",
@@ -7668,7 +7649,7 @@ export const skillsSh: Skill[] = [
     "slug": "coreyhaines31-marketingskills-ai-seo",
     "kind": "listing",
     "description": "AI SEO — open agent skill from coreyhaines31/marketingskills. Indexed from skills.sh.",
-    "longDescription": "AI SEO is an open agent skill published by coreyhaines31/marketingskills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add coreyhaines31/marketingskills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "AI SEO is an open agent skill published by coreyhaines31/marketingskills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add coreyhaines31/marketingskills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "coreyhaines31/marketingskills",
     "version": "0.0.0",
     "platforms": [
@@ -7693,12 +7674,12 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "stats": {
-      "installs": 173052,
-      "fetchedAt": "2026-11-24"
+      "installs": 194262,
+      "fetchedAt": "2026-12-19"
     },
     "source": "coreyhaines31/marketingskills",
     "external": true,
-    "trending": true
+    "trending": false
   },
   {
     "id": "firebase-agent-skills-developing-genkit-js",
@@ -7706,7 +7687,7 @@ export const skillsSh: Skill[] = [
     "slug": "firebase-agent-skills-developing-genkit-js",
     "kind": "listing",
     "description": "Developing Genkit JS — open agent skill from firebase/agent-skills. Indexed from skills.sh.",
-    "longDescription": "Developing Genkit JS is an open agent skill published by firebase/agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add firebase/agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Developing Genkit JS is an open agent skill published by firebase/agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add firebase/agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "firebase/agent-skills",
     "version": "0.0.0",
     "platforms": [
@@ -7734,7 +7715,7 @@ export const skillsSh: Skill[] = [
     "createdAt": "2025-01-01",
     "stats": {
       "installs": 62500,
-      "fetchedAt": "2026-11-24"
+      "fetchedAt": "2026-12-19"
     },
     "source": "firebase/agent-skills",
     "external": true,
@@ -7746,7 +7727,7 @@ export const skillsSh: Skill[] = [
     "slug": "firebase-agent-skills-developing-genkit-dart",
     "kind": "listing",
     "description": "Developing Genkit Dart — open agent skill from firebase/agent-skills. Indexed from skills.sh.",
-    "longDescription": "Developing Genkit Dart is an open agent skill published by firebase/agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add firebase/agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Developing Genkit Dart is an open agent skill published by firebase/agent-skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add firebase/agent-skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "firebase/agent-skills",
     "version": "0.0.0",
     "platforms": [
@@ -7774,7 +7755,7 @@ export const skillsSh: Skill[] = [
     "createdAt": "2025-01-01",
     "stats": {
       "installs": 62200,
-      "fetchedAt": "2026-11-24"
+      "fetchedAt": "2026-12-19"
     },
     "source": "firebase/agent-skills",
     "external": true,
@@ -7786,7 +7767,7 @@ export const skillsSh: Skill[] = [
     "slug": "coreyhaines31-marketingskills-product-marketing-context",
     "kind": "listing",
     "description": "Product Marketing Context — open agent skill from coreyhaines31/marketingskills. Indexed from skills.sh.",
-    "longDescription": "Product Marketing Context is an open agent skill published by coreyhaines31/marketingskills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add coreyhaines31/marketingskills\n\nInstall count is real, sourced from skills.sh public telemetry (fetched 2026-05-29). Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Product Marketing Context is an open agent skill published by coreyhaines31/marketingskills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add coreyhaines31/marketingskills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery — it is not audited or authored by us. Source is public on the upstream repo.",
     "author": "coreyhaines31/marketingskills",
     "version": "0.0.0",
     "platforms": [
@@ -7812,7 +7793,7 @@ export const skillsSh: Skill[] = [
     "createdAt": "2025-01-01",
     "stats": {
       "installs": 61200,
-      "fetchedAt": "2026-11-24"
+      "fetchedAt": "2026-12-19"
     },
     "source": "coreyhaines31/marketingskills",
     "external": true,

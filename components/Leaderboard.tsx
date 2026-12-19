@@ -1,7 +1,7 @@
 "use client"
 import Link from "next/link"
 import type { Skill } from "@/lib/types"
-import { formatInstalls } from "@/lib/format"
+import { formatInstalls, isClawhubSource } from "@/lib/format"
 
 /**
  * Ranked leaderboard, inspired by skills.sh. Honest by construction:
@@ -126,7 +126,12 @@ export function Leaderboard({ skills }: { skills: Skill[] }) {
                 fontVariantNumeric: "tabular-nums",
               }}
             >
-              {installs ? formatInstalls(installs) : "—"}
+              {installs ? (
+                <span title={isClawhubSource(skill.source) ? "ClawHub" : "skills.sh"}>
+                  {formatInstalls(installs)}
+                  {isClawhubSource(skill.source) ? " ClawHub" : ""}
+                </span>
+              ) : "—"}
             </span>
           </Link>
         )
