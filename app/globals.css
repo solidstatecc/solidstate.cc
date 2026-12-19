@@ -24,12 +24,12 @@ html[data-theme="dark"] {
   --border-active: var(--fg);
 
   /* text ramp, faint → bright */
-  --ink-1: #555555; /* decorative only — fails AA for body text */
+  --ink-1: #555555; /* decorative only, fails AA for body text */
   --ink-2: #666666;
   --ink-3: #777777;
   --ink-4: #888888;
   --ink-5: #999999;
-  --muted-dim: #8a8a8a; /* ~5.0:1 — de-emphasized labels/placeholders */
+  --muted-dim: #8a8a8a; /* ~5.0:1, de-emphasized labels/placeholders */
   --muted: #a3a3a3; /* ~6.5:1 (WCAG AA). #555 was 2.82:1 (fail). */
   --ink-6: #aaaaaa;
   --ink-7: #bbbbbb;
@@ -89,7 +89,7 @@ html {
 body {
   background-color: var(--bg);
   color: var(--fg);
-  font-family: "Geist", ui-sans-serif, system-ui, sans-serif;
+  font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
   min-height: 100vh;
 }
 
@@ -110,12 +110,15 @@ a:hover {
 /* Visible focus for keyboard users (was relying on UA default only) */
 a:focus-visible,
 button:focus-visible,
-summary:focus-visible {
+summary:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
   outline: 2px solid var(--fg);
   outline-offset: 2px;
 }
 
-/* Skip-to-content link — visible only when focused */
+/* Skip-to-content link, visible only when focused */
 .ss-skip-link {
   position: absolute;
   left: -9999px;
@@ -257,8 +260,33 @@ summary:focus-visible {
   .ss-browse-grid > aside { position: static !important; }
 }
 
+/* Skills results toolbar: stack count, snapshot note, and view controls on phones */
+.ss-skills-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.ss-skills-toolbar-controls {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-shrink: 0;
+}
+@media (max-width: 640px) {
+  .ss-skills-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .ss-skills-toolbar-controls {
+    justify-content: space-between;
+    width: 100%;
+  }
+}
+
 /* Skill detail: meta sidebar drops below the main content. The aside must
-   also lose its sticky here — stacked single-column, iOS WebKit pins it and
+   also lose its sticky here, stacked single-column, iOS WebKit pins it and
    the rest of the page scrolls behind it (same guard as .ss-browse-grid). */
 @media (max-width: 900px) {
   .ss-detail-grid { grid-template-columns: minmax(0, 1fr) !important; }
@@ -282,7 +310,7 @@ summary:focus-visible {
   .ss-form-2col { grid-template-columns: 1fr !important; }
 }
 
-/* Ship Kit: parts + chains rows stack on phones — the 3-col grid squeezed
+/* Ship Kit: parts + chains rows stack on phones, the 3-col grid squeezed
    the job text to one word per line at 390px. Name + price share the top
    row; the description takes the full width below. */
 @media (max-width: 560px) {
@@ -316,7 +344,7 @@ summary:focus-visible {
   .ss-audit-row > .ss-audit-rank { display: none !important; }
   .ss-audit-row > [data-label]::before {
     content: attr(data-label) ": ";
-    color: var(--ink-2);
+    color: var(--muted-dim);
   }
 }
 

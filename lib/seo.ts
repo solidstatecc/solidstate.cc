@@ -1,8 +1,8 @@
-// Solid State — structured data (JSON-LD) builders.
+// Solid State, structured data (JSON-LD) builders.
 //
 // One module owns every schema.org object the site emits. Pages call a
 // builder, render it through <JsonLd />, done. No inline schema anywhere
-// else — keeps the shapes consistent and greppable.
+// else, keeps the shapes consistent and greppable.
 //
 // Why this exists: AI engines (ChatGPT, Perplexity, Claude) and Google both
 // read JSON-LD to understand entities. We had none. Low-DR sites win AI
@@ -17,7 +17,7 @@ export const SITE_NAME = "Solid State"
 const ORG_ID = `${SITE_URL}/#organization`
 const SITE_ID = `${SITE_URL}/#website`
 
-/** Organization — referenced by everything else via @id. */
+/** Organization, referenced by everything else via @id. */
 export function orgJsonLd() {
   return {
     "@context": "https://schema.org",
@@ -37,7 +37,7 @@ export function orgJsonLd() {
   }
 }
 
-/** WebSite — ties pages to the publisher entity. */
+/** WebSite, ties pages to the publisher entity. */
 export function websiteJsonLd() {
   return {
     "@context": "https://schema.org",
@@ -47,7 +47,7 @@ export function websiteJsonLd() {
     url: SITE_URL,
     publisher: { "@id": ORG_ID },
     description:
-      "Browse, install, and publish skills for any agent runtime — Claude Code, Hermes Agent, OpenClaw, NemoClaw, Antigravity.",
+      "Browse, install, and publish skills for any agent runtime: Claude Code, Hermes Agent, OpenClaw, NemoClaw, Antigravity.",
   }
 }
 
@@ -111,7 +111,7 @@ export function termJsonLd(term: { slug: string; term: string; short: string }) 
     url: `${SITE_URL}/glossary/${term.slug}`,
     inDefinedTermSet: {
       "@type": "DefinedTermSet",
-      name: "Solid State Glossary — agent skills, explained",
+      name: "Solid State Glossary, agent skills, explained",
       url: `${SITE_URL}/glossary`,
     },
   }

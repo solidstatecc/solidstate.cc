@@ -5,7 +5,7 @@ import { officialExtras, OFFICIAL_EXTRAS_STATS, type OfficialExtra } from "@/lib
 export const metadata: Metadata = {
   title: "Official Makers",
   description:
-    "Official agent skills from the companies that build the technology — the makers teaching you how to use their product. Indexed from skills.sh.",
+    "Official agent skills from the companies that build the technology, the makers teaching you how to use their product. Indexed from skills.sh.",
 }
 
 const mono = "var(--font-jetbrains-mono), monospace"
@@ -35,8 +35,8 @@ export default function OfficialPage() {
         <div
           style={{
             fontFamily: mono,
-            fontSize: "11px",
-            color: "var(--ink-1)",
+            fontSize: "12px",
+            color: "var(--muted-dim)",
             letterSpacing: "0.16em",
             textTransform: "uppercase",
             marginBottom: "20px",
@@ -60,7 +60,7 @@ export default function OfficialPage() {
           first-party.
         </h1>
         <p style={{ fontSize: "15px", color: "var(--ink-4)", maxWidth: "560px", lineHeight: 1.6, margin: 0 }}>
-          Skills from the companies and organizations that build the technology — the makers
+          Skills from the companies and organizations that build the technology, the makers
           teaching you how to use their product. {TOTAL_MAKERS} makers,{" "}
           {TOTAL_SKILLS.toLocaleString("en-US")} skills. Counts indexed from{" "}
           <a href="https://www.skills.sh/official" style={{ color: "var(--ink-8)" }}>
@@ -105,7 +105,7 @@ export default function OfficialPage() {
                   >
                     {m.owner}
                   </div>
-                  <div style={{ fontFamily: mono, fontSize: "11px", color: "var(--ink-2)", marginTop: "3px" }}>
+                  <div style={{ fontFamily: mono, fontSize: "12px", color: "var(--muted-dim)", marginTop: "3px" }}>
                     {m.repos} {m.repos === 1 ? "repo" : "repos"} · {m.skills} skills
                   </div>
                   {extra?.product && (
@@ -118,7 +118,7 @@ export default function OfficialPage() {
                         zIndex: 1,
                         display: "inline-block",
                         fontFamily: mono,
-                        fontSize: "11px",
+                        fontSize: "12px",
                         color: "var(--ink-8)",
                         marginTop: "3px",
                         textDecoration: "none",

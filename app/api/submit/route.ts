@@ -2,7 +2,7 @@ import { NextResponse } from "next/server"
 import { supabase } from "@/lib/supabase"
 
 // Submission intake: insert into Supabase, then email a notification.
-// Insert is the source of truth — if the email fails, the submission is
+// Insert is the source of truth, if the email fails, the submission is
 // still saved and we return success. Email needs RESEND_API_KEY (Vercel env).
 
 const NOTIFY_TO = process.env.SUBMISSION_NOTIFY_TO || "hello@vhq.co"
@@ -80,12 +80,12 @@ export async function POST(req: Request) {
 async function notify(row: Record<string, unknown>) {
   const key = process.env.RESEND_API_KEY
   if (!key) {
-    console.warn("RESEND_API_KEY not set — skipping submission email")
+    console.warn("RESEND_API_KEY not set, skipping submission email")
     return
   }
 
   const line = (k: string, v: unknown) =>
-    `<tr><td style="padding:4px 12px 4px 0;color:#888;font-family:monospace;font-size:12px;vertical-align:top">${k}</td><td style="padding:4px 0;font-family:monospace;font-size:12px">${escapeHtml(String(v ?? "—"))}</td></tr>`
+    `<tr><td style="padding:4px 12px 4px 0;color:#888;font-family:monospace;font-size:12px;vertical-align:top">${k}</td><td style="padding:4px 0;font-family:monospace;font-size:12px">${escapeHtml(String(v ?? "-"))}</td></tr>`
 
   const html = `
     <div style="font-family:system-ui,sans-serif;max-width:640px">

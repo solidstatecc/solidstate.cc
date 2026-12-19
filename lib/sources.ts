@@ -1,4 +1,4 @@
-// Solid State — source (pack) grouping
+// Solid State, source (pack) grouping
 //
 // Indexed listings carry a `source` field ("obra/superpowers",
 // "anthropics/skills", ...). A "source page" groups every skill from one
@@ -7,7 +7,7 @@
 // Honesty rules:
 //   - Groups are computed from real listing data. No synthetic entries.
 //   - Install totals are sums of real per-skill telemetry, labeled as such.
-//   - clawhub:* sources are per-skill identifiers, not packs — excluded.
+//   - clawhub:* sources are per-skill identifiers, not packs, excluded.
 
 import { Skill } from "./types"
 import { skills } from "./skills"
@@ -17,9 +17,9 @@ export interface SourceGroup {
   source: string
   /** URL-safe slug, e.g. "obra-superpowers". */
   slug: string
-  /** Display name — the part after the slash, or the whole string. */
+  /** Display name, the part after the slash, or the whole string. */
   name: string
-  /** Owner/org — the part before the slash, if any. */
+  /** Owner/org, the part before the slash, if any. */
   owner: string
   skills: Skill[]
   /** Sum of real per-skill install telemetry. 0 if none measured. */

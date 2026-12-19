@@ -8,7 +8,7 @@ const mono = "var(--font-jetbrains-mono), monospace"
 /**
  * Buys via /api/checkout (USD-only). Falls back to the hosted payment link
  * if the API rail errors and a link is configured.
- * If neither works, shows a manual contact fallback — no dead ends.
+ * If neither works, shows a manual contact fallback, no dead ends.
  */
 export function BuyButton({ label }: { label: string }) {
   const [busy, setBusy] = useState(false)
@@ -62,7 +62,7 @@ export function BuyButton({ label }: { label: string }) {
       </button>
       {failed && (
         <span style={{ display: "block", fontFamily: mono, fontSize: "12px", color: "var(--ink-4)", marginTop: "12px" }}>
-          Checkout unavailable. Email hi@solidstate.cc — we&apos;ll send a payment link within the hour.
+          Checkout unavailable. Email hi@solidstate.cc. We&apos;ll send a payment link within the hour.
         </span>
       )}
     </span>

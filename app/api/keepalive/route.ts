@@ -3,7 +3,7 @@ import { supabase } from "@/lib/supabase"
 
 // Supabase keep-alive. Hit daily by a Vercel Cron (see vercel.json) so the
 // free-tier project never crosses the 7-day inactivity auto-pause threshold.
-// The request reaching Postgres is what counts as activity — the row count is
+// The request reaching Postgres is what counts as activity, the row count is
 // incidental. Runs on Vercel's always-on infra, so it does not depend on any
 // desktop app being open or any MCP connector being connected.
 
@@ -12,7 +12,7 @@ export const runtime = "nodejs"
 
 export async function GET(request: Request) {
   // If CRON_SECRET is set in Vercel env, require it (Vercel cron sends it as
-  // a Bearer token). If unset, stay open — the endpoint only reads a count.
+  // a Bearer token). If unset, stay open, the endpoint only reads a count.
   const secret = process.env.CRON_SECRET
   if (secret) {
     const auth = request.headers.get("authorization")

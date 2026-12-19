@@ -75,7 +75,7 @@ export default function SubmitPage() {
               <div
                 style={{
                   fontFamily: "var(--font-jetbrains-mono), monospace",
-                  fontSize: "10px",
+                  fontSize: "12px",
                   color: "var(--fg)",
                   letterSpacing: "0.1em",
                   marginBottom: "4px",
@@ -150,7 +150,7 @@ export default function SubmitPage() {
           >
             {`[![Listed on Solid State](https://solidstate.cc/badge-listed-on-solid-state.svg)](https://solidstate.cc/skills/YOUR-SKILL-SLUG)`}
           </pre>
-          <p style={{ fontSize: "12px", color: "var(--ink-1)", margin: "12px 0 0", lineHeight: 1.6 }}>
+          <p style={{ fontSize: "12px", color: "var(--muted-dim)", margin: "12px 0 0", lineHeight: 1.6 }}>
             Light variant: /badge-listed-on-solid-state-light.svg
           </p>
         </div>

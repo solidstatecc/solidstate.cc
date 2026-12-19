@@ -28,11 +28,11 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: {
-    default: "Solid State — AI Agent Skills Marketplace",
+    default: "Solid State: AI Agent Skills Marketplace",
     template: "%s | Solid State",
   },
   description:
-    "A skill is packaged judgment. Browse, install, and publish skills for any agent runtime — Claude Code, OpenClaw, NemoClaw, Antigravity. No fake installs.",
+    "A skill is packaged judgment. Browse, install, and publish skills for any agent runtime: Claude Code, OpenClaw, NemoClaw, Antigravity. No fake installs.",
   keywords: ["AI agent skills", "Claude skills", "Claude Code", "OpenClaw", "NemoClaw", "Antigravity", "skills marketplace", "agent tools"],
   metadataBase: new URL("https://solidstate.cc"),
   alternates: {
@@ -44,12 +44,12 @@ export const metadata: Metadata = {
     type: "website",
     siteName: "Solid State",
     url: "https://solidstate.cc",
-    title: "Solid State — AI Agent Skills Marketplace",
+    title: "Solid State: AI Agent Skills Marketplace",
     description: "A skill is packaged judgment. The marketplace: sourced, licensed, no fake installs.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Solid State — AI Agent Skills Marketplace",
+    title: "Solid State: AI Agent Skills Marketplace",
     description: "A skill is packaged judgment. The marketplace: sourced, licensed, no fake installs.",
   },
 }

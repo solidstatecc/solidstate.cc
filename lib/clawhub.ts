@@ -1,4 +1,4 @@
-// Solid State — ClawHub indexed listings (LIVE), generated 2026-05-29 by drafts/clawhub-candidates/generate.py
+// Solid State: ClawHub indexed listings (LIVE), generated 2026-05-29 by drafts/clawhub-candidates/generate.py
 // Third-party skills indexed from ClawHub for discovery. We do NOT mirror code.
 //   provenance "indexed" = ClawHub-listed + ClawHub-scanned, NOT Solid-State-audited.
 //   license = ClawHub publisher-declared (not LICENSE-file-verified); null -> "unknown".

@@ -15,7 +15,7 @@ function ThanksInner() {
       <div
         style={{
           fontFamily: mono,
-          fontSize: "11px",
+          fontSize: "12px",
           color: "var(--ink-4)",
           letterSpacing: "0.1em",
           textTransform: "uppercase",
@@ -43,9 +43,9 @@ function ThanksInner() {
           <p style={{ fontSize: "15px", color: "var(--ink-7)", lineHeight: 1.6, marginBottom: "32px" }}>
             Nine skills. The eval fixtures. README and CASE-STUDY.
             <br />
-            Unzip into your skills directory. Say &quot;audit my AI SEO&quot; — the orchestrator routes the rest.
+            Unzip into your skills directory. Say &quot;audit my AI SEO&quot;, the orchestrator routes the rest.
             <br />
-            We also emailed you this download link — it works whenever you need it again.
+            We also emailed you this download link. It works whenever you need it again.
           </p>
           <a
             href={`/api/ai-seo-kit/download?session_id=${encodeURIComponent(sessionId)}`}
@@ -68,9 +68,9 @@ function ThanksInner() {
             <br />
             Claude Code: <code style={{ fontFamily: mono }}>.claude/skills/</code> or <code style={{ fontFamily: mono }}>~/.claude/skills/</code>
             <br />
-            Re-downloads and updates: <Link href="/account" style={{ color: "var(--ink-6)" }}>your library</Link> — sign in with your checkout email.
+            Re-downloads and updates: <Link href="/account" style={{ color: "var(--ink-6)" }}>your library</Link>, sign in with your checkout email.
             <br />
-            Stuck? hi@solidstate.cc — include your tool and OS.
+            Stuck? hi@solidstate.cc, include your tool and OS.
           </p>
         </>
       ) : (

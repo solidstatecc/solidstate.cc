@@ -37,8 +37,8 @@ export function GlossaryRow({
       <div
         style={{
           fontFamily: "var(--font-jetbrains-mono), monospace",
-          fontSize: "10px",
-          color: "var(--ink-1)",
+          fontSize: "12px",
+          color: "var(--muted-dim)",
           letterSpacing: "0.08em",
           textTransform: "uppercase",
           whiteSpace: "nowrap",

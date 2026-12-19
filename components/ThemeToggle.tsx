@@ -12,7 +12,7 @@ function applyTheme(theme: Theme) {
     // Mirror our choice so the docs follow the site's dark/light mode.
     localStorage.setItem("isDarkMode", theme)
   } catch {
-    /* private mode — theme still applies for the session */
+    /* private mode, theme still applies for the session */
   }
 }
 

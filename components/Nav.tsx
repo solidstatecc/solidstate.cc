@@ -59,7 +59,7 @@ export function Nav() {
     >
       <Link
         href="/"
-        aria-label="Solid State — home"
+        aria-label="Solid State home"
         style={{
           fontFamily: "var(--font-jetbrains-mono), monospace",
           fontSize: "13px",

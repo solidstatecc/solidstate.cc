@@ -54,8 +54,8 @@ export default async function AgentPage({ params }: Props) {
           <nav
             style={{
               fontFamily: mono,
-              fontSize: "11px",
-              color: "var(--ink-1)",
+              fontSize: "12px",
+              color: "var(--muted-dim)",
               display: "flex",
               alignItems: "center",
               gap: "8px",
@@ -87,8 +87,8 @@ export default async function AgentPage({ params }: Props) {
           <div
             style={{
               fontFamily: mono,
-              fontSize: "11px",
-              color: "var(--ink-1)",
+              fontSize: "12px",
+              color: "var(--muted-dim)",
               letterSpacing: "0.16em",
               textTransform: "uppercase",
               marginBottom: "16px",
@@ -211,7 +211,7 @@ export default async function AgentPage({ params }: Props) {
                 style={{
                   fontFamily: sans,
                   fontSize: "13px",
-                  color: "var(--ink-1)",
+                  color: "var(--muted-dim)",
                   lineHeight: 1.7,
                   marginBottom: "48px",
                   maxWidth: "640px",
@@ -278,8 +278,8 @@ export default async function AgentPage({ params }: Props) {
           <div
             style={{
               fontFamily: mono,
-              fontSize: "10px",
-              color: "var(--ink-1)",
+              fontSize: "12px",
+              color: "var(--muted-dim)",
               letterSpacing: "0.12em",
               textTransform: "uppercase",
               marginBottom: "16px",
@@ -339,8 +339,8 @@ export default async function AgentPage({ params }: Props) {
           <div
             style={{
               fontFamily: mono,
-              fontSize: "10px",
-              color: "var(--ink-1)",
+              fontSize: "12px",
+              color: "var(--muted-dim)",
               letterSpacing: "0.12em",
               textTransform: "uppercase",
               margin: "24px 0 16px",

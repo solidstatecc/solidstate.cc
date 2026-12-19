@@ -61,7 +61,7 @@ export function BuyButton({ label }: { label: string }) {
       </button>
       {failed && (
         <span style={{ display: "block", fontFamily: mono, fontSize: "12px", color: "var(--ink-4)", marginTop: "12px" }}>
-          Checkout hiccup. Email hi@solidstate.cc — we&apos;ll send a payment link within the hour.
+          Checkout hiccup. Email hi@solidstate.cc. We&apos;ll send a payment link within the hour.
         </span>
       )}
     </span>

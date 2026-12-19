@@ -36,7 +36,7 @@ export function SkillCard({ skill }: { skill: Skill }) {
         </span>
         <span style={{
           fontFamily: "monospace",
-          fontSize: "11px",
+          fontSize: "12px",
           color: isFree ? "var(--fg)" : unpriced ? "var(--muted-dim)" : "var(--muted)",
           letterSpacing: "0.06em",
           textTransform: "uppercase",
@@ -49,7 +49,7 @@ export function SkillCard({ skill }: { skill: Skill }) {
 
       <div style={{
         fontFamily: "monospace",
-        fontSize: "10px",
+        fontSize: "12px",
         color: "var(--ink-4)",
         letterSpacing: "0.04em",
         marginBottom: "12px",
@@ -62,11 +62,12 @@ export function SkillCard({ skill }: { skill: Skill }) {
         color: "var(--muted)",
         lineHeight: 1.6,
         marginBottom: "20px",
+        textWrap: "pretty",
       }}>
         {skill.description}
       </p>
 
-      {/* Install command intentionally not shown on cards — it lives on the
+      {/* Install command intentionally not shown on cards. It lives on the
           detail page. Cards stay uniform: name+price / author / description /
           platforms. */}
       <div style={{
@@ -77,7 +78,7 @@ export function SkillCard({ skill }: { skill: Skill }) {
         {skill.platforms.map(p => (
           <span key={p} style={{
             fontFamily: "monospace",
-            fontSize: "10px",
+            fontSize: "12px",
             color: "var(--muted-dim)",
             letterSpacing: "0.04em",
             textTransform: "uppercase",
@@ -100,7 +101,7 @@ export function SkillCard({ skill }: { skill: Skill }) {
             {skill.trending && (
               <span style={{
                 fontFamily: "monospace",
-                fontSize: "10px",
+                fontSize: "12px",
                 color: "var(--fg)",
                 border: "1px solid var(--border-2)",
                 borderRadius: "3px",
@@ -116,7 +117,7 @@ export function SkillCard({ skill }: { skill: Skill }) {
             alignItems: "center",
             gap: "10px",
             fontFamily: "monospace",
-            fontSize: "11px",
+            fontSize: "12px",
             color: "var(--ink-4)",
           }}>
             {skill.stats?.stars ? (

@@ -1,10 +1,10 @@
 /**
- * Stripe client — server-side only.
+ * Stripe client, server-side only.
  *
  * Env vars (set in Vercel project settings, NEVER commit):
- *   STRIPE_SECRET_KEY            — sk_live_... or sk_test_...
- *   STRIPE_WEBHOOK_SECRET        — whsec_... (from the webhook endpoint)
- *   NEXT_PUBLIC_STRIPE_PUB_KEY   — pk_live_... or pk_test_... (safe in client)
+ *   STRIPE_SECRET_KEY           , sk_live_... or sk_test_...
+ *   STRIPE_WEBHOOK_SECRET       , whsec_... (from the webhook endpoint)
+ *   NEXT_PUBLIC_STRIPE_PUB_KEY  , pk_live_... or pk_test_... (safe in client)
  *
  * Product catalog is defined here, not in Stripe. Stripe holds price IDs;
  * this file maps them to our SKUs. Add new SKUs by:
@@ -40,18 +40,18 @@ export type SkuId =
   | "founder-briefing"   // x402 bundle, one-time fallback purchase
   | "ship-kit"           // $99 one-time, Ship Kit system (zip delivery)
   | "fable-ready"        // $49 one-time, Fable 5 readiness audit (zip delivery)
-  | "ai-seo-kit"         // $149 one-time, AI SEO Kit — nine skills (zip delivery)
+  | "ai-seo-kit"         // $149 one-time, AI SEO Kit, nine skills (zip delivery)
 
 export const STRIPE_PRICES: Record<SkuId, {
   /** Live mode price ID (Stripe Dashboard → Products) */
   priceId: string | undefined
   /** Display label */
   name: string
-  /** USD amount, for our own UI — Stripe holds the source of truth */
+  /** USD amount, for our own UI: Stripe holds the source of truth */
   amountUsd: number
   /** "payment" = one-time; "subscription" = recurring */
   mode: "payment" | "subscription"
-  /** Short pitch — shown on checkout success */
+  /** Short pitch, shown on checkout success */
   description: string
 }> = {
   "operator-pack": {
@@ -96,7 +96,7 @@ export const STRIPE_PRICES: Record<SkuId, {
   },
   "ai-seo-kit": {
     // Live price created 2026-06-12 (prod_Ugs7t7F3iCobZ5, tax txcd_10202003).
-    // tax_behavior: exclusive — AU GST adds on top, same as other paid SKUs.
+    // tax_behavior: exclusive: AU GST adds on top, same as other paid SKUs.
     // Env overrides; literal fallback so the download route verifies even
     // before Vercel env is set (same pattern as ship-kit and fable-ready).
     priceId: process.env.STRIPE_PRICE_AI_SEO_KIT ?? "price_1ThUN5GoBHY0B6fVmgqyfzKD",

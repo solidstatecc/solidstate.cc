@@ -88,7 +88,6 @@ export function SubmitForm() {
     fontFamily: "var(--font-jetbrains-mono), monospace",
     fontSize: "13px",
     padding: "10px 12px",
-    outline: "none",
     transition: "border-color 0.15s",
   } as React.CSSProperties
 
@@ -103,7 +102,7 @@ export function SubmitForm() {
   const labelStyle = {
     display: "block",
     fontFamily: "var(--font-jetbrains-mono), monospace",
-    fontSize: "10px",
+    fontSize: "12px",
     fontWeight: 600,
     color: "var(--fg)",
     letterSpacing: "0.08em",
@@ -117,8 +116,8 @@ export function SubmitForm() {
 
   const hintStyle = {
     fontFamily: "var(--font-jetbrains-mono), monospace",
-    fontSize: "10px",
-    color: "var(--ink-2)",
+    fontSize: "12px",
+    color: "var(--muted-dim)",
     marginTop: "5px",
   } as React.CSSProperties
 
@@ -156,7 +155,7 @@ export function SubmitForm() {
           Submission received.
         </h2>
         <p style={{ fontSize: "14px", color: "var(--fg)", margin: 0 }}>
-          We’ll review your skill and reach out via email within 2–5 business days.
+          We’ll review your skill and reach out via email within 2-5 business days.
         </p>
       </div>
     )
@@ -168,7 +167,7 @@ export function SubmitForm() {
       <div
         style={{
           fontFamily: "var(--font-jetbrains-mono), monospace",
-          fontSize: "11px",
+          fontSize: "12px",
           fontWeight: 600,
           color: "var(--fg)",
           letterSpacing: "0.08em",
@@ -180,9 +179,10 @@ export function SubmitForm() {
       </div>
 
       <div style={fieldStyle}>
-        <label style={labelStyle}>Skill name *</label>
+        <label htmlFor="skill_name" style={labelStyle}>Skill name *</label>
         <input
           required
+          id="skill_name"
           name="skill_name"
           type="text"
           placeholder="e.g. Deep Research Pro"
@@ -194,9 +194,10 @@ export function SubmitForm() {
 
       <div className="ss-form-2col" style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "16px", marginBottom: "24px" }}>
         <div>
-          <label style={labelStyle}>Your name / handle *</label>
+          <label htmlFor="submitter_name" style={labelStyle}>Your name / handle *</label>
           <input
             required
+            id="submitter_name"
             name="submitter_name"
             type="text"
             placeholder="e.g. solidstate"
@@ -206,9 +207,10 @@ export function SubmitForm() {
           />
         </div>
         <div>
-          <label style={labelStyle}>Email *</label>
+          <label htmlFor="submitter_email" style={labelStyle}>Email *</label>
           <input
             required
+            id="submitter_email"
             name="submitter_email"
             type="email"
             placeholder="you@example.com"
@@ -220,9 +222,10 @@ export function SubmitForm() {
       </div>
 
       <div style={fieldStyle}>
-        <label style={labelStyle}>Short description *</label>
+        <label htmlFor="short_description" style={labelStyle}>Short description *</label>
         <input
           required
+          id="short_description"
           name="short_description"
           type="text"
           maxLength={120}
@@ -230,14 +233,16 @@ export function SubmitForm() {
           style={inputStyle}
           onFocus={focusBorder}
           onBlur={blurBorder}
+          aria-describedby="short_description_hint"
         />
-        <div style={hintStyle}>Max 120 characters</div>
+        <div id="short_description_hint" style={hintStyle}>Max 120 characters</div>
       </div>
 
       <div style={fieldStyle}>
-        <label style={labelStyle}>Long description *</label>
+        <label htmlFor="long_description" style={labelStyle}>Long description *</label>
         <textarea
           required
+          id="long_description"
           name="long_description"
           rows={6}
           placeholder="Detailed description, key capabilities, use cases. Markdown supported."
@@ -249,15 +254,16 @@ export function SubmitForm() {
           }}
           onFocus={focusBorder}
           onBlur={blurBorder}
+          aria-describedby="long_description_hint"
         />
-        <div style={hintStyle}>Markdown supported. Be specific about what the skill does.</div>
+        <div id="long_description_hint" style={hintStyle}>Markdown supported. Be specific about what the skill does.</div>
       </div>
 
       {/* Technical */}
       <div
         style={{
           fontFamily: "var(--font-jetbrains-mono), monospace",
-          fontSize: "11px",
+          fontSize: "12px",
           fontWeight: 600,
           color: "var(--fg)",
           letterSpacing: "0.08em",
@@ -272,9 +278,10 @@ export function SubmitForm() {
 
       <div className="ss-form-2col" style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "16px", marginBottom: "24px" }}>
         <div>
-          <label style={labelStyle}>Version *</label>
+          <label htmlFor="version" style={labelStyle}>Version *</label>
           <input
             required
+            id="version"
             name="version"
             type="text"
             placeholder="e.g. 1.0.0"
@@ -284,9 +291,10 @@ export function SubmitForm() {
           />
         </div>
         <div>
-          <label style={labelStyle}>Category *</label>
+          <label htmlFor="category" style={labelStyle}>Category *</label>
           <select
             required
+            id="category"
             name="category"
             defaultValue=""
             style={{ ...inputStyle, cursor: "pointer" }}
@@ -305,9 +313,10 @@ export function SubmitForm() {
       </div>
 
       <div style={fieldStyle}>
-        <label style={labelStyle}>Install command *</label>
+        <label htmlFor="install_command" style={labelStyle}>Install command *</label>
         <input
           required
+          id="install_command"
           name="install_command"
           type="text"
           placeholder="e.g. openclaw skill install my-skill"
@@ -318,8 +327,8 @@ export function SubmitForm() {
       </div>
 
       <div style={fieldStyle}>
-        <label style={labelStyle}>Compatible platforms *</label>
-        <div style={{ display: "flex", flexWrap: "wrap", gap: "8px", marginTop: "4px" }}>
+        <div id="submit-platforms-label" style={labelStyle}>Compatible platforms *</div>
+        <div role="group" aria-labelledby="submit-platforms-label" style={{ display: "flex", flexWrap: "wrap", gap: "8px", marginTop: "4px" }}>
           {SUBMIT_PLATFORMS.map((p) => (
             <button
               key={p}
@@ -327,7 +336,7 @@ export function SubmitForm() {
               onClick={() => togglePlatform(p)}
               style={{
                 fontFamily: "var(--font-jetbrains-mono), monospace",
-                fontSize: "11px",
+                fontSize: "12px",
                 fontWeight: 500,
                 color: "var(--fg)",
                 backgroundColor: selectedPlatforms.includes(p) ? "rgba(var(--fg-rgb), 0.1)" : "var(--bg)",
@@ -347,8 +356,9 @@ export function SubmitForm() {
 
       <div className="ss-form-2col" style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "16px", marginBottom: "24px" }}>
         <div>
-          <label style={labelStyle}>Repository URL</label>
+          <label htmlFor="repo_url" style={labelStyle}>Repository URL</label>
           <input
+            id="repo_url"
             name="repo_url"
             type="url"
             placeholder="https://github.com/…"
@@ -358,8 +368,9 @@ export function SubmitForm() {
           />
         </div>
         <div>
-          <label style={labelStyle}>Documentation URL</label>
+          <label htmlFor="docs_url" style={labelStyle}>Documentation URL</label>
           <input
+            id="docs_url"
             name="docs_url"
             type="url"
             placeholder="https://docs.example.com/…"
@@ -374,7 +385,7 @@ export function SubmitForm() {
       <div
         style={{
           fontFamily: "var(--font-jetbrains-mono), monospace",
-          fontSize: "11px",
+          fontSize: "12px",
           fontWeight: 600,
           color: "var(--fg)",
           letterSpacing: "0.08em",
@@ -389,9 +400,10 @@ export function SubmitForm() {
 
       <div className="ss-form-2col" style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "16px", marginBottom: "32px" }}>
         <div>
-          <label style={labelStyle}>Pricing model *</label>
+          <label htmlFor="pricing_model" style={labelStyle}>Pricing model *</label>
           <select
             required
+            id="pricing_model"
             name="pricing_model"
             defaultValue="free"
             style={{ ...inputStyle, cursor: "pointer" }}
@@ -403,8 +415,9 @@ export function SubmitForm() {
           </select>
         </div>
         <div>
-          <label style={labelStyle}>Price (USD, if paid)</label>
+          <label htmlFor="price_usd" style={labelStyle}>Price (USD, if paid)</label>
           <input
+            id="price_usd"
             name="price_usd"
             type="number"
             min="1"
@@ -413,23 +426,26 @@ export function SubmitForm() {
             style={inputStyle}
           onFocus={focusBorder}
           onBlur={blurBorder}
+            aria-describedby="price_usd_hint"
           />
-          <div style={hintStyle}>Leave blank for free skills</div>
+          <div id="price_usd_hint" style={hintStyle}>Leave blank for free skills</div>
         </div>
       </div>
 
       {/* Tags */}
       <div style={fieldStyle}>
-        <label style={labelStyle}>Tags</label>
+        <label htmlFor="tags" style={labelStyle}>Tags</label>
         <input
+          id="tags"
           name="tags"
           type="text"
           placeholder="e.g. research, web-search, citations (comma separated)"
           style={inputStyle}
           onFocus={focusBorder}
           onBlur={blurBorder}
+          aria-describedby="tags_hint"
         />
-        <div style={hintStyle}>Comma-separated. Helps with discoverability.</div>
+        <div id="tags_hint" style={hintStyle}>Comma-separated. Helps with discoverability.</div>
       </div>
 
       {/* Error */}
@@ -484,7 +500,7 @@ export function SubmitForm() {
         <span
           style={{
             fontFamily: "var(--font-jetbrains-mono), monospace",
-            fontSize: "10px",
+            fontSize: "12px",
             color: "var(--fg)",
           }}
         >

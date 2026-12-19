@@ -35,8 +35,8 @@ export default function GlossaryPage() {
         <div
           style={{
             fontFamily: "var(--font-jetbrains-mono), monospace",
-            fontSize: "11px",
-            color: "var(--ink-1)",
+            fontSize: "12px",
+            color: "var(--muted-dim)",
             letterSpacing: "0.16em",
             textTransform: "uppercase",
             marginBottom: "24px",
@@ -110,8 +110,8 @@ export default function GlossaryPage() {
               <div
                 style={{
                   fontFamily: "var(--font-jetbrains-mono), monospace",
-                  fontSize: "11px",
-                  color: "var(--ink-1)",
+                  fontSize: "12px",
+                  color: "var(--muted-dim)",
                   letterSpacing: "0.06em",
                   textTransform: "uppercase",
                   marginTop: "4px",
@@ -144,8 +144,8 @@ export default function GlossaryPage() {
           <div
             style={{
               fontFamily: "var(--font-jetbrains-mono), monospace",
-              fontSize: "11px",
-              color: "var(--ink-1)",
+              fontSize: "12px",
+              color: "var(--muted-dim)",
               letterSpacing: "0.12em",
               textTransform: "uppercase",
             }}
@@ -156,7 +156,7 @@ export default function GlossaryPage() {
             href="#alphabetical"
             style={{
               fontFamily: "var(--font-jetbrains-mono), monospace",
-              fontSize: "11px",
+              fontSize: "12px",
               color: "var(--ink-5)",
               letterSpacing: "0.08em",
               textTransform: "uppercase",
@@ -184,8 +184,8 @@ export default function GlossaryPage() {
                 <div
                   style={{
                     fontFamily: "var(--font-jetbrains-mono), monospace",
-                    fontSize: "11px",
-                    color: "var(--ink-1)",
+                    fontSize: "12px",
+                    color: "var(--muted-dim)",
                     letterSpacing: "0.12em",
                     textTransform: "uppercase",
                   }}
@@ -207,8 +207,8 @@ export default function GlossaryPage() {
                   style={{
                     marginLeft: "auto",
                     fontFamily: "var(--font-jetbrains-mono), monospace",
-                    fontSize: "11px",
-                    color: "var(--ink-1)",
+                    fontSize: "12px",
+                    color: "var(--muted-dim)",
                     letterSpacing: "0.08em",
                   }}
                 >
@@ -237,8 +237,8 @@ export default function GlossaryPage() {
         <div
           style={{
             fontFamily: "var(--font-jetbrains-mono), monospace",
-            fontSize: "11px",
-            color: "var(--ink-1)",
+            fontSize: "12px",
+            color: "var(--muted-dim)",
             letterSpacing: "0.12em",
             textTransform: "uppercase",
             marginBottom: "32px",
@@ -325,8 +325,8 @@ export default function GlossaryPage() {
                   style={{
                     marginLeft: "auto",
                     fontFamily: "var(--font-jetbrains-mono), monospace",
-                    fontSize: "11px",
-                    color: "var(--ink-1)",
+                    fontSize: "12px",
+                    color: "var(--muted-dim)",
                     letterSpacing: "0.08em",
                   }}
                 >

@@ -1,6 +1,6 @@
 // Refresh install/star stats for the live ClawHub listings in lib/clawhub.ts.
 //
-// STATS ONLY. This never adds, removes, or re-ranks skills — membership stays
+// STATS ONLY. This never adds, removes, or re-ranks skills, membership stays
 // human-gated (see drafts/clawhub-candidates + the council brief). It only
 // updates installs / stars / fetchedAt for the slugs already in the catalog,
 // so the numbers stop drifting from reality.
@@ -57,7 +57,7 @@ async function main() {
   const text = readFileSync(FILE, "utf8")
   const entries = [...text.matchAll(ENTRY)]
   if (entries.length === 0) {
-    console.error("No ClawHub entries matched in lib/clawhub.ts — aborting.")
+    console.error("No ClawHub entries matched in lib/clawhub.ts, aborting.")
     process.exit(1)
   }
   console.log(`Refreshing ${entries.length} ClawHub skills…`)
@@ -93,7 +93,7 @@ async function main() {
   console.log(`Updated ${updated}/${entries.length} entries, hidden ${hidden}, fetchedAt=${today}.`)
 
   if (DRY) {
-    console.log("(dry run — not writing)")
+    console.log("(dry run, not writing)")
     return
   }
   if (updated === 0 && hidden === 0) {

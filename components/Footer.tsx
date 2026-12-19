@@ -3,7 +3,7 @@ import footerData from "@/lib/footer-links.json"
 import { Subscribe } from "@/components/Subscribe"
 
 // SINGLE SOURCE: lib/footer-links.json. The docs footers (Mintlify) are
-// generated from the same file — after editing it, run
+// generated from the same file, after editing it, run
 // `node scripts/refresh-docs-footer.mjs` and commit all three.
 type FooterLink = { href: string; label: string; external?: boolean }
 const COLS = footerData.cols as Array<{ title: string; links: FooterLink[] }>
@@ -85,7 +85,7 @@ export function Footer() {
               <div
                 style={{
                   fontFamily: "var(--font-jetbrains-mono), monospace",
-                  fontSize: "10px",
+                  fontSize: "12px",
                   color: "var(--muted)",
                   letterSpacing: "0.12em",
                   textTransform: "uppercase",
@@ -125,7 +125,7 @@ export function Footer() {
           <span
             style={{
               fontFamily: "var(--font-jetbrains-mono), monospace",
-              fontSize: "11px",
+              fontSize: "12px",
               color: "var(--muted)",
               letterSpacing: "0.06em",
               textTransform: "uppercase",
@@ -144,7 +144,7 @@ export function Footer() {
           <span
             style={{
               fontFamily: "var(--font-jetbrains-mono), monospace",
-              fontSize: "11px",
+              fontSize: "12px",
               color: "var(--muted)",
               letterSpacing: "0.06em",
               textTransform: "uppercase",

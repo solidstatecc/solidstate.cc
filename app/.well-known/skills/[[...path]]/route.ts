@@ -1,11 +1,11 @@
-// Agent Skills Discovery endpoint — /.well-known/skills/*
+// Agent Skills Discovery endpoint, /.well-known/skills/*
 //
 // Spec: github.com/cloudflare/agent-skills-discovery-rfc
 // Serves:
 //   GET /.well-known/skills/index.json      → discovery index
 //   GET /.well-known/skills/{name}/SKILL.md → skill instructions
 //
-// Verified consumer: Hermes Agent —
+// Verified consumer: Hermes Agent.
 //   hermes skills search https://solidstate.cc --source well-known
 //   hermes skills install well-known:https://solidstate.cc/.well-known/skills/{name}
 // The per-skill URL also works with plain `url`-source installers:

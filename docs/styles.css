@@ -1,4 +1,4 @@
-/* Solid State — match solidstate.cc
+/* Solid State: match solidstate.cc
    Dark (default): bg #000 · fg #fff · border #222 · muted #a3a3a3
    Light: bg #fff · fg #000 · border #dedede · muted #595959
    JetBrains Mono labels, uppercase, tracked */
@@ -31,7 +31,7 @@ html.light {
   color: var(--ss-bg);
 }
 
-/* Navbar + sidebar labels: mono, uppercase, tracked — the site's nav grammar */
+/* Navbar + sidebar labels: mono, uppercase, tracked. The site's nav grammar */
 #navbar a,
 #navbar button {
   font-family: "JetBrains Mono", monospace;
@@ -90,7 +90,7 @@ pre code {
   font-size: 13px;
 }
 
-/* Links in prose: foreground, dim on hover — site behavior */
+/* Links in prose: foreground, dim on hover. Site behavior */
 .prose a {
   color: var(--ss-fg);
   text-decoration: underline;

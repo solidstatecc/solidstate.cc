@@ -9,13 +9,13 @@
 //
 // Sources (public pages; the skills.sh JSON API needs a key since mid-2026):
 //   https://www.skills.sh/          all-time leaderboard (top 600, exact counts)
-//   https://www.skills.sh/trending  24h board — `trending` = one of the rows
+//   https://www.skills.sh/trending  24h board, `trending` = one of the rows
 //                                   the page renders (what a visitor sees)
 //   https://www.skills.sh/<o>/<r>/<s>  per-skill page, for rows not in the top
 //                                      600 ("Installs" sidebar, K/M rounded)
 //
 // Usage:  node scripts/refresh-skillssh-stats.mjs [--dry]
-// The script never pushes — Thor commits.
+// The script never pushes: Thor commits.
 
 import { readFileSync, writeFileSync } from "node:fs"
 
@@ -36,7 +36,7 @@ function boardRows(html) {
   const chunks = [...html.matchAll(/self\.__next_f\.push\(\[1,"([\s\S]*?)"\]\)/g)].map((m) => m[1])
   const raw = JSON.parse(`"${chunks.join("")}"`.replace(/\n/g, "\\n"))
   const i = raw.indexOf('{"initialSkills":')
-  if (i < 0) throw new Error("initialSkills not found — page format changed")
+  if (i < 0) throw new Error("initialSkills not found, page format changed")
   let depth = 0
   for (let j = i; j < raw.length; j++) {
     if (raw[j] === "{") depth++
@@ -76,7 +76,7 @@ async function main() {
   const text = readFileSync(FILE, "utf8")
   const entries = [...text.matchAll(ENTRY)]
   if (entries.length < 100) {
-    console.error(`Only matched ${entries.length} rows — file format changed. Aborting.`)
+    console.error(`Only matched ${entries.length} rows, file format changed. Aborting.`)
     process.exit(1)
   }
 
@@ -86,7 +86,7 @@ async function main() {
   // Rendered rows only: the payload carries 600 rows for infinite scroll, but
   // "on the 24h board" has always meant the board a visitor sees.
   const hot = [...new Set([...trend.html.matchAll(/href="\/([a-z0-9][\w.-]*\/[\w.-]+\/[\w.:-]+)"/g)].map((m) => m[1]))]
-  if (all.length < 100) throw new Error(`all-time board has ${all.length} rows — aborting`)
+  if (all.length < 100) throw new Error(`all-time board has ${all.length} rows, aborting`)
   const allMap = new Map()
   for (const s of all) {
     const n = asCount(s.installs)
@@ -94,7 +94,7 @@ async function main() {
     allMap.set(`${s.source}/${s.skillId}`, n)
   }
   const trendSet = new Set(hot)
-  if (trendSet.size < 50) throw new Error(`trending board rendered ${trendSet.size} rows — aborting`)
+  if (trendSet.size < 50) throw new Error(`trending board rendered ${trendSet.size} rows, aborting`)
   console.log(`Board: ${all.length} all-time rows, ${hot.length} trending rows; catalog rows: ${entries.length}`)
 
   const fresh = new Map()
@@ -159,7 +159,7 @@ async function main() {
     )
   console.log(`Top board skills we don't list: ${entrants.map((s) => `${s.source}/${s.skillId} (${s.installs})`).join("; ")}`)
 
-  if (DRY) return console.log("(dry run — not writing)")
+  if (DRY) return console.log("(dry run, not writing)")
   if (updated === 0 && hidden === 0) {
     console.error("Nothing updated. Leaving lib/skillsSh.ts untouched.")
     process.exit(1)

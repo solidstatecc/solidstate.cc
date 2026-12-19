@@ -1,4 +1,4 @@
-// Solid State — Agent Skills Discovery (well-known) registry.
+// Solid State: Agent Skills Discovery (well-known) registry.
 //
 // Backs /.well-known/skills/* per the Agent Skills Discovery spec
 // (github.com/cloudflare/agent-skills-discovery-rfc). Reference impl:
@@ -8,7 +8,7 @@
 //
 // Honesty rules, same as everywhere else:
 //   - ONLY first-party skills appear here. We serve content we authored and
-//     control. Listings stay pointers to their upstream repos — we don't
+//     control. Listings stay pointers to their upstream repos. We don't
 //     proxy third-party code (see public/skill.md).
 //   - SKILL.md content is fetched from the canonical GitHub repo at request
 //     time (cached). The repo stays the single source of truth; this site
@@ -55,7 +55,7 @@ export function getWellKnownSkill(name: string): WellKnownSkill | undefined {
   return wellKnownSkills.find((s) => s.name === name)
 }
 
-/** Minimal frontmatter description extractor — no dependency needed. */
+/** Minimal frontmatter description extractor, no dependency needed. */
 export function extractDescription(skillMd: string): string {
   const fm = skillMd.match(/^---\n([\s\S]*?)\n---/)
   if (!fm) return ""

@@ -5,7 +5,7 @@ import { agents, AGENT_STATS, SURFACE_LABEL } from "@/lib/agents"
 export const metadata: Metadata = {
   title: "Agent Directory",
   description:
-    "The agent runtimes that run skills. Claude Code, OpenClaw, NemoClaw, Antigravity, Codex, Cursor, OpenCode, Cline — what they are and how skills install on each.",
+    "The agent runtimes that run skills. Claude Code, OpenClaw, NemoClaw, Antigravity, Codex, Cursor, OpenCode, Cline: what they are and how skills install on each.",
 }
 
 const mono = "var(--font-jetbrains-mono), monospace"
@@ -26,8 +26,8 @@ export default function AgentsPage() {
         <div
           style={{
             fontFamily: mono,
-            fontSize: "11px",
-            color: "var(--ink-1)",
+            fontSize: "12px",
+            color: "var(--muted-dim)",
             letterSpacing: "0.16em",
             textTransform: "uppercase",
             marginBottom: "24px",
@@ -95,8 +95,8 @@ export default function AgentsPage() {
               <div
                 style={{
                   fontFamily: mono,
-                  fontSize: "10px",
-                  color: "var(--ink-1)",
+                  fontSize: "12px",
+                  color: "var(--muted-dim)",
                   letterSpacing: "0.12em",
                   textTransform: "uppercase",
                   marginBottom: "16px",
@@ -130,7 +130,7 @@ export default function AgentsPage() {
               <span
                 style={{
                   fontFamily: mono,
-                  fontSize: "11px",
+                  fontSize: "12px",
                   color: "var(--fg)",
                   letterSpacing: "0.08em",
                   textTransform: "uppercase",

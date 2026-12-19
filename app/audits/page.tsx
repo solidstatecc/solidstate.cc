@@ -38,8 +38,8 @@ export default function AuditsPage() {
         <div
           style={{
             fontFamily: mono,
-            fontSize: "11px",
-            color: "var(--ink-1)",
+            fontSize: "12px",
+            color: "var(--muted-dim)",
             letterSpacing: "0.16em",
             textTransform: "uppercase",
             marginBottom: "20px",
@@ -68,8 +68,8 @@ export default function AuditsPage() {
           findings, mirrored from{" "}
           <a href="https://www.skills.sh/audits" style={{ color: "var(--ink-8)" }}>
             skills.sh
-          </a>{" "}
-          — not Solid State&apos;s own audit. A skill not listed here simply hasn&apos;t been audited yet.
+          </a>
+          . Not Solid State&apos;s own audit. A skill not listed here simply hasn&apos;t been audited yet.
         </p>
       </section>
 
@@ -87,10 +87,10 @@ export default function AuditsPage() {
               padding: "10px 16px",
               borderBottom: "1px solid var(--border)",
               fontFamily: mono,
-              fontSize: "10px",
+              fontSize: "12px",
               letterSpacing: "0.08em",
               textTransform: "uppercase",
-              color: "var(--ink-2)",
+              color: "var(--muted-dim)",
             }}
           >
             <span>#</span>
@@ -118,7 +118,7 @@ export default function AuditsPage() {
                 color: "inherit",
               }}
             >
-              <span className="ss-audit-rank" style={{ fontFamily: mono, fontSize: "12px", color: "var(--ink-1)" }}>{i + 1}</span>
+              <span className="ss-audit-rank" style={{ fontFamily: mono, fontSize: "12px", color: "var(--muted-dim)" }}>{i + 1}</span>
 
               <span style={{ minWidth: 0 }}>
                 <span
@@ -135,7 +135,7 @@ export default function AuditsPage() {
                 >
                   {a.name}
                 </span>
-                <span style={{ display: "block", fontFamily: mono, fontSize: "11px", color: "var(--ink-2)" }}>
+                <span style={{ display: "block", fontFamily: mono, fontSize: "12px", color: "var(--muted-dim)" }}>
                   {a.source}
                 </span>
               </span>

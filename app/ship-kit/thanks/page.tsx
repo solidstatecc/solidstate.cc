@@ -15,7 +15,7 @@ function ThanksInner() {
       <div
         style={{
           fontFamily: mono,
-          fontSize: "11px",
+          fontSize: "12px",
           color: "var(--ink-4)",
           letterSpacing: "0.1em",
           textTransform: "uppercase",
@@ -45,7 +45,7 @@ function ThanksInner() {
             <br />
             Unzip into your tool, run <code style={{ fontFamily: mono }}>/ship-start</code>, answer two questions.
             <br />
-            We also emailed you this download link — it works whenever you need it again.
+            We also emailed you this download link. It works whenever you need it again.
           </p>
           <a
             href={`/api/ship-kit/download?session_id=${encodeURIComponent(sessionId)}`}
@@ -66,9 +66,9 @@ function ThanksInner() {
           <p style={{ fontSize: "13px", color: "var(--ink-4)", lineHeight: 1.6, marginTop: "24px" }}>
             Install help: INSTALL.md in the zip covers Claude Code, Cowork, Cursor, OpenClaw, Hermes.
             <br />
-            Re-downloads and future versions: <Link href="/account" style={{ color: "var(--ink-6)" }}>your library</Link> — sign in with your checkout email.
+            Re-downloads and future versions: <Link href="/account" style={{ color: "var(--ink-6)" }}>your library</Link>, sign in with your checkout email.
             <br />
-            Stuck? hi@solidstate.cc — include your tool and OS.
+            Stuck? hi@solidstate.cc, include your tool and OS.
           </p>
         </>
       ) : (

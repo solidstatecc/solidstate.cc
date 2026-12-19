@@ -6,7 +6,7 @@ import { SHIP_KIT_PAYMENT_LINK } from "@/lib/stripe"
 const mono = "var(--font-jetbrains-mono), monospace"
 
 /**
- * Buys via /api/checkout (USD-only — adaptive pricing disabled for Checkout
+ * Buys via /api/checkout (USD-only, adaptive pricing disabled for Checkout
  * sessions). Falls back to the hosted payment link if the API rail errors.
  */
 export function BuyButton({ label }: { label: string }) {
