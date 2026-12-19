@@ -15,10 +15,15 @@ colors:
   ink-quiet: "#888888"
   light-field: "#ffffff"
   light-field-raised: "#f7f7f7"
+  light-field-well: "#f1f1f1"
+  light-field-hover: "#ebebeb"
   light-hairline: "#dedede"
+  light-hairline-strong: "#cecece"
+  light-hairline-loud: "#bdbdbd"
   light-ink: "#000000"
   light-muted: "#595959"
   light-muted-dim: "#6e6e6e"
+  light-ink-quiet: "#6f6f6f"
 typography:
   display:
     fontFamily: "JetBrains Mono, monospace"
@@ -95,6 +100,12 @@ components:
     typography: "{typography.input}"
     rounded: "{rounded.none}"
     padding: "11px 12px"
+  input-submit:
+    backgroundColor: "{colors.field-raised}"
+    textColor: "{colors.ink}"
+    typography: "{typography.input}"
+    rounded: "{rounded.sm}"
+    padding: "10px 12px"
   card:
     backgroundColor: "{colors.field}"
     textColor: "{colors.ink}"
@@ -134,10 +145,12 @@ The palette is a field and ink pair, plus a gray ramp for secondary text and rul
 
 ### Neutral
 - **Field** (`#000000` dark, `#ffffff` light): page background.
-- **Raised field** (`#0a0a0a` dark, `#f7f7f7` light): cards, code blocks, hover fills.
-- **Well** (`#111111` dark, `#f1f1f1` light): inputs and recessed surfaces.
+- **Raised field** (`#0a0a0a` dark, `#f7f7f7` light): hover fills, submit fields, kit panels.
+- **Well** (`#111111` dark, `#f1f1f1` light): code blocks, path chips, theme-toggle hover.
 - **Hover fill** (`#181818` dark, `#ebebeb` light): menu dividers and quiet hover.
 - **Hairline** (`#222222` dark, `#dedede` light): default borders.
+- **Hairline strong** (`#333333` dark, `#cecece` light): submit field borders.
+- **Hairline loud** (`#444444` dark, `#bdbdbd` light): faint leaderboard counts when installs are missing.
 - **Muted** (`#a3a3a3` dark, `#595959` light): secondary body. Holds WCAG AA on the field.
 - **Muted dim** (`#8a8a8a` dark, `#6e6e6e` light): de-emphasized labels and placeholders. Holds AA.
 - **Quiet ink** (`#888888` dark, `#6f6f6f` light): metadata such as author lines.
@@ -209,7 +222,7 @@ Platform chips are compact mono labels in title case, 12px, weight 500, 0.03em t
 Skill cards are 28px padded blocks with a 1px hairline. Hover sets the border to ink. Homepage cards and rows hover to `--bg-2`. No shadow, no radius.
 
 ### Inputs / Fields
-Submit fields sit on `--bg-2` with a `--border-2` hairline, 4px radius, 10px 12px padding, 13px mono. Focus brightens the border to ink. Subscribe email is square, field background, hairline border. Labels are 12px uppercase mono.
+Subscribe email is the `input` token: square, field background, hairline border, 11px 12px padding, 13px mono. Submit fields are the `input-submit` token: `--bg-2`, `--border-2` hairline, 4px radius, 10px 12px padding, 13px mono. Focus brightens the border to ink. Labels are 12px uppercase mono.
 
 ### Navigation
 Sticky 56px bar, hairline bottom, field background. Wordmark and links are 12 to 13px uppercase mono. Below 1080px the link row hides and a MENU disclosure opens a 220px field panel. Theme toggle is a 32px square with hairline border.
@@ -221,7 +234,7 @@ Skill detail ends in a copyable command. Copy is a compact mono button. The comm
 
 ### Do:
 - **Do** keep the field monochrome and pull every color from the theme tokens.
-- **Do** set labels, nav, and commands in JetBrains Mono at 12px or larger, uppercase, tracked.
+- **Do** set labels and nav in JetBrains Mono at 12px or larger, uppercase, tracked. Keep install commands in the same mono face, at the stored case.
 - **Do** use hairline borders and `--bg-2` for hover and raised surfaces.
 - **Do** keep muted text on `--muted` or `--muted-dim` so both themes hold AA.
 - **Do** give keyboard users the 2px ink focus ring and the skip link.
