@@ -21,6 +21,8 @@ export async function generateStaticParams() {
   return skills.map((s) => ({ slug: s.slug }))
 }
 
+export const revalidate = 3600
+
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
   const skill = getSkillBySlug(slug)

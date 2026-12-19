@@ -114,10 +114,9 @@ export const SHIP_KIT_PAYMENT_LINK = "https://buy.stripe.com/aFa6oH4UI7gJgkC2Vu9
  *  invoice PDF on). plink_1Tgtv6GoBHY0B6fVJgQlCLUW, created 2026-06-10. */
 export const FABLE_READY_PAYMENT_LINK = "https://buy.stripe.com/fZudR91Iw6cF7O61Rq9fW01"
 
-/** Hosted payment link for ai-seo-kit.
- *  TODO: create in Dashboard → Payment Links, set success URL to
- *  https://solidstate.cc/ai-seo-kit/thanks?session_id={CHECKOUT_SESSION_ID},
- *  then paste the plink_... URL here. See SOL-68 thread. */
+/** Hosted payment link for ai-seo-kit. Empty until a Dashboard payment link
+ *  exists. Checkout uses /api/checkout with STRIPE_PRICE_AI_SEO_KIT. The buy
+ *  button falls back to this URL only if the API rail fails. */
 export const AI_SEO_KIT_PAYMENT_LINK = ""
 
 export function getSku(sku: SkuId) {

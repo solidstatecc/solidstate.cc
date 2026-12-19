@@ -1,4 +1,3 @@
-"use client"
 import Link from "next/link"
 import { skills, getFeaturedSkills, getTopByCategory, STATS } from "@/lib/skills"
 import { getRankedAgents, AGENT_STATS, SURFACE_LABEL } from "@/lib/agents"
@@ -6,6 +5,10 @@ import { priceDisplay } from "@/lib/x402"
 import { formatInstalls, isClawhubSource } from "@/lib/format"
 
 const BOARD_CATEGORIES = ["Engineering", "Marketing", "Productivity", "Design & UI"]
+
+// Stats come from lib/skills.ts, bundled at build. Cap the edge TTL so a
+// CDN cannot keep year-old catalog counts after a deploy.
+export const revalidate = 3600
 
 export default function HomePage() {
   const featured = getFeaturedSkills()
@@ -170,17 +173,14 @@ export default function HomePage() {
           border: "1px solid var(--border)",
         }}>
           {featured.map((skill) => (
-            <Link key={skill.id} href={`/skills/${skill.slug}`} style={{
+            <Link key={skill.id} href={`/skills/${skill.slug}`} className="ss-home-card" style={{
               display: "flex",
               flexDirection: "column",
               padding: "32px",
               backgroundColor: "var(--bg)",
               boxShadow: "0 0 0 1px var(--border)",
               transition: "background 0.1s",
-            }}
-            onMouseEnter={e => (e.currentTarget.style.background = "var(--bg-2)")}
-            onMouseLeave={e => (e.currentTarget.style.background = "var(--bg)")}
-            >
+            }}>
               <div style={{
                 fontFamily: "monospace",
                 fontSize: "13px",
@@ -275,16 +275,13 @@ export default function HomePage() {
           marginBottom: "48px",
         }}>
           {heroAgents.map(({ agent, skillCount }) => (
-            <Link key={agent.id} href={`/agents/${agent.slug}`} style={{
+            <Link key={agent.id} href={`/agents/${agent.slug}`} className="ss-home-card" style={{
               display: "block",
               backgroundColor: "var(--bg)",
               boxShadow: "0 0 0 1px var(--border)",
               padding: "24px",
               transition: "background 0.1s",
-            }}
-            onMouseEnter={e => (e.currentTarget.style.background = "var(--bg-2)")}
-            onMouseLeave={e => (e.currentTarget.style.background = "var(--bg)")}
-            >
+            }}>
               <div style={{
                 fontFamily: "monospace",
                 fontSize: "12px",
@@ -336,7 +333,7 @@ export default function HomePage() {
           rowGap: "0",
         }}>
           {rankedAgents.map(({ agent, skillCount }, i) => (
-            <Link key={agent.id} href={`/agents/${agent.slug}`} style={{
+            <Link key={agent.id} href={`/agents/${agent.slug}`} className="ss-home-row" style={{
               display: "grid",
               gridTemplateColumns: "32px 1fr auto",
               alignItems: "baseline",
@@ -344,10 +341,7 @@ export default function HomePage() {
               padding: "16px 0",
               borderBottom: "1px solid var(--border)",
               transition: "background 0.1s",
-            }}
-            onMouseEnter={e => (e.currentTarget.style.background = "var(--bg-2)")}
-            onMouseLeave={e => (e.currentTarget.style.background = "transparent")}
-            >
+            }}>
               <span style={{
                 fontFamily: "monospace",
                 fontSize: "12px",
@@ -452,7 +446,7 @@ export default function HomePage() {
                 </Link>
               </div>
               {top.map((skill, i) => (
-                <Link key={skill.id} href={`/skills/${skill.slug}`} style={{
+                <Link key={skill.id} href={`/skills/${skill.slug}`} className="ss-home-row" style={{
                   display: "grid",
                   gridTemplateColumns: "24px 1fr auto",
                   alignItems: "baseline",
@@ -460,10 +454,7 @@ export default function HomePage() {
                   padding: "10px 0",
                   borderBottom: i < top.length - 1 ? "1px solid var(--bg-4)" : "none",
                   transition: "background 0.1s",
-                }}
-                onMouseEnter={e => (e.currentTarget.style.background = "var(--bg-2)")}
-                onMouseLeave={e => (e.currentTarget.style.background = "transparent")}
-                >
+                }}>
                   <span style={{
                     fontFamily: "monospace",
                     fontSize: "12px",
@@ -533,7 +524,7 @@ export default function HomePage() {
         </h2>
 
         <ul role="list" style={{ listStyle: "none", margin: 0, padding: 0 }}>
-          {skills.filter(s => !s.featured).map((skill, i) => (
+          {skills.filter(s => !s.featured).map((skill) => (
             <li key={skill.id}>
             <Link href={`/skills/${skill.slug}`} style={{
               display: "grid",

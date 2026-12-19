@@ -1,6 +1,6 @@
 "use client"
 
-import { Suspense, useEffect, useState } from "react"
+import { Suspense } from "react"
 import { useSearchParams } from "next/navigation"
 import Link from "next/link"
 
@@ -8,11 +8,7 @@ function SuccessInner() {
   const params = useSearchParams()
   const sku = params.get("sku")
   const sessionId = params.get("session_id")
-  const [confirmed, setConfirmed] = useState(false)
-
-  useEffect(() => {
-    if (sessionId) setConfirmed(true)
-  }, [sessionId])
+  const confirmed = Boolean(sessionId)
 
   return (
     <section style={{ maxWidth: "640px", margin: "0 auto", padding: "120px 32px" }}>

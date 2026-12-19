@@ -5,6 +5,7 @@ import "./globals.css"
 import { Nav } from "@/components/Nav"
 import { Footer } from "@/components/Footer"
 import { Analytics } from "@vercel/analytics/next"
+import { SpeedInsights } from "@vercel/speed-insights/next"
 import { GoogleAnalytics } from "@next/third-parties/google"
 import { GoogleAnalyticsPageViews } from "@/components/GoogleAnalyticsPageViews"
 import { JsonLd } from "@/components/JsonLd"
@@ -84,6 +85,7 @@ export default function RootLayout({
         <main id="main" className="flex-1">{children}</main>
         <Footer />
         <Analytics />
+        <SpeedInsights />
         <Suspense fallback={null}>
           <GoogleAnalyticsPageViews gaId={gaMeasurementId} />
         </Suspense>
