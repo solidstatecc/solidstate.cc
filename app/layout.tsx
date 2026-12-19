@@ -13,7 +13,7 @@ import { orgJsonLd, websiteJsonLd } from "@/lib/seo"
 // Public GA4 measurement ID. Override with NEXT_PUBLIC_GA_MEASUREMENT_ID if needed.
 // Fallback keeps production collecting immediately after merge without extra env setup.
 const gaMeasurementId =
-  process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID ?? "G-KD0X9TF78H"
+  process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID ?? "G-KD0X9TF7BH"
 
 const jetbrainsMono = JetBrains_Mono({
   variable: "--font-jetbrains-mono",
