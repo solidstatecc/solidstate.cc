@@ -24,13 +24,13 @@ export function BuyButton({ label }: { label: string }) {
       })
       const data = (await res.json()) as { url?: string }
       if (data.url) {
-        window.location.href = data.url
+        window.location.assign(data.url)
         return
       }
       throw new Error("no checkout url")
     } catch {
       if (FABLE_READY_PAYMENT_LINK) {
-        window.location.href = FABLE_READY_PAYMENT_LINK
+        window.location.assign(FABLE_READY_PAYMENT_LINK)
       } else {
         setFailed(true)
         setBusy(false)

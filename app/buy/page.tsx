@@ -76,7 +76,7 @@ export default function BuyPage() {
         setBusy(null)
         return
       }
-      window.location.href = data.url
+      window.location.assign(data.url)
     } catch (e) {
       setError(e instanceof Error ? e.message : "Network error")
       setBusy(null)

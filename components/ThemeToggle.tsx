@@ -1,6 +1,6 @@
 "use client"
 
-import { useEffect, useState } from "react"
+import { useSyncExternalStore } from "react"
 
 type Theme = "dark" | "light"
 
@@ -14,6 +14,23 @@ function applyTheme(theme: Theme) {
   } catch {
     /* private mode, theme still applies for the session */
   }
+}
+
+function subscribe(onStoreChange: () => void) {
+  const observer = new MutationObserver(onStoreChange)
+  observer.observe(document.documentElement, {
+    attributes: true,
+    attributeFilter: ["data-theme"],
+  })
+  return () => observer.disconnect()
+}
+
+function getTheme(): Theme {
+  return document.documentElement.dataset.theme === "light" ? "light" : "dark"
+}
+
+function getServerTheme(): Theme {
+  return "dark"
 }
 
 /* Stark half-circle glyph. Rotates 180° between themes; the mark itself
@@ -38,29 +55,18 @@ function Glyph({ theme }: { theme: Theme }) {
 }
 
 export function ThemeToggle() {
-  // Render nothing theme-specific until mounted: the server doesn't know
-  // the stored choice, and a wrong-direction glyph would flash.
-  const [theme, setTheme] = useState<Theme | null>(null)
-
-  useEffect(() => {
-    setTheme(document.documentElement.dataset.theme === "light" ? "light" : "dark")
-  }, [])
-
+  const theme = useSyncExternalStore(subscribe, getTheme, getServerTheme)
   const next: Theme = theme === "light" ? "dark" : "light"
 
   return (
     <button
       type="button"
       className="ss-theme-toggle"
-      aria-label={theme ? `Switch to ${next} mode` : "Switch theme"}
-      title={theme ? `Switch to ${next} mode` : undefined}
-      onClick={() => {
-        if (!theme) return
-        setTheme(next)
-        applyTheme(next)
-      }}
+      aria-label={`Switch to ${next} mode`}
+      title={`Switch to ${next} mode`}
+      onClick={() => applyTheme(next)}
     >
-      <Glyph theme={theme ?? "dark"} />
+      <Glyph theme={theme} />
     </button>
   )
 }

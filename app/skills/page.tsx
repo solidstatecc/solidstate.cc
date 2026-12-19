@@ -8,6 +8,10 @@ export const metadata: Metadata = {
   description: "Browse and filter AI agent skills for Claude Code, Hermes Agent, OpenClaw, NemoClaw, Antigravity, Codex, Cursor, OpenCode, and Cline.",
 }
 
+// Counts come from lib/skills.ts, bundled at build. Cap the edge TTL so a
+// CDN cannot keep year-old catalog counts after a deploy.
+export const revalidate = 3600
+
 export default function SkillsPage() {
   return (
     <div style={{ backgroundColor: "var(--bg)", minHeight: "100vh" }}>

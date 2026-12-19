@@ -25,13 +25,13 @@ export function BuyButton({ label }: { label: string }) {
       })
       const data = (await res.json()) as { url?: string }
       if (data.url) {
-        window.location.href = data.url
+        window.location.assign(data.url)
         return
       }
       throw new Error("no checkout url")
     } catch {
       if (AI_SEO_KIT_PAYMENT_LINK) {
-        window.location.href = AI_SEO_KIT_PAYMENT_LINK
+        window.location.assign(AI_SEO_KIT_PAYMENT_LINK)
       } else {
         setFailed(true)
         setBusy(false)

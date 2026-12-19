@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import Link from "next/link"
 import { MODELS_META } from "@/lib/modelsMeta"
 import { ModelsBrowser } from "./ModelsBrowser"
 import { readFileSync } from "node:fs"
@@ -53,9 +54,9 @@ export default function ModelsPage() {
           </a>{" "}
           for full provider pricing. Last capture {MODELS_META.captured}.
           Labs with a skills-capable runtime carry a SKILLS link:{" "}
-          <a href="/skills?platform=grok" style={{ color: "var(--ink-8)" }}>
+          <Link href="/skills?platform=grok" style={{ color: "var(--ink-8)" }}>
             Grok
-          </a>{" "}
+          </Link>{" "}
           runs Claude Code skills unchanged.
         </p>
       </section>

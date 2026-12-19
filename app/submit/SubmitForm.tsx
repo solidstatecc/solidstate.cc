@@ -3,6 +3,12 @@
 import { useState } from "react"
 import { CATEGORIES, PLATFORMS } from "@/lib/skills"
 import { Platform, PLATFORM_LABEL } from "@/lib/types"
+import {
+  validateSubmission,
+  hasErrors,
+  type FieldErrors,
+  type SubmissionInput,
+} from "@/lib/submission"
 
 // Submitters can also tag a skill "generic" (any spec-compliant runtime).
 const SUBMIT_PLATFORMS: Platform[] = [...PLATFORMS, "generic"]
@@ -12,24 +18,24 @@ type FormState = "idle" | "submitting" | "success" | "error"
 export function SubmitForm() {
   const [state, setState] = useState<FormState>("idle")
   const [errorMsg, setErrorMsg] = useState<string | null>(null)
+  const [fieldErrors, setFieldErrors] = useState<FieldErrors>({})
   const [selectedPlatforms, setSelectedPlatforms] = useState<string[]>([])
 
   function togglePlatform(p: string) {
     setSelectedPlatforms((prev) =>
       prev.includes(p) ? prev.filter((x) => x !== p) : [...prev, p]
     )
+    setFieldErrors((prev) => {
+      if (!prev.platforms) return prev
+      const next = { ...prev }
+      delete next.platforms
+      return next
+    })
   }
 
   async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault()
     setErrorMsg(null)
-
-    if (selectedPlatforms.length === 0) {
-      setErrorMsg("Pick at least one compatible platform.")
-      return
-    }
-
-    setState("submitting")
 
     const form = e.currentTarget
     const data = new FormData(form)
@@ -38,7 +44,7 @@ export function SubmitForm() {
     const priceRaw = get("price_usd")
     const tagsRaw = get("tags")
 
-    const submission = {
+    const submission: SubmissionInput = {
       submitter_name: get("submitter_name"),
       submitter_email: get("submitter_email"),
       skill_name: get("skill_name"),
@@ -57,6 +63,17 @@ export function SubmitForm() {
         : [],
     }
 
+    const clientErrors = validateSubmission(submission)
+    if (hasErrors(clientErrors)) {
+      setFieldErrors(clientErrors)
+      setErrorMsg("A few fields need fixing before this can ship.")
+      setState("error")
+      return
+    }
+
+    setFieldErrors({})
+    setState("submitting")
+
     try {
       const res = await fetch("/api/submit", {
         method: "POST",
@@ -64,8 +81,9 @@ export function SubmitForm() {
         body: JSON.stringify(submission),
       })
       if (!res.ok) {
-        const { error } = await res.json().catch(() => ({ error: null }))
-        setErrorMsg(error || "Something went wrong. Try again.")
+        const payload = await res.json().catch(() => ({ error: null, errors: {} }))
+        if (payload.errors) setFieldErrors(payload.errors)
+        setErrorMsg(payload.error || "Something went wrong. Try again.")
         setState("error")
         return
       }
@@ -451,6 +469,7 @@ export function SubmitForm() {
       {/* Error */}
       {errorMsg && (
         <div
+          role="alert"
           style={{
             fontFamily: "var(--font-jetbrains-mono), monospace",
             fontSize: "12px",
@@ -463,6 +482,13 @@ export function SubmitForm() {
           }}
         >
           {errorMsg}
+          {Object.keys(fieldErrors).length > 0 && (
+            <ul style={{ margin: "8px 0 0", paddingLeft: "18px" }}>
+              {Object.entries(fieldErrors).map(([field, message]) => (
+                <li key={field}>{message}</li>
+              ))}
+            </ul>
+          )}
         </div>
       )}
 

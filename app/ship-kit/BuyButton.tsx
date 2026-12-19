@@ -22,9 +22,9 @@ export function BuyButton({ label }: { label: string }) {
         body: JSON.stringify({ sku: "ship-kit" }),
       })
       const data = (await res.json()) as { url?: string }
-      window.location.href = data.url ?? SHIP_KIT_PAYMENT_LINK
+      window.location.assign(data.url ?? SHIP_KIT_PAYMENT_LINK)
     } catch {
-      window.location.href = SHIP_KIT_PAYMENT_LINK
+      window.location.assign(SHIP_KIT_PAYMENT_LINK)
     }
   }
 

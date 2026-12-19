@@ -203,8 +203,8 @@ export function SkillsBrowser({ skills, categories, platforms }: SkillsBrowserPr
 
         {/* Price */}
         <div style={{ marginBottom: "24px" }}>
-          <label style={labelStyle}>Price</label>
-          <div style={{ display: "flex", flexDirection: "column", gap: "6px" }}>
+          <div id="skills-price-label" style={labelStyle}>Price</div>
+          <div role="radiogroup" aria-labelledby="skills-price-label" style={{ display: "flex", flexDirection: "column", gap: "6px" }}>
             {[
               { value: "", label: "Any price" },
               { value: "free", label: "Free only" },
@@ -326,11 +326,14 @@ export function SkillsBrowser({ skills, categories, platforms }: SkillsBrowserPr
           </span>
           <div className="ss-skills-toolbar-controls">
             {/* View toggle */}
-            <div style={{ display: "flex", border: "1px solid var(--border)", borderRadius: "4px", overflow: "hidden" }}>
+            <div role="group" aria-label="View layout" style={{ display: "flex", border: "1px solid var(--border)", borderRadius: "4px", overflow: "hidden" }}>
               {(["grid", "leaderboard"] as const).map((v) => (
                 <button
                   key={v}
+                  type="button"
                   onClick={() => setView(v)}
+                  aria-pressed={view === v}
+                  aria-label={v === "leaderboard" ? "Board view" : "Grid view"}
                   style={{
                     fontFamily: "var(--font-jetbrains-mono), monospace",
                     fontSize: "12px",
