@@ -20,6 +20,11 @@ const nextConfig: NextConfig = {
         destination: "/ship-kit",
         permanent: true,
       },
+      {
+        source: "/index",
+        destination: "/",
+        permanent: true,
+      },
     ]
   },
 }

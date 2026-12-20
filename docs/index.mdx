@@ -35,6 +35,14 @@ Claude loads it when the task matches the skill's description. No restart, no re
 
 Plugins can bundle skills and install from marketplaces. See [Claude Code docs](https://docs.claude.com/en/docs/claude-code).
 
+## Grok
+
+App (web, iOS, Android): download a skill's `.skill` file from its Solid State listing when that download is offered, then [grok.com/skills](https://grok.com/skills), New Skill, Upload skill file. Skills is a paid feature (SuperGrok / X Premium+).
+
+Grok Build, the coding CLI, is Claude Code-compatible. It reads `~/.claude/skills/` and Claude marketplaces. You can also drop a folder into `~/.grok/skills/`. Verify CLI discovery with `grok inspect`.
+
+The [Grok agent page](https://solidstate.cc/agents/grok) has the current install notes.
+
 ## Claude API
 
 Skills also run server-side. No filesystem, no install step.

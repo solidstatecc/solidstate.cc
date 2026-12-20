@@ -4,22 +4,32 @@ import { MODELS_META } from "@/lib/modelsMeta"
 import { ModelsBrowser } from "./ModelsBrowser"
 import { readFileSync } from "node:fs"
 import { join } from "node:path"
+import { pageMeta } from "@/lib/pageMeta"
+import { JsonLd } from "@/components/JsonLd"
+import { breadcrumbsJsonLd } from "@/lib/seo"
 
 // First page of the index, read at build time so the table is in the HTML.
 const full = JSON.parse(readFileSync(join(process.cwd(), "public/data/models.json"), "utf8"))
 const initial = { ...full, rows: full.rows.slice(0, 100) }
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "Model Index",
   description:
     "Every AI model your agent can run: context windows, pricing, reasoning and tool support. Indexed from the open models.dev database.",
-}
+  path: "/models",
+})
 
 const mono = "var(--font-jetbrains-mono), monospace"
 
 export default function ModelsPage() {
   return (
     <div style={{ backgroundColor: "var(--bg)", minHeight: "100vh" }}>
+      <JsonLd
+        data={breadcrumbsJsonLd([
+          ["Home", "/"],
+          ["Models"],
+        ])}
+      />
       {/* Header */}
       <section
         style={{

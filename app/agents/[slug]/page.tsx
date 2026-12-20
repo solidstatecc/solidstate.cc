@@ -3,6 +3,8 @@ import Link from "next/link"
 import { notFound } from "next/navigation"
 import { agents, getAgentBySlug, SURFACE_LABEL } from "@/lib/agents"
 import { skills } from "@/lib/skills"
+import { JsonLd } from "@/components/JsonLd"
+import { breadcrumbsJsonLd } from "@/lib/seo"
 
 type Props = {
   params: Promise<{ slug: string }>
@@ -33,6 +35,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description,
       images: ["/opengraph-image.png"],
     },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: ["/opengraph-image.png"],
+    },
   }
 }
 
@@ -48,6 +56,12 @@ export default async function AgentPage({ params }: Props) {
 
   return (
     <div style={{ backgroundColor: "var(--bg)", minHeight: "100vh" }}>
+      <JsonLd
+        data={breadcrumbsJsonLd([
+          ["Agents", "/agents"],
+          [agent.name],
+        ])}
+      />
       {/* Breadcrumb */}
       <div style={{ borderBottom: "1px solid var(--border)", padding: "14px 24px" }}>
         <div style={{ maxWidth: "1200px", margin: "0 auto" }}>

@@ -33,7 +33,9 @@ export function GET() {
 
   lines.push("## Paid", "")
   for (const s of paid) {
-    lines.push(`### ${s.name}: ${priceDisplay(s)} once`, "", s.description, "", `Buy: ${BASE}/skills/${s.slug}`, "")
+    const buyPath =
+      s.docsUrl?.startsWith(`${BASE}/`) ? s.docsUrl : `${BASE}/skills/${s.slug}`
+    lines.push(`### ${s.name}: ${priceDisplay(s)} once`, "", s.description, "", `Buy: ${buyPath}`, "")
   }
 
   lines.push("## Indexed listings", "")

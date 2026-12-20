@@ -1,10 +1,14 @@
 import type { Metadata } from "next"
 import Link from "next/link"
+import { pageMeta } from "@/lib/pageMeta"
+import { JsonLd } from "@/components/JsonLd"
+import { breadcrumbsJsonLd } from "@/lib/seo"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "Ship Kit: license",
   description: "One purchase, one operator, unlimited own projects. The Ship Kit license in plain language.",
-}
+  path: "/ship-kit/license",
+})
 
 const mono = "var(--font-jetbrains-mono), monospace"
 
@@ -26,6 +30,12 @@ const p: React.CSSProperties = {
 export default function ShipKitLicensePage() {
   return (
     <div style={{ backgroundColor: "var(--bg)", minHeight: "100vh", color: "var(--fg)" }}>
+      <JsonLd
+        data={breadcrumbsJsonLd([
+          ["Ship Kit", "/ship-kit"],
+          ["License"],
+        ])}
+      />
       <div style={{ maxWidth: "880px", margin: "0 auto", padding: "96px 24px" }}>
         <div
           style={{

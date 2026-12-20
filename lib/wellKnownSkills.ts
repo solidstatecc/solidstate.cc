@@ -26,6 +26,24 @@ export interface WellKnownSkill {
 
 export const wellKnownSkills: WellKnownSkill[] = [
   {
+    name: "skill-provenance",
+    rawUrl:
+      "https://raw.githubusercontent.com/solidstatecc/skill-provenance/main/skills/skill-provenance/SKILL.md",
+    catalogUrl: "https://solidstate.cc/skills/skill-provenance",
+  },
+  {
+    name: "spacex-daily-briefing",
+    rawUrl:
+      "https://raw.githubusercontent.com/solidstatecc/spacex-daily-briefing/main/skills/spacex-daily-briefing/SKILL.md",
+    catalogUrl: "https://solidstate.cc/skills/spacex-daily-briefing",
+  },
+  {
+    name: "paper-scout",
+    rawUrl:
+      "https://raw.githubusercontent.com/solidstatecc/skill-paper-scout/main/SKILL.md",
+    catalogUrl: "https://solidstate.cc/skills/paper-scout",
+  },
+  {
     name: "publish-audit",
     rawUrl:
       "https://raw.githubusercontent.com/solidstatecc/skills/main/skills/publish-audit/SKILL.md",
@@ -61,5 +79,10 @@ export function extractDescription(skillMd: string): string {
   if (!fm) return ""
   const desc = fm[1].match(/^description:\s*(.+(?:\n(?![\w-]+:)[ \t]+.+)*)/m)
   if (!desc) return ""
-  return desc[1].replace(/\s+/g, " ").trim().slice(0, 1024)
+  return desc[1]
+    .replace(/\s+/g, " ")
+    .replace(/\u2014/g, ", ")
+    .replace(/\u2013/g, "-")
+    .trim()
+    .slice(0, 1024)
 }

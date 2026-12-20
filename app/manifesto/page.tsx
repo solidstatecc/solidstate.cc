@@ -1,11 +1,15 @@
 import type { Metadata } from "next"
 import Link from "next/link"
+import { pageMeta } from "@/lib/pageMeta"
+import { JsonLd } from "@/components/JsonLd"
+import { breadcrumbsJsonLd } from "@/lib/seo"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "Manifesto",
   description:
     "Solid State exists to put AI to work. Not in a deck. Not in a pilot. In production, today.",
-}
+  path: "/manifesto",
+})
 
 // Provenance, not decoration. FOUNDED never changes. Bump REVISED only when
 // the words above the sign-off change, same commit, every time.
@@ -46,6 +50,12 @@ const SECTIONS: Array<{ heading: string; body: string }> = [
 export default function ManifestoPage() {
   return (
     <div style={{ backgroundColor: "var(--bg)", minHeight: "100vh" }}>
+      <JsonLd
+        data={breadcrumbsJsonLd([
+          ["Home", "/"],
+          ["Manifesto"],
+        ])}
+      />
       {/* Header */}
       <section
         style={{
