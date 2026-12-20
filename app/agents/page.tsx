@@ -1,12 +1,16 @@
 import type { Metadata } from "next"
 import Link from "next/link"
 import { agents, AGENT_STATS, SURFACE_LABEL } from "@/lib/agents"
+import { pageMeta } from "@/lib/pageMeta"
+import { JsonLd } from "@/components/JsonLd"
+import { breadcrumbsJsonLd, itemListJsonLd } from "@/lib/seo"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "Agent Directory",
   description:
     "The agent runtimes that run skills. What each one is, how skills install on it, and which catalog skills run there.",
-}
+  path: "/agents",
+})
 
 const mono = "var(--font-jetbrains-mono), monospace"
 const sans = "var(--font-inter), system-ui, sans-serif"
@@ -14,6 +18,19 @@ const sans = "var(--font-inter), system-ui, sans-serif"
 export default function AgentsPage() {
   return (
     <div style={{ backgroundColor: "var(--bg)", minHeight: "100vh" }}>
+      <JsonLd
+        data={[
+          breadcrumbsJsonLd([
+            ["Home", "/"],
+            ["Agents"],
+          ]),
+          itemListJsonLd(
+            "Solid State agent directory",
+            "/agents",
+            agents.map((a) => ({ name: a.name, path: `/agents/${a.slug}` }))
+          ),
+        ]}
+      />
       <section
         style={{
           maxWidth: "1200px",

@@ -1,20 +1,39 @@
 import type { Metadata } from "next"
 import { Suspense } from "react"
-import { skills, CATEGORIES, PLATFORMS } from "@/lib/skills"
+import { skills, getOriginals, CATEGORIES, PLATFORMS } from "@/lib/skills"
 import { SkillsBrowser } from "./SkillsBrowser"
+import { pageMeta } from "@/lib/pageMeta"
+import { JsonLd } from "@/components/JsonLd"
+import { breadcrumbsJsonLd, skillListJsonLd } from "@/lib/seo"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "Browse Skills",
-  description: "Browse and filter AI agent skills by runtime, including Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, and other spec-compliant agents.",
-}
+  description:
+    "Browse and filter AI agent skills by runtime, including Claude Code, Grok, Cursor, Codex, Gemini CLI, GitHub Copilot, and other spec-compliant agents.",
+  path: "/skills",
+})
 
 // Counts come from lib/skills.ts, bundled at build. Cap the edge TTL so a
 // CDN cannot keep year-old catalog counts after a deploy.
 export const revalidate = 3600
 
 export default function SkillsPage() {
+  const originals = getOriginals()
   return (
     <div style={{ backgroundColor: "var(--bg)", minHeight: "100vh" }}>
+      <JsonLd
+        data={[
+          breadcrumbsJsonLd([
+            ["Home", "/"],
+            ["Skills"],
+          ]),
+          skillListJsonLd(
+            "Solid State original skills",
+            "/skills",
+            originals
+          ),
+        ]}
+      />
       <div
         style={{
           borderBottom: "1px solid var(--bg)",

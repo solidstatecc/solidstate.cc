@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
 import {
+  glossary,
   termsByLevel,
   termsByLetter,
   ALPHABET,
@@ -8,12 +9,16 @@ import {
 } from "@/lib/glossary"
 import { LEVEL_LABEL, LEVEL_NAME } from "@/lib/types"
 import { GlossaryRow } from "@/components/GlossaryRow"
+import { pageMeta } from "@/lib/pageMeta"
+import { JsonLd } from "@/components/JsonLd"
+import { breadcrumbsJsonLd, itemListJsonLd } from "@/lib/seo"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "Glossary",
   description:
     "A working glossary of AI terms. Beginner to expert. Researched and written by Solid State.",
-}
+  path: "/glossary",
+})
 
 export default function GlossaryPage() {
   const byLetter = termsByLetter()
@@ -21,6 +26,19 @@ export default function GlossaryPage() {
 
   return (
     <div style={{ backgroundColor: "var(--bg)", minHeight: "100vh" }}>
+      <JsonLd
+        data={[
+          breadcrumbsJsonLd([
+            ["Home", "/"],
+            ["Glossary"],
+          ]),
+          itemListJsonLd(
+            "Solid State glossary",
+            "/glossary",
+            glossary.map((t) => ({ name: t.term, path: `/glossary/${t.slug}` }))
+          ),
+        ]}
+      />
       <section
         style={{
           maxWidth: "1200px",

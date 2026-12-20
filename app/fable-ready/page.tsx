@@ -16,6 +16,13 @@ export const metadata: Metadata = {
     url: "https://solidstate.cc/fable-ready",
     images: ["/opengraph-image.png"],
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Solid State fable-ready",
+    description:
+      "Fable 5 changed the rules underneath your setup. The patch, not the reading list. $49 once.",
+    images: ["/opengraph-image.png"],
+  },
 }
 
 const fableReadyProduct = productJsonLd({

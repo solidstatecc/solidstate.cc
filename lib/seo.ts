@@ -31,7 +31,7 @@ export function orgJsonLd() {
       width: 400,
       height: 400,
     },
-    sameAs: ["https://github.com/solidstatecc"],
+    sameAs: ["https://github.com/solidstatecc", "https://x.com/solidstate_cc"],
     description:
       "AI agent skills marketplace. A skill is packaged judgment. Sourced, licensed, no fake installs.",
   }
@@ -47,7 +47,7 @@ export function websiteJsonLd() {
     url: SITE_URL,
     publisher: { "@id": ORG_ID },
     description:
-      "Browse, install, and publish skills for any agent runtime: Claude Code, Hermes Agent, OpenClaw, NemoClaw, Antigravity.",
+      "Browse, install, and publish skills for any agent runtime: Claude Code, Grok, Cursor, Codex, and other spec-compliant agents.",
   }
 }
 
@@ -145,17 +145,30 @@ export function productJsonLd(p: {
 
 /** Source pack page → ItemList of its skill pages. */
 export function skillListJsonLd(name: string, path: string, items: Skill[]) {
+  return itemListJsonLd(
+    name,
+    path,
+    items.map((s) => ({ name: s.name, path: `/skills/${s.slug}` }))
+  )
+}
+
+/** Generic ItemList for hub pages. Keep lists short enough to stay readable. */
+export function itemListJsonLd(
+  name: string,
+  path: string,
+  items: Array<{ name: string; path: string }>
+) {
   return {
     "@context": "https://schema.org",
     "@type": "ItemList",
     name,
     url: `${SITE_URL}${path}`,
     numberOfItems: items.length,
-    itemListElement: items.map((s, i) => ({
+    itemListElement: items.map((item, i) => ({
       "@type": "ListItem",
       position: i + 1,
-      name: s.name,
-      url: `${SITE_URL}/skills/${s.slug}`,
+      name: item.name,
+      url: `${SITE_URL}${item.path}`,
     })),
   }
 }

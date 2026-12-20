@@ -13,6 +13,13 @@ export const metadata: Metadata = {
     url: "https://solidstate.cc/ai-visibility",
     images: ["/opengraph-image.png"],
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Solid State: AI Visibility Scorecard",
+    description:
+      "We ran our own kit on ourselves. 0 of 20 discovery citations across five AI engines, dated and unedited. The honest proof.",
+    images: ["/opengraph-image.png"],
+  },
 }
 
 const mono = "var(--font-jetbrains-mono), monospace"

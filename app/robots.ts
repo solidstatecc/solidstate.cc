@@ -6,9 +6,12 @@ import type { MetadataRoute } from "next"
 const AI_SEARCH_BOTS = [
   "GPTBot",
   "ChatGPT-User",
+  "OAI-SearchBot",
   "ClaudeBot",
+  "Claude-User",
   "anthropic-ai",
   "PerplexityBot",
+  "Perplexity-User",
   "Google-Extended",
   "Bingbot",
 ]
@@ -27,6 +30,9 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/api/"],
       })),
     ],
-    sitemap: "https://solidstate.cc/sitemap.xml",
+    sitemap: [
+      "https://solidstate.cc/sitemap.xml",
+      "https://solidstate.cc/docs/sitemap.xml",
+    ],
   }
 }

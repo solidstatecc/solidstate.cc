@@ -1,12 +1,16 @@
 import type { Metadata } from "next"
 import { officialMakers, OFFICIAL_STATS, type OfficialMaker } from "@/lib/official"
 import { officialExtras, OFFICIAL_EXTRAS_STATS, type OfficialExtra } from "@/lib/officialExtras"
+import { pageMeta } from "@/lib/pageMeta"
+import { JsonLd } from "@/components/JsonLd"
+import { breadcrumbsJsonLd } from "@/lib/seo"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "Official Makers",
   description:
     "Official agent skills from the companies that build the technology, the makers teaching you how to use their product. Indexed from skills.sh.",
-}
+  path: "/official",
+})
 
 // Match /skills: refresh maker and skill counts within an hour of a deploy.
 export const revalidate = 3600
@@ -26,6 +30,12 @@ const TOTAL_SKILLS = OFFICIAL_STATS.totalSkills + OFFICIAL_EXTRAS_STATS.totalSki
 export default function OfficialPage() {
   return (
     <div style={{ backgroundColor: "var(--bg)", minHeight: "100vh" }}>
+      <JsonLd
+        data={breadcrumbsJsonLd([
+          ["Home", "/"],
+          ["Official makers"],
+        ])}
+      />
       <section
         style={{
           maxWidth: "1200px",

@@ -16,6 +16,13 @@ export const metadata: Metadata = {
     url: "https://solidstate.cc/ship-kit",
     images: ["/opengraph-image.png"],
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Solid State Ship Kit",
+    description:
+      "Turn an agent into a product team that ships. Orchestrator + project memory + six skills. $99 once.",
+    images: ["/opengraph-image.png"],
+  },
 }
 
 const shipKitProduct = productJsonLd({

@@ -1,11 +1,15 @@
 import type { Metadata } from "next"
 import { audits } from "@/lib/audits"
+import { pageMeta } from "@/lib/pageMeta"
+import { JsonLd } from "@/components/JsonLd"
+import { breadcrumbsJsonLd } from "@/lib/seo"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "Security Audits",
   description:
     "Security audit verdicts for indexed agent skills, from Gen Agent Trust Hub, Socket, and Snyk. Mirrored from skills.sh.",
-}
+  path: "/audits",
+})
 
 const mono = "var(--font-jetbrains-mono), monospace"
 
@@ -26,6 +30,12 @@ function genColor(v: string) {
 export default function AuditsPage() {
   return (
     <div style={{ backgroundColor: "var(--bg)", minHeight: "100vh" }}>
+      <JsonLd
+        data={breadcrumbsJsonLd([
+          ["Home", "/"],
+          ["Security audits"],
+        ])}
+      />
       <section
         style={{
           maxWidth: "1100px",

@@ -1,8 +1,20 @@
+import type { Metadata } from "next"
 import Link from "next/link"
 import { skills, getFeaturedSkills, getTopByCategory, STATS } from "@/lib/skills"
 import { getRankedAgents, AGENT_STATS, SURFACE_LABEL } from "@/lib/agents"
 import { priceDisplay } from "@/lib/x402"
 import { formatInstalls, isClawhubSource } from "@/lib/format"
+import { pageMeta } from "@/lib/pageMeta"
+
+export const metadata: Metadata = {
+  ...pageMeta({
+    title: "Solid State: AI Agent Skills Marketplace",
+    description:
+      "A skill is packaged judgment. Browse, install, and publish skills for any agent runtime: Claude Code, Grok, Cursor, Codex, and other spec-compliant agents. No fake installs.",
+    path: "/",
+  }),
+  title: { absolute: "Solid State: AI Agent Skills Marketplace" },
+}
 
 const BOARD_CATEGORIES = ["Engineering", "Marketing", "Productivity", "Design & UI"]
 
