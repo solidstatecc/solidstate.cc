@@ -25,7 +25,7 @@ export async function createBeehiivSubscription(email: string): Promise<BeehiivR
       body: JSON.stringify({
         email,
         reactivate_existing: true,
-        send_welcome_email: false,
+        send_welcome_email: true,
         utm_source: "solidstate.cc",
         utm_medium: "website",
         referring_site: "https://solidstate.cc",
