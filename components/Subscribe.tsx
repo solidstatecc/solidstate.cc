@@ -1,8 +1,13 @@
-// Email capture. Plain GET form to the beehiiv subscribe page, which takes
-// the address as a query param and finishes the signup there. No API key,
-// no client JS, no table to maintain. Swap for the beehiiv API when the
-// list earns it.
+"use client"
+
+import { useState } from "react"
+import { isValidEmail, normalizeEmail } from "@/lib/subscribe"
+
+// Email capture. The address goes to /api/subscribe, which adds it to the
+// beehiiv list. The visitor stays on solidstate.cc.
 const mono = "var(--font-jetbrains-mono), monospace"
+
+type FormState = "idle" | "submitting" | "success" | "error"
 
 export function Subscribe({
   line = "New skills, when they ship.",
@@ -11,11 +16,50 @@ export function Subscribe({
   line?: string
   sub?: string
 }) {
+  const [state, setState] = useState<FormState>("idle")
+  const [message, setMessage] = useState<string | null>(null)
+
+  async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
+    e.preventDefault()
+    const form = e.currentTarget
+    const data = new FormData(form)
+    const email = normalizeEmail(data.get("email"))
+    const leaveBlank = data.get("ss_leave_blank")
+
+    if (!isValidEmail(email)) {
+      setState("error")
+      setMessage("Use a valid email address.")
+      return
+    }
+
+    setState("submitting")
+    setMessage(null)
+
+    try {
+      const res = await fetch("/api/subscribe", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ email, ss_leave_blank: leaveBlank }),
+      })
+      const payload = await res.json().catch(() => ({ error: null, already: false }))
+      if (!res.ok) {
+        setState("error")
+        setMessage(payload.error || "Could not add that email. Try again.")
+        return
+      }
+      setState("success")
+      setMessage(payload.already ? "You're already on the list." : "You're on the list.")
+    } catch {
+      setState("error")
+      setMessage("Network error. Try again.")
+    }
+  }
+
+  const busy = state === "submitting"
+
   return (
     <form
-      action="https://solidstate.beehiiv.com/subscribe"
-      method="get"
-      target="_blank"
+      onSubmit={handleSubmit}
       style={{
         border: "1px solid var(--border)",
         padding: "24px",
@@ -30,46 +74,92 @@ export function Subscribe({
         <div style={{ fontFamily: mono, fontSize: "14px", fontWeight: 700, color: "var(--fg)" }}>{line}</div>
         <div style={{ fontSize: "13px", color: "var(--ink-4)", marginTop: "6px", lineHeight: 1.5 }}>{sub}</div>
       </div>
-      <div style={{ display: "flex", gap: "8px", flex: "1 1 300px", minWidth: 0 }}>
-        <input
-          type="email"
-          name="email"
-          required
-          placeholder="you@domain.com"
-          aria-label="Email address"
-          autoComplete="email"
+      {state === "success" ? (
+        <p
+          role="status"
           style={{
-            flex: 1,
-            minWidth: 0,
+            flex: "1 1 300px",
+            margin: 0,
             fontFamily: mono,
             fontSize: "13px",
-            padding: "11px 12px",
-            backgroundColor: "var(--bg)",
             color: "var(--fg)",
-            border: "1px solid var(--border)",
-            borderRadius: 0,
-          }}
-        />
-        <input type="hidden" name="utm_source" value="solidstate.cc" />
-        <button
-          type="submit"
-          style={{
-            fontFamily: mono,
-            fontSize: "12px",
-            fontWeight: 700,
-            letterSpacing: "0.06em",
-            textTransform: "uppercase",
-            padding: "11px 18px",
-            backgroundColor: "var(--fg)",
-            color: "var(--bg)",
-            border: "1px solid var(--fg)",
-            cursor: "pointer",
-            whiteSpace: "nowrap",
           }}
         >
-          Subscribe →
-        </button>
-      </div>
+          {message}
+        </p>
+      ) : (
+        <div style={{ display: "flex", flexDirection: "column", gap: "8px", flex: "1 1 300px", minWidth: 0 }}>
+          <div style={{ display: "flex", gap: "8px", minWidth: 0 }}>
+            <input
+              type="email"
+              name="email"
+              required
+              placeholder="you@domain.com"
+              aria-label="Email address"
+              autoComplete="email"
+              disabled={busy}
+              style={{
+                flex: 1,
+                minWidth: 0,
+                fontFamily: mono,
+                fontSize: "13px",
+                padding: "11px 12px",
+                backgroundColor: "var(--bg)",
+                color: "var(--fg)",
+                border: "1px solid var(--border)",
+                borderRadius: 0,
+              }}
+            />
+            <input
+              type="text"
+              name="ss_leave_blank"
+              tabIndex={-1}
+              autoComplete="off"
+              aria-hidden="true"
+              style={{
+                position: "absolute",
+                left: "-9999px",
+                width: "1px",
+                height: "1px",
+                opacity: 0,
+              }}
+            />
+            <button
+              type="submit"
+              disabled={busy}
+              style={{
+                fontFamily: mono,
+                fontSize: "12px",
+                fontWeight: 700,
+                letterSpacing: "0.06em",
+                textTransform: "uppercase",
+                padding: "11px 18px",
+                backgroundColor: "var(--fg)",
+                color: "var(--bg)",
+                border: "1px solid var(--fg)",
+                cursor: busy ? "wait" : "pointer",
+                opacity: busy ? 0.7 : 1,
+                whiteSpace: "nowrap",
+              }}
+            >
+              {busy ? "Subscribing" : "Subscribe →"}
+            </button>
+          </div>
+          {message ? (
+            <p
+              role="alert"
+              style={{
+                margin: 0,
+                fontFamily: mono,
+                fontSize: "12px",
+                color: "var(--muted)",
+              }}
+            >
+              {message}
+            </p>
+          ) : null}
+        </div>
+      )}
     </form>
   )
 }
