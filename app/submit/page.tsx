@@ -1,14 +1,24 @@
 import type { Metadata } from "next"
 import { SubmitForm } from "./SubmitForm"
+import { pageMeta } from "@/lib/pageMeta"
+import { JsonLd } from "@/components/JsonLd"
+import { breadcrumbsJsonLd } from "@/lib/seo"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "Submit a Skill",
   description: "Submit your AI agent skill to the Solid State registry for review.",
-}
+  path: "/submit",
+})
 
 export default function SubmitPage() {
   return (
     <div style={{ backgroundColor: "var(--bg)", minHeight: "100vh" }}>
+      <JsonLd
+        data={breadcrumbsJsonLd([
+          ["Home", "/"],
+          ["Submit a skill"],
+        ])}
+      />
       {/* Header */}
       <div
         style={{

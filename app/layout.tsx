@@ -33,8 +33,8 @@ export const metadata: Metadata = {
     template: "%s | Solid State",
   },
   description:
-    "A skill is packaged judgment. Browse, install, and publish skills for any agent runtime: Claude Code, OpenClaw, NemoClaw, Antigravity. No fake installs.",
-  keywords: ["AI agent skills", "Claude skills", "Claude Code", "OpenClaw", "NemoClaw", "Antigravity", "skills marketplace", "agent tools"],
+    "A skill is packaged judgment. Browse, install, and publish skills for any agent runtime: Claude Code, Grok, Cursor, Codex, and other spec-compliant agents. No fake installs.",
+  keywords: ["AI agent skills", "Claude skills", "Claude Code", "Grok", "Cursor", "Codex", "OpenClaw", "skills marketplace", "agent tools"],
   metadataBase: new URL("https://solidstate.cc"),
   alternates: {
     // Self-referencing canonical on every route. Relative "./" resolves

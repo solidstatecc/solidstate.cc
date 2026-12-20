@@ -2,8 +2,9 @@
 //
 // Spec: github.com/cloudflare/agent-skills-discovery-rfc
 // Serves:
-//   GET /.well-known/skills/index.json      → discovery index
-//   GET /.well-known/skills/{name}/SKILL.md → skill instructions
+//   GET /.well-known/skills/index.json           → discovery index
+//   GET /.well-known/skills/{name}/SKILL.md      → skill instructions
+//   GET /.well-known/skills/{name}/{file}        → other declared runtime files
 //
 // Verified consumer: Hermes Agent.
 //   hermes skills search https://solidstate.cc --source well-known
@@ -19,6 +20,10 @@ import {
   wellKnownSkills,
   getWellKnownSkill,
   extractDescription,
+  skillMdUrl,
+  skillFileUrl,
+  resolveSkillFile,
+  contentTypeForSkillFile,
 } from "@/lib/wellKnownSkills"
 
 // force-dynamic: the ISR'd index.json froze on Vercel (cache survives deploys)
@@ -32,7 +37,7 @@ const CORS_HEADERS: Record<string, string> = {
   "Cache-Control": "public, max-age=3600",
 }
 
-async function fetchSkillMd(rawUrl: string): Promise<string | null> {
+async function fetchSkillFile(rawUrl: string): Promise<string | null> {
   try {
     const res = await fetch(rawUrl, { next: { revalidate: 3600 } })
     if (!res.ok) return null
@@ -52,12 +57,12 @@ export async function GET(
   if (path.length === 1 && path[0] === "index.json") {
     const entries = await Promise.all(
       wellKnownSkills.map(async (s) => {
-        const md = await fetchSkillMd(s.rawUrl)
+        const md = await fetchSkillFile(skillMdUrl(s))
         if (!md) return null
         return {
           name: s.name,
           description: extractDescription(md),
-          files: ["SKILL.md"],
+          files: s.files,
         }
       })
     )
@@ -67,8 +72,8 @@ export async function GET(
     return NextResponse.json({ skills }, { headers: CORS_HEADERS })
   }
 
-  // GET /.well-known/skills/{name}/SKILL.md
-  if (path.length === 2 && path[1] === "SKILL.md") {
+  // GET /.well-known/skills/{name}/{file}
+  if (path.length >= 2) {
     const skill = getWellKnownSkill(path[0])
     if (!skill) {
       return NextResponse.json(
@@ -76,18 +81,26 @@ export async function GET(
         { status: 404, headers: CORS_HEADERS }
       )
     }
-    const md = await fetchSkillMd(skill.rawUrl)
-    if (!md) {
+    const requested = path.slice(1).join("/")
+    const file = resolveSkillFile(skill, requested)
+    if (!file) {
+      return NextResponse.json(
+        { error: "file not found" },
+        { status: 404, headers: CORS_HEADERS }
+      )
+    }
+    const body = await fetchSkillFile(skillFileUrl(skill, file))
+    if (!body) {
       return NextResponse.json(
         { error: "upstream unavailable" },
         { status: 502, headers: CORS_HEADERS }
       )
     }
-    return new NextResponse(md, {
+    return new NextResponse(body, {
       headers: {
         ...CORS_HEADERS,
-        "Content-Type": "text/markdown; charset=utf-8",
-        "X-Canonical-Source": skill.rawUrl,
+        "Content-Type": contentTypeForSkillFile(file),
+        "X-Canonical-Source": skillFileUrl(skill, file),
       },
     })
   }

@@ -31,6 +31,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description: term.short,
       images: ["/opengraph-image.png"],
     },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description: term.short,
+      images: ["/opengraph-image.png"],
+    },
   }
 }
 

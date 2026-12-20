@@ -16,6 +16,13 @@ export const metadata: Metadata = {
     url: "https://solidstate.cc/ai-seo-kit",
     images: ["/opengraph-image.png"],
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Solid State AI SEO Kit",
+    description:
+      "Audit your AI search visibility, patch the gaps, verify the fix. Nine skills, one proof run, dated verdicts. $149 once.",
+    images: ["/opengraph-image.png"],
+  },
 }
 
 const aiSeoKitProduct = productJsonLd({
