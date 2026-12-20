@@ -3,7 +3,12 @@ import { readFileSync } from "node:fs"
 import { describe, it } from "node:test"
 import { buildLlmsFull, buildLlmsIndex } from "../lib/llms"
 import { getOriginals } from "../lib/skills"
-import { wellKnownSkills } from "../lib/wellKnownSkills"
+import {
+  wellKnownSkills,
+  extractDescription,
+  resolveSkillFile,
+  skillMdUrl,
+} from "../lib/wellKnownSkills"
 import robots from "../app/robots"
 import { breadcrumbsJsonLd } from "../lib/seo"
 
@@ -46,21 +51,53 @@ describe("AI discovery files", () => {
     assert.deepEqual(names, FREE_ORIGINALS)
     for (const skill of wellKnownSkills) {
       assert.equal(skill.name, skill.catalogUrl.split("/").pop())
-      assert.match(skill.rawUrl, /SKILL\.md$/)
+      assert.equal(skill.files[0], "SKILL.md")
+      assert.match(skillMdUrl(skill), /SKILL\.md$/)
     }
-    const rawByName = Object.fromEntries(wellKnownSkills.map((s) => [s.name, s.rawUrl]))
+    const byName = Object.fromEntries(wellKnownSkills.map((s) => [s.name, s]))
     assert.equal(
-      rawByName["skill-provenance"],
+      skillMdUrl(byName["skill-provenance"]),
       "https://raw.githubusercontent.com/solidstatecc/skill-provenance/main/skills/skill-provenance/SKILL.md"
     )
     assert.equal(
-      rawByName["spacex-daily-briefing"],
+      skillMdUrl(byName["spacex-daily-briefing"]),
       "https://raw.githubusercontent.com/solidstatecc/spacex-daily-briefing/main/skills/spacex-daily-briefing/SKILL.md"
     )
     assert.equal(
-      rawByName["paper-scout"],
+      skillMdUrl(byName["paper-scout"]),
       "https://raw.githubusercontent.com/solidstatecc/skill-paper-scout/main/SKILL.md"
     )
+    assert.deepEqual(byName["paper-scout"].files, [
+      "SKILL.md",
+      "references/recipes.md",
+      "scripts/scout.py",
+    ])
+    assert.deepEqual(byName["spacex-daily-briefing"].files, [
+      "SKILL.md",
+      "assets/brief-template.md",
+      "references/grok-tool-calls.md",
+      "references/sources-and-queries.md",
+    ])
+    assert.equal(resolveSkillFile(byName["paper-scout"], "../SKILL.md"), undefined)
+    assert.equal(resolveSkillFile(byName["paper-scout"], "scripts/scout.py"), "scripts/scout.py")
+  })
+
+  it("strips YAML folded markers from well-known descriptions", () => {
+    const folded = [
+      "---",
+      "name: paper-scout",
+      "description: >-",
+      "  Find and verify real research papers.",
+      "  Use for literature tasks.",
+      "---",
+      "",
+      "Body",
+    ].join("\n")
+    assert.equal(
+      extractDescription(folded),
+      "Find and verify real research papers. Use for literature tasks."
+    )
+    assert.doesNotMatch(extractDescription(folded), /^>-/)
   })
 
   it("puts a Home URL on hub breadcrumbs", () => {
