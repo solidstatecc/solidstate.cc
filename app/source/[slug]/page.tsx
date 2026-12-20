@@ -7,6 +7,7 @@ import { CopyButton } from "@/components/CopyButton"
 import { SkillCard } from "@/components/SkillCard"
 import { JsonLd } from "@/components/JsonLd"
 import { skillListJsonLd } from "@/lib/seo"
+import { pageMeta } from "@/lib/pageMeta"
 
 type Props = {
   params: Promise<{ slug: string }>
@@ -20,27 +21,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
   const group = getSourceBySlug(slug)
   if (!group) return {}
-  const title = `${group.source}: skill pack`
-  const description = `All ${group.skills.length} agent skills from ${group.source}, indexed on Solid State. One install command, every skill listed.`
-  return {
-    title,
-    description,
-    alternates: { canonical: `/source/${group.slug}` },
-    openGraph: {
-      type: "website",
-      siteName: "Solid State",
-      url: `https://solidstate.cc/source/${group.slug}`,
-      title,
-      description,
-      images: ["/opengraph-image.png"],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title,
-      description,
-      images: ["/opengraph-image.png"],
-    },
-  }
+  return pageMeta({
+    title: `${group.source}: skill pack`,
+    description: `All ${group.skills.length} agent skills from ${group.source}, indexed on Solid State. One install command, every skill listed.`,
+    path: `/source/${group.slug}`,
+  })
 }
 
 const mono = "var(--font-jetbrains-mono), monospace"

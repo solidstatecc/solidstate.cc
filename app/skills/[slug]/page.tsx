@@ -12,6 +12,7 @@ import { CopyButton } from "@/components/CopyButton"
 import { SkillCard } from "@/components/SkillCard"
 import { JsonLd } from "@/components/JsonLd"
 import { skillJsonLd, breadcrumbsJsonLd } from "@/lib/seo"
+import { pageMeta } from "@/lib/pageMeta"
 
 type Props = {
   params: Promise<{ slug: string }>
@@ -27,26 +28,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
   const skill = getSkillBySlug(slug)
   if (!skill) return {}
-  const title = `${skill.name}: AI agent skill`
-  return {
-    title,
+  return pageMeta({
+    title: `${skill.name}: AI agent skill`,
     description: skill.description,
-    alternates: { canonical: `/skills/${skill.slug}` },
-    openGraph: {
-      type: "website",
-      siteName: "Solid State",
-      url: `https://solidstate.cc/skills/${skill.slug}`,
-      title,
-      description: skill.description,
-      images: ["/opengraph-image.png"],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title,
-      description: skill.description,
-      images: ["/opengraph-image.png"],
-    },
-  }
+    path: `/skills/${skill.slug}`,
+  })
 }
 
 export default async function SkillDetailPage({ params }: Props) {

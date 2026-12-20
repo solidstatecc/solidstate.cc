@@ -11,9 +11,13 @@ export function pageMeta(opts: {
   description: string
   path: string
   type?: "website" | "article"
+  ogTitle?: string
+  ogDescription?: string
 }): Metadata {
   const path = opts.path === "/" ? "/" : opts.path
   const url = path === "/" ? "https://solidstate.cc" : `https://solidstate.cc${path}`
+  const ogTitle = opts.ogTitle ?? opts.title
+  const ogDescription = opts.ogDescription ?? opts.description
 
   return {
     title: opts.title,
@@ -23,14 +27,14 @@ export function pageMeta(opts: {
       type: opts.type ?? "website",
       siteName: "Solid State",
       url,
-      title: opts.title,
-      description: opts.description,
+      title: ogTitle,
+      description: ogDescription,
       images: [OG_IMAGE],
     },
     twitter: {
       card: "summary_large_image",
-      title: opts.title,
-      description: opts.description,
+      title: ogTitle,
+      description: ogDescription,
       images: [OG_IMAGE],
     },
   }
