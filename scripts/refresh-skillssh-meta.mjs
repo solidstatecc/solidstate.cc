@@ -13,7 +13,10 @@
 // Needs GITHUB_TOKEN in CI. The script never pushes.
 
 import { execFileSync } from "node:child_process"
-import { readFileSync, writeFileSync } from "node:fs"
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs"
+import { tmpdir } from "node:os"
+import { join } from "node:path"
+import { historicalSkillPaths, matchSkillFolder, skillFolders } from "./skill-folder-match.mjs"
 
 const FILE = new URL("../lib/skillsSh.ts", import.meta.url)
 const DRY = process.argv.includes("--dry")
@@ -112,70 +115,11 @@ function parseFrontmatter(md) {
   const block = m[1]
   const top = block.match(/^version:\s*["']?([^\s"']+)["']?\s*$/m)
   const nested = block.match(/^metadata:\s*$[\s\S]*?^\s+version:\s*["']?([^\s"']+)["']?\s*$/m)
-  return { version: asVersion(top?.[1] || nested?.[1] || "") }
-}
-
-function isIgnoredSkillPath(path) {
-  return (
-    path.startsWith("tests/") ||
-    path.includes("/tests/") ||
-    path.includes("/testdata/") ||
-    /(^|\/)\.(?!github\/)/.test(path)
-  )
-}
-
-function canonicalScore(path) {
-  let score = 0
-  if (path.startsWith("skills/")) score += 50
-  else if (path.startsWith("plugin/skills/")) score += 40
-  else if (path.startsWith(".github/plugins/") && path.includes("/skills/")) score += 30
-  else if (path.includes("/skills/")) score += 20
-  if (path.startsWith("plugins/")) score -= 10
-  score -= path.split("/").length
-  return score
-}
-
-function skillFolders(tree) {
-  const folders = []
-  for (const item of tree) {
-    if (item.type !== "blob" || typeof item.path !== "string") continue
-    if (item.path !== "SKILL.md" && !item.path.endsWith("/SKILL.md")) continue
-    if (isIgnoredSkillPath(item.path)) continue
-    const folder = item.path === "SKILL.md" ? "" : item.path.slice(0, -"/SKILL.md".length)
-    folders.push({ folder, skillMd: item.path, base: folder.split("/").pop() || "" })
+  const name = block.match(/^name:\s*["']?([^\n"']+)["']?\s*$/m)
+  return {
+    version: asVersion(top?.[1] || nested?.[1] || ""),
+    name: name ? name[1].trim() : null,
   }
-  return folders
-}
-
-function pickCanonical(matches) {
-  if (matches.length === 1) return matches[0]
-  if (matches.length === 0) return null
-  const ranked = [...matches].sort((a, b) => canonicalScore(b.skillMd) - canonicalScore(a.skillMd))
-  if (canonicalScore(ranked[0].skillMd) === canonicalScore(ranked[1].skillMd)) return null
-  return ranked[0]
-}
-
-function slugAliases(slug, repo) {
-  const aliases = [slug]
-  if (repo && slug.startsWith(`${repo}-`)) aliases.push(slug.slice(repo.length + 1))
-  if (slug.startsWith("vercel-")) aliases.push(slug.slice("vercel-".length))
-  const cut = slug.indexOf("-")
-  if (cut > 0) aliases.push(slug.slice(cut + 1))
-  return [...new Set(aliases.filter(Boolean))]
-}
-
-function matchSkillFolder(tree, slug, repo) {
-  const folders = skillFolders(tree)
-  for (const alias of slugAliases(slug, repo)) {
-    const picked = pickCanonical(folders.filter((f) => f.base === alias))
-    if (picked) return { folder: picked.folder, skillMd: picked.skillMd, matches: 1 }
-  }
-  const prefixed = pickCanonical(
-    folders.filter((f) => slug.startsWith(`${f.base}-`) || f.base.startsWith(`${slug}-`))
-  )
-  if (prefixed) return { folder: prefixed.folder, skillMd: prefixed.skillMd, matches: 1 }
-  const exact = folders.filter((f) => f.base === slug).length
-  return { folder: null, skillMd: null, matches: exact }
 }
 
 function field(block, key) {
@@ -242,14 +186,137 @@ async function lastCommitDate(full, branch, folder) {
   return asDate(date.slice(0, 10))
 }
 
-async function readSkillVersion(full, branch, skillMd) {
-  const url = `https://raw.githubusercontent.com/${full}/${encodeURIComponent(branch)}/${skillMd}`
+async function lastCommitOnPath(full, path) {
+  const url =
+    `https://api.github.com/repos/${full}/commits?path=${encodeURIComponent(path)}&per_page=1`
+  const res = await getJson(url, githubHeaders())
+  const row = Array.isArray(res.json) ? res.json[0] : null
+  const date = row?.commit?.committer?.date
+  if (res.status !== 200 || typeof date !== "string") return null
+  return { date: asDate(date.slice(0, 10)), sha: row.sha, parent: row.parents?.[0]?.sha || null }
+}
+
+async function readRaw(full, ref, path) {
+  const url = `https://raw.githubusercontent.com/${full}/${encodeURIComponent(ref)}/${path}`
   const res = await fetch(url, {
-    headers: { "user-agent": "solidstate.cc catalog refresh" },
+    headers: {
+      "user-agent": "solidstate.cc catalog refresh",
+      ...(TOKEN ? { authorization: `Bearer ${TOKEN}` } : {}),
+    },
     signal: AbortSignal.timeout(20000),
   })
   if (!res.ok) return null
-  return parseFrontmatter(await res.text()).version
+  return res.text()
+}
+
+async function readSkillVersion(full, branch, skillMd) {
+  if (!skillMd) return null
+  const text = await readRaw(full, branch, skillMd)
+  return text ? parseFrontmatter(text).version : null
+}
+
+async function loadSkillNames(full, branch, tree, cache) {
+  if (cache.has(full)) return cache.get(full)
+  const names = new Map()
+  const folders = [
+    ...skillFolders(tree),
+    ...skillFolders(tree, { includeAgentDirs: true }),
+  ]
+  const seen = new Set()
+  for (const folder of folders) {
+    if (seen.has(folder.skillMd)) continue
+    seen.add(folder.skillMd)
+    const text = await readRaw(full, branch, folder.skillMd)
+    await sleep(30)
+    const name = text ? parseFrontmatter(text).name : null
+    if (name) names.set(folder.skillMd, name)
+  }
+  cache.set(full, names)
+  return names
+}
+
+async function historicalUpdatedAt(full, slug) {
+  let best = null
+  for (const path of historicalSkillPaths(slug)) {
+    const hit = await lastCommitOnPath(full, path)
+    await sleep(40)
+    if (hit?.date && (!best || hit.date > best)) best = hit.date
+  }
+  return best
+}
+
+async function historicalSkillMdPaths(full, cache) {
+  if (cache.has(full)) return cache.get(full)
+  const paths = new Set()
+  for (const root of ["skills", ".claude/skills", ".github/plugins"]) {
+    const list = await getJson(
+      `https://api.github.com/repos/${full}/commits?path=${encodeURIComponent(root)}&per_page=30`,
+      githubHeaders()
+    )
+    await sleep(40)
+    if (list.status !== 200 || !Array.isArray(list.json)) continue
+    for (const commit of list.json) {
+      const detail = await getJson(
+        `https://api.github.com/repos/${full}/commits/${commit.sha}`,
+        githubHeaders()
+      )
+      await sleep(30)
+      for (const file of detail.json?.files || []) {
+        if (typeof file.filename === "string" && file.filename.endsWith("SKILL.md")) paths.add(file.filename)
+        if (typeof file.previous_filename === "string" && file.previous_filename.endsWith("SKILL.md")) {
+          paths.add(file.previous_filename)
+        }
+      }
+    }
+  }
+  const found = [...paths]
+  cache.set(full, found)
+  return found
+}
+
+function deletedSkillMdPaths(full, cache) {
+  if (cache.has(`deleted:${full}`)) return cache.get(`deleted:${full}`)
+  const dir = mkdtempSync(join(tmpdir(), "solidstate-skill-history-"))
+  const remote = TOKEN
+    ? `https://x-access-token:${TOKEN}@github.com/${full}.git`
+    : `https://github.com/${full}.git`
+  try {
+    execFileSync("git", ["clone", "--bare", "--filter=blob:none", remote, dir], {
+      stdio: ["ignore", "ignore", "pipe"],
+    })
+    const out = execFileSync(
+      "git",
+      ["-C", dir, "log", "--all", "--diff-filter=D", "--name-only", "--pretty=format:", "--", "SKILL.md", "**/SKILL.md"],
+      { encoding: "utf8" }
+    )
+    const paths = [...new Set(out.split("\n").map((line) => line.trim()).filter((line) => line.endsWith("SKILL.md")))]
+    cache.set(`deleted:${full}`, paths)
+    return paths
+  } catch {
+    cache.set(`deleted:${full}`, [])
+    return []
+  } finally {
+    rmSync(dir, { recursive: true, force: true })
+  }
+}
+
+async function historicalNameUpdatedAt(full, slug, cache, nameCache) {
+  const paths = [...new Set([...(await historicalSkillMdPaths(full, cache)), ...deletedSkillMdPaths(full, cache)])]
+  let best = null
+  for (const path of paths) {
+    const hit = await lastCommitOnPath(full, path)
+    await sleep(40)
+    if (!hit?.date) continue
+    let name = nameCache.get(`${full}:${path}`)
+    if (name === undefined) {
+      let text = await readRaw(full, hit.sha, path)
+      if (!text && hit.parent) text = await readRaw(full, hit.parent, path)
+      name = text ? parseFrontmatter(text).name : null
+      nameCache.set(`${full}:${path}`, name)
+    }
+    if (name === slug && (!best || hit.date > best)) best = hit.date
+  }
+  return best
 }
 
 async function scrapeFirstSeen(path) {
@@ -298,6 +365,9 @@ async function main() {
   const firstSeenMiss = []
   let updated = 0
   const patches = new Map()
+  const nameCache = new Map()
+  const historyCache = new Map()
+  const historyNameCache = new Map()
 
   for (const row of rows) {
     if (!row.path) continue
@@ -318,9 +388,17 @@ async function main() {
       const repo = repoCache.get(row.github.full)
       if (repo?.ok) {
         patch.stars = repo.stars
-        const matched = matchSkillFolder(repo.tree, row.github.skill, row.github.repo)
+        let matched = matchSkillFolder(repo.tree, row.github.skill, row.github.repo)
         if (!matched.folder && matched.folder !== "") {
-          unmatched.push(`${row.path} (${matched.matches ?? 0} SKILL.md matches)`)
+          const names = await loadSkillNames(row.github.full, repo.branch, repo.tree, nameCache)
+          matched = matchSkillFolder(repo.tree, row.github.skill, row.github.repo, names)
+        }
+        if (!matched.folder && matched.folder !== "") {
+          const historical =
+            (await historicalUpdatedAt(row.github.full, row.github.skill)) ||
+            (await historicalNameUpdatedAt(row.github.full, row.github.skill, historyCache, historyNameCache))
+          if (historical) patch.updatedAt = historical
+          else unmatched.push(`${row.path} (${matched.matches ?? 0} SKILL.md matches)`)
           if (row.version === "0.0.0") patch.version = "see upstream"
         } else {
           const folder = matched.folder

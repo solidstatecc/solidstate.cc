@@ -69,6 +69,15 @@ describe("skills catalog", () => {
     assert.ok(postgres.updatedAt)
     assert.ok(supabase.updatedAt)
   })
+
+  it("keeps an updated date on listings whose GitHub folder name differs", () => {
+    const taste = getSkillBySlug("leonxlnx-taste-skill-design-taste-frontend")
+    const polish = getSkillBySlug("pbakaus-impeccable-polish")
+    const renamed = getSkillBySlug("leonxlnx-taste-skill-minimalist-ui")
+    assert.ok(taste?.updatedAt)
+    assert.ok(polish?.updatedAt)
+    assert.ok(renamed?.updatedAt)
+  })
 })
 
 describe("clawhub listings", () => {
