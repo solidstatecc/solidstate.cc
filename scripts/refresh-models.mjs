@@ -29,7 +29,7 @@ const DRY = process.argv.includes("--dry")
 const OUT_JSON = new URL("../public/data/models.json", import.meta.url)
 const OUT_META = new URL("../lib/modelsMeta.ts", import.meta.url)
 
-const res = await fetch(API)
+const res = await fetch(API, { signal: AbortSignal.timeout(20000) })
 if (!res.ok) {
   console.error(`models.dev fetch failed: ${res.status}`)
   process.exit(1)
