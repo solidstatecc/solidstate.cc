@@ -33,7 +33,10 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
 
 async function fetchStats(owner, slug, attempt = 0) {
   const url = `${API}/${encodeURIComponent(slug)}?owner=${encodeURIComponent(owner)}`
-  const res = await fetch(url, { headers: { accept: "application/json" } })
+  const res = await fetch(url, {
+    headers: { accept: "application/json" },
+    signal: AbortSignal.timeout(15000),
+  })
   if (res.status === 429 && attempt < 3) {
     const wait = Number(res.headers.get("retry-after")) || 5
     await sleep((wait + Math.random()) * 1000)
@@ -44,13 +47,23 @@ async function fetchStats(owner, slug, attempt = 0) {
   const s = json?.skill?.stats ?? json?.stats ?? {}
   const asCount = (v) => (Number.isInteger(v) && v >= 0 ? v : null)
   const pick = (...vals) => vals.map(asCount).find((v) => v != null) ?? null
-  return { installs: pick(s.installsAllTime, s.installs), stars: pick(s.stars) }
+  const versionRaw = json?.latestVersion?.version
+  const version =
+    typeof versionRaw === "string" && /^(?:0|[1-9]\d*)\.(?:0|[1-9]\d*)\.(?:0|[1-9]\d*)(?:[-+][0-9A-Za-z.-]+)?$/.test(versionRaw)
+      ? versionRaw
+      : null
+  const updatedMs = json?.skill?.updatedAt
+  const updatedAt =
+    typeof updatedMs === "number" && Number.isFinite(updatedMs)
+      ? new Date(updatedMs).toISOString().slice(0, 10)
+      : null
+  return { installs: pick(s.installsAllTime, s.installs), stars: pick(s.stars), version, updatedAt }
 }
 
 // One entry = from its `author:` line through its `stats:` line. Install
 // command may be bare (`install slug`) or owner-qualified (`install @o/slug`).
 const ENTRY =
-  /(author: ")([^"]+)(",[\s\S]*?installCommand: "openclaw skills install )(?:@[^/"]+\/)?([^"]+)(",[\s\S]*?stats: \{ )([^}]*?)( \},)/g
+  /(author: ")([^"]+)(",[\s\S]*?version: ")([^"]+)(",[\s\S]*?installCommand: "openclaw skills install )(?:@[^/"]+\/)?([^"]+)(",[\s\S]*?createdAt: ")([^"]+)(",[\s\S]*?)(?:updatedAt: "[^"]+",[\s\S]*?)?(stats: \{ )([^}]*?)( \},)/g
 
 async function main() {
   const text = readFileSync(FILE, "utf8")
@@ -65,11 +78,11 @@ async function main() {
   const failed = []
   for (const m of entries) {
     const owner = m[2]
-    const slug = m[4]
+    const slug = m[6]
     try {
-      const { installs, stars } = await fetchStats(owner, slug)
-      if (installs == null || stars == null) failed.push(`@${owner}/${slug} (missing stats)`)
-      else fresh.set(`${owner}/${slug}`, { installs, stars })
+      const stats = await fetchStats(owner, slug)
+      if (stats.installs == null || stats.stars == null) failed.push(`@${owner}/${slug} (missing stats)`)
+      else fresh.set(`${owner}/${slug}`, stats)
     } catch (e) {
       failed.push(`@${owner}/${slug} (${e.message})`)
     }
@@ -78,14 +91,16 @@ async function main() {
 
   let updated = 0
   let hidden = 0
-  const out = text.replace(ENTRY, (all, a, owner, b, slug, c, _stats, d) => {
+  const out = text.replace(ENTRY, (all, a, owner, b, oldVersion, c, slug, d, createdAt, e, statsOpen, _stats, statsClose) => {
     const s = fresh.get(`${owner}/${slug}`)
+    const version = s?.version || oldVersion
+    const updatedLine = s?.updatedAt ? `updatedAt: "${s.updatedAt}",\n    ` : /updatedAt: "/.test(all) ? (all.match(/updatedAt: "[^"]+",\n    /) || [""])[0] : ""
     if (!s) {
       hidden++
-      return `${a}${owner}${b}@${owner}/${slug}${c}fetchedAt: "${today}"${d}`
+      return `${a}${owner}${b}${version}${c}@${owner}/${slug}${d}${createdAt}${e}${updatedLine}${statsOpen}fetchedAt: "${today}"${statsClose}`
     }
     updated++
-    return `${a}${owner}${b}@${owner}/${slug}${c}installs: ${s.installs}, stars: ${s.stars}, fetchedAt: "${today}"${d}`
+    return `${a}${owner}${b}${version}${c}@${owner}/${slug}${d}${createdAt}${e}${updatedLine}${statsOpen}installs: ${s.installs}, stars: ${s.stars}, fetchedAt: "${today}"${statsClose}`
   })
 
   if (failed.length) console.warn(`No fresh count (listing kept, number hidden): ${failed.join(", ")}`)

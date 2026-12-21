@@ -96,7 +96,11 @@ export function SkillsBrowser({ skills, categories, platforms }: SkillsBrowserPr
       }
       if (sortBy === "stars") return (b.stats?.stars ?? 0) - (a.stats?.stars ?? 0)
       if (sortBy === "name") return a.name.localeCompare(b.name)
-      if (sortBy === "newest") return new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime()
+      if (sortBy === "newest") {
+        const aDate = a.firstSeenAt ?? a.createdAt
+        const bDate = b.firstSeenAt ?? b.createdAt
+        return new Date(bDate).getTime() - new Date(aDate).getTime()
+      }
       return 0
     })
 

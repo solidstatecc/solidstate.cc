@@ -54,6 +54,21 @@ describe("skills catalog", () => {
       assert.notEqual(skill.license, "undeclared")
     }
   })
+
+  it("keeps live skills.sh metadata on the Supabase listings", () => {
+    const postgres = getSkillBySlug("supabase-agent-skills-supabase-postgres-best-practices")
+    const supabase = getSkillBySlug("supabase-agent-skills-supabase")
+    assert.ok(postgres)
+    assert.ok(supabase)
+    assert.notEqual(postgres.version, "0.0.0")
+    assert.notEqual(supabase.version, "0.0.0")
+    assert.equal(postgres.firstSeenAt, "2026-01-21")
+    assert.equal(supabase.firstSeenAt, "2026-04-05")
+    assert.ok((postgres.stats?.stars ?? 0) > 0)
+    assert.equal(postgres.stats?.stars, supabase.stats?.stars)
+    assert.ok(postgres.updatedAt)
+    assert.ok(supabase.updatedAt)
+  })
 })
 
 describe("clawhub listings", () => {

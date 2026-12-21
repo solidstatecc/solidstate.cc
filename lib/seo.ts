@@ -10,6 +10,7 @@
 
 import type { Skill } from "./types"
 import { LICENSE_LABEL } from "./types"
+import { isSkillsShListing } from "./format"
 
 export const SITE_URL = "https://solidstate.cc"
 export const SITE_NAME = "Solid State"
@@ -82,6 +83,10 @@ export function skillJsonLd(skill: Skill) {
         }
       : {}
 
+  const published =
+    isSkillsShListing(skill.docsUrl) && skill.firstSeenAt ? skill.firstSeenAt : skill.createdAt
+  const versionKnown = skill.version !== "see upstream" && skill.version !== "live"
+
   return {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
@@ -90,8 +95,9 @@ export function skillJsonLd(skill: Skill) {
     url: `${SITE_URL}/skills/${skill.slug}`,
     applicationCategory: "DeveloperApplication",
     operatingSystem: "Any",
-    softwareVersion: skill.version,
-    datePublished: skill.createdAt,
+    ...(versionKnown ? { softwareVersion: skill.version } : {}),
+    datePublished: published,
+    ...(skill.updatedAt ? { dateModified: skill.updatedAt } : {}),
     author: { "@type": "Organization", name: skill.author },
     publisher: { "@id": ORG_ID },
     license: LICENSE_LABEL[skill.license],

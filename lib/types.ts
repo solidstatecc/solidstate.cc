@@ -103,7 +103,10 @@ export interface ChannelListing {
 export interface Stats {
   /** Real install count from a telemetry source. Omit if unknown. */
   installs?: number
-  /** GitHub stars on the source repo. Omit if unknown. */
+  /**
+   * Star count. ClawHub listings store ClawHub stars. skills.sh GitHub
+   * listings store the source repo's GitHub stars. Omit if unknown.
+   */
   stars?: number
   /** When stats were last refreshed (ISO date). Required if stats are present. */
   fetchedAt?: string
@@ -118,7 +121,7 @@ export interface Skill {
   longDescription: string
   /** Real GitHub login or org. Must match repoUrl owner if repoUrl is set. */
   author: string
-  /** SemVer or "0.0.0" if pre-release. */
+  /** SemVer, "see upstream" when the publisher does not declare one, or "live". */
   version: string
   platforms: Platform[]
   categories: string[]
@@ -136,6 +139,10 @@ export interface Skill {
   featured: boolean
   tags: string[]
   createdAt: string
+  /** skills.sh First Seen date (YYYY-MM-DD). Only set on skills.sh listings. */
+  firstSeenAt?: string
+  /** Last GitHub commit that touched this skill folder (YYYY-MM-DD). */
+  updatedAt?: string
   /** Optional. If present, must include fetchedAt. */
   stats?: Stats
   /** Origin repo/owner for indexed listings (e.g. "vercel-labs/skills"). */

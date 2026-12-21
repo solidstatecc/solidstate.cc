@@ -6,7 +6,14 @@ import { getSourceForSkill } from "@/lib/sources"
 import { LICENSE_LABEL } from "@/lib/types"
 import { getGrokBundle } from "@/lib/grokBundles"
 import { priceDisplay } from "@/lib/x402"
-import { isClawhubSource } from "@/lib/format"
+import {
+  formatSkillVersion,
+  isClawhubSource,
+  isSkillsShListing,
+  skillDateMeta,
+  starsLabel,
+} from "@/lib/format"
+import { getAuditByDocsUrl } from "@/lib/audits"
 import { PlatformBadge } from "@/components/PlatformBadge"
 import { CopyButton } from "@/components/CopyButton"
 import { SkillCard } from "@/components/SkillCard"
@@ -76,6 +83,55 @@ export default async function SkillDetailPage({ params }: Props) {
   // Every skill links to its real source (repo, then docs). Falls back to the
   // skills directory if neither is set.
   const ctaHref = skill.repoUrl ?? skill.docsUrl ?? "/skills"
+  const dateMeta = skillDateMeta(skill)
+  const versionLabel = formatSkillVersion(skill.version)
+  const audit = skill.docsUrl ? getAuditByDocsUrl(skill.docsUrl) : undefined
+  const headerDate = new Date(dateMeta.iso).toLocaleDateString("en-US", {
+    month: "short",
+    year: "numeric",
+  })
+  const metaRows: { label: string; value: string }[] = [
+    { label: "Author", value: skill.author },
+    { label: "Version", value: versionLabel },
+    { label: "Category", value: skill.categories.join(", ") },
+    { label: "License", value: LICENSE_LABEL[skill.license] },
+    {
+      label: isClawhubSource(skill.source) ? "ClawHub" : "Installs",
+      value: skill.stats?.installs?.toLocaleString() ?? "-",
+    },
+    {
+      label: starsLabel(skill),
+      value: skill.stats?.stars?.toLocaleString() ?? "-",
+    },
+    {
+      label: dateMeta.label,
+      value: new Date(dateMeta.iso).toLocaleDateString("en-US", {
+        month: "short",
+        day: "numeric",
+        year: "numeric",
+      }),
+    },
+  ]
+  if (skill.updatedAt) {
+    metaRows.push({
+      label: "Updated",
+      value: new Date(skill.updatedAt).toLocaleDateString("en-US", {
+        month: "short",
+        day: "numeric",
+        year: "numeric",
+      }),
+    })
+  }
+  const statsSources = [
+    isClawhubSource(skill.source)
+      ? "ClawHub"
+      : skill.stats?.installs != null
+        ? "skills.sh"
+        : null,
+    !isClawhubSource(skill.source) && skill.stats?.stars != null
+      ? "GitHub"
+      : null,
+  ].filter(Boolean)
 
   return (
     <div style={{ backgroundColor: "var(--bg)", minHeight: "100vh" }}>
@@ -204,9 +260,9 @@ export default async function SkillDetailPage({ params }: Props) {
                 <span>by {skill.author}</span>
               )}
               <span>·</span>
-              <span>v{skill.version}</span>
+              <span>{versionLabel}</span>
               <span>·</span>
-              <span>{new Date(skill.createdAt).toLocaleDateString("en-US", { month: "short", year: "numeric" })}</span>
+              <span>{headerDate}</span>
             </div>
 
             <p
@@ -302,25 +358,7 @@ export default async function SkillDetailPage({ params }: Props) {
               padding: "20px",
             }}
           >
-            {[
-              { label: "Author", value: skill.author },
-              { label: "Version", value: `v${skill.version}` },
-              { label: "Category", value: skill.categories.join(", ") },
-              { label: "License", value: LICENSE_LABEL[skill.license] },
-              {
-                label: isClawhubSource(skill.source) ? "ClawHub" : "Installs",
-                value: skill.stats?.installs?.toLocaleString() ?? "-",
-              },
-              { label: "Stars", value: skill.stats?.stars?.toLocaleString() ?? "-" },
-              {
-                label: "Published",
-                value: new Date(skill.createdAt).toLocaleDateString("en-US", {
-                  month: "short",
-                  day: "numeric",
-                  year: "numeric",
-                }),
-              },
-            ].map(({ label, value }) => (
+            {metaRows.map(({ label, value }) => (
               <div
                 key={label}
                 style={{
@@ -373,11 +411,60 @@ export default async function SkillDetailPage({ params }: Props) {
                   day: "numeric",
                   year: "numeric",
                 })}
-                {isClawhubSource(skill.source)
-                  ? ". Source: ClawHub"
-                  : skill.stats.installs != null
-                    ? ". Source: skills.sh"
-                    : ""}
+                {statsSources.length ? `. Source: ${statsSources.join(" + ")}` : ""}
+              </div>
+            )}
+
+            {audit && audit.partners.length > 0 && (
+              <div style={{ marginTop: "16px" }}>
+                <div
+                  style={{
+                    fontFamily: "var(--font-jetbrains-mono), monospace",
+                    fontSize: "12px",
+                    color: "var(--fg)",
+                    letterSpacing: "0.06em",
+                    textTransform: "uppercase",
+                    marginBottom: "8px",
+                  }}
+                >
+                  Security
+                </div>
+                <p
+                  style={{
+                    fontFamily: "var(--font-jetbrains-mono), monospace",
+                    fontSize: "11px",
+                    color: "var(--muted-dim)",
+                    lineHeight: 1.5,
+                    margin: "0 0 8px",
+                  }}
+                >
+                  Partner verdicts from skills.sh. Not a Solid State audit.
+                </p>
+                {audit.partners.map((partner) => (
+                  <a
+                    key={partner.slug}
+                    href={`${audit.url}/security/${partner.slug}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    style={{
+                      display: "flex",
+                      justifyContent: "space-between",
+                      gap: "8px",
+                      padding: "6px 0",
+                      borderBottom: "1px solid var(--bg)",
+                      fontFamily: "var(--font-jetbrains-mono), monospace",
+                      fontSize: "12px",
+                      color: "var(--fg)",
+                      textDecoration: "none",
+                    }}
+                  >
+                    <span>{partner.provider}</span>
+                    <span>
+                      {partner.status === "pass" ? "Pass" : partner.status === "warn" ? "Warn" : "Fail"}
+                      {partner.riskLevel ? ` · ${partner.riskLevel}` : ""}
+                    </span>
+                  </a>
+                ))}
               </div>
             )}
 
