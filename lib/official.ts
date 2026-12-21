@@ -1,4 +1,4 @@
-// AUTO-GENERATED. Official makers indexed on skills.sh (captured 2026-12-19).
+// AUTO-GENERATED. Official makers indexed on skills.sh (captured 2026-12-21).
 // 'The makers teaching you how to use their product.' Counts are real, from skills.sh.
 // Regenerate: node scripts/refresh-official.mjs
 export interface OfficialMaker {
@@ -13,7 +13,7 @@ export const officialMakers: OfficialMaker[] = [
   {
     "owner": "nvidia",
     "repos": 59,
-    "skills": 1415,
+    "skills": 1432,
     "avatar": "https://github.com/nvidia.png?size=80",
     "url": "https://www.skills.sh/nvidia"
   },
@@ -735,5 +735,5 @@ export const officialMakers: OfficialMaker[] = [
 
 export const OFFICIAL_STATS = {
   makers: 103,
-  totalSkills: 6963,
+  totalSkills: 6980,
 }

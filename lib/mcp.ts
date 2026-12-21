@@ -42,7 +42,7 @@ export const mcpServers: Skill[] = [
     tags: ["mcp", "connector", "github", "remote"],
     createdAt: "2026-06-07",
     updatedAt: "2026-12-20",
-    stats: { stars: 35436, fetchedAt: "2026-12-21" },
+    stats: { stars: 35448, fetchedAt: "2026-12-21" },
   },
   {
     id: "mcp-slack",
@@ -91,7 +91,7 @@ export const mcpServers: Skill[] = [
     tags: ["mcp", "connector", "notion", "remote"],
     createdAt: "2026-06-07",
     updatedAt: "2026-12-18",
-    stats: { stars: 4756, fetchedAt: "2026-12-21" },
+    stats: { stars: 4757, fetchedAt: "2026-12-21" },
   },
   {
     id: "mcp-stripe",
@@ -117,7 +117,7 @@ export const mcpServers: Skill[] = [
     tags: ["mcp", "connector", "stripe", "payments", "remote"],
     createdAt: "2026-06-07",
     updatedAt: "2026-12-19",
-    stats: { stars: 2150, fetchedAt: "2026-12-21" },
+    stats: { stars: 2152, fetchedAt: "2026-12-21" },
   },
   {
     id: "mcp-supabase",
@@ -142,8 +142,8 @@ export const mcpServers: Skill[] = [
     featured: false,
     tags: ["mcp", "connector", "supabase", "database", "remote"],
     createdAt: "2026-06-07",
-    updatedAt: "2026-12-18",
-    stats: { stars: 3067, fetchedAt: "2026-12-21" },
+    updatedAt: "2026-12-21",
+    stats: { stars: 3069, fetchedAt: "2026-12-21" },
   },
   {
     id: "mcp-vercel",
@@ -265,7 +265,7 @@ export const mcpServers: Skill[] = [
     tags: ["mcp", "connector", "cloudflare", "infrastructure", "remote"],
     createdAt: "2026-06-07",
     updatedAt: "2026-12-18",
-    stats: { stars: 1291, fetchedAt: "2026-12-21" },
+    stats: { stars: 1295, fetchedAt: "2026-12-21" },
   },
   {
     id: "mcp-atlassian",
