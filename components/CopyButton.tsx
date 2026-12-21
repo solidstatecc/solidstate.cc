@@ -29,7 +29,7 @@ export function CopyButton({ text, label = "Copy" }: CopyButtonProps) {
         fontWeight: 600,
         color: copied ? "var(--fg)" : "var(--fg)",
         backgroundColor: "transparent",
-        border: `1px solid ${copied ? "var(--fg)" : "var(--bg)"}`,
+        border: `1px solid ${copied ? "var(--fg)" : "var(--border)"}`,
         padding: "5px 10px",
         borderRadius: "4px",
         cursor: "pointer",

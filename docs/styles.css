@@ -12,7 +12,6 @@ html.dark {
   --ss-pre-bg: #0a0a0a;
   /* footer replica (footer.js) */
   --ss-f-muted: #8a8a8a;
-  --ss-f-dim: #8a8a8a;
 }
 
 html.light {
@@ -22,7 +21,6 @@ html.light {
   --ss-bg: #ffffff;
   --ss-pre-bg: #f7f7f7;
   --ss-f-muted: #6e6e6e;
-  --ss-f-dim: #6e6e6e;
 }
 
 /* Selection: inverse, like the main site (flips with the theme) */
@@ -111,4 +109,16 @@ button:focus-visible {
 /* Footer replica: white assets flip in light mode */
 html.light #footer .ss-invertible {
   filter: invert(1);
+}
+
+/* Footer replica: 4-up → 2-up → 1-up, matching app/globals.css */
+@media (max-width: 760px) {
+  .ss-footer-grid {
+    grid-template-columns: 1fr 1fr !important;
+  }
+}
+@media (max-width: 460px) {
+  .ss-footer-grid {
+    grid-template-columns: 1fr !important;
+  }
 }

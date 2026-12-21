@@ -121,7 +121,7 @@ export function SkillsBrowser({ skills, categories, platforms }: SkillsBrowserPr
 
   const inputStyle = {
     backgroundColor: "var(--bg)",
-    border: "1px solid var(--bg)",
+    border: "1px solid var(--border)",
     borderRadius: "4px",
     color: "var(--fg)",
     fontFamily: "var(--font-jetbrains-mono), monospace",
@@ -295,7 +295,7 @@ export function SkillsBrowser({ skills, categories, platforms }: SkillsBrowserPr
               fontSize: "12px",
               color: "var(--fg)",
               backgroundColor: "transparent",
-              border: "1px solid var(--bg)",
+              border: "1px solid var(--border)",
               borderRadius: "4px",
               padding: "6px 12px",
               cursor: "pointer",
@@ -373,7 +373,7 @@ export function SkillsBrowser({ skills, categories, platforms }: SkillsBrowserPr
                 onChange={(e) => setSortBy(e.target.value)}
                 style={{
                   backgroundColor: "var(--bg)",
-                  border: "1px solid var(--bg)",
+                  border: "1px solid var(--border)",
                   borderRadius: "4px",
                   color: "var(--fg)",
                   fontFamily: "var(--font-jetbrains-mono), monospace",
@@ -398,7 +398,7 @@ export function SkillsBrowser({ skills, categories, platforms }: SkillsBrowserPr
               padding: "64px 0",
               textAlign: "center",
               borderRadius: "6px",
-              border: "1px solid var(--bg)",
+              border: "1px solid var(--border)",
             }}
           >
             <div
