@@ -1,6 +1,6 @@
 import type { Metadata } from "next"
 import Link from "next/link"
-import { BuyButton } from "./BuyButton"
+import { BuyButton } from "@/components/BuyButton"
 import { JsonLd } from "@/components/JsonLd"
 import { productJsonLd } from "@/lib/seo"
 
@@ -127,7 +127,7 @@ VERDICT: FABLE-READY (2026-06-12) → FABLE-READY.md`}
         </pre>
 
         <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "20px", marginBottom: "8px" }}>
-          <BuyButton label="Get fable-ready: $49" />
+          <BuyButton sku="fable-ready" label="Get fable-ready: $49" />
           <span style={{ fontFamily: mono, fontSize: "12px", color: "var(--ink-4)" }}>
             once · rules updates through v1.x · zip → unzip → verdict
           </span>
@@ -242,7 +242,7 @@ VERDICT: FABLE-READY (2026-06-12) → FABLE-READY.md`}
             <div style={{ fontFamily: mono, fontSize: "12px", color: "var(--ink-4)", marginBottom: "24px" }}>
               once · rules updates through v1.x · no subscription
             </div>
-            <BuyButton label="Get fable-ready" />
+            <BuyButton sku="fable-ready" label="Get fable-ready" />
             <div style={{ fontFamily: mono, fontSize: "12px", color: "var(--ink-4)", marginTop: "16px" }}>
               Stripe checkout → instant zip download. One purchase, one operator, same honest
               terms as the <Link href="/ship-kit" style={{ color: "var(--ink-6)" }}>Ship Kit</Link>.
