@@ -23,8 +23,9 @@ const RISK_COLOR: Record<string, string> = {
   unknown: "var(--ink-3)",
 }
 
-function genColor(v: string) {
-  return v.toLowerCase().includes("safe") ? "var(--ink-3)" : "var(--fg)"
+function verdictColor(v: string) {
+  const t = v.toLowerCase()
+  return t === "safe" || t === "pass" || t === "-" ? "var(--ink-3)" : "var(--fg)"
 }
 
 export default function AuditsPage() {
@@ -150,10 +151,10 @@ export default function AuditsPage() {
                 </span>
               </span>
 
-              <span data-label="Gen Trust" style={{ fontFamily: mono, fontSize: "12px", color: genColor(a.gen) }}>{a.gen}</span>
+              <span data-label="Gen Trust" style={{ fontFamily: mono, fontSize: "12px", color: verdictColor(a.gen) }}>{a.gen}</span>
 
-              <span data-label="Socket" style={{ fontFamily: mono, fontSize: "12px", color: a.socketAlerts === 0 ? "var(--ink-3)" : "var(--fg)" }}>
-                {a.socketAlerts} {a.socketAlerts === 1 ? "alert" : "alerts"}
+              <span data-label="Socket" style={{ fontFamily: mono, fontSize: "12px", color: verdictColor(a.socket) }}>
+                {a.socket}
               </span>
 
               <span data-label="Snyk" style={{ fontFamily: mono, fontSize: "12px", color: RISK_COLOR[a.snykRisk] }}>{a.snyk}</span>

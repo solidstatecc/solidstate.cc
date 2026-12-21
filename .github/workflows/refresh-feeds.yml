@@ -1,8 +1,11 @@
 name: Refresh feeds
 
-# Weekly refresh of the three feeds that used to depend on a manual push:
+# Weekly refresh of the feeds that used to depend on a manual push:
 #   - models.dev         -> public/data/models.json + lib/modelsMeta.ts
 #   - skills.sh stats    -> lib/skillsSh.ts (installs, trending, fetchedAt)
+#   - skills.sh meta     -> lib/skillsSh.ts (stars, version, firstSeenAt, updatedAt)
+#   - skills.sh audits   -> lib/audits.ts (partner verdicts)
+#   - third-party meta   -> lib/skills.ts, lib/hermes.ts, lib/mcp.ts
 #   - skills.sh/official -> lib/official.ts (makers, repo and skill counts)
 #
 # New models and new official makers land on the site through this job.
@@ -47,6 +50,25 @@ jobs:
         continue-on-error: true
         run: node scripts/refresh-skillssh-stats.mjs
 
+      - name: Skill metadata (GitHub + skills.sh)
+        id: meta
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/refresh-skillssh-meta.mjs
+
+      - name: Skill audits (skills.sh)
+        id: audits
+        continue-on-error: true
+        run: node scripts/refresh-audits.mjs
+
+      - name: Third-party metadata (GitHub)
+        id: thirdparty
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/refresh-third-party-meta.mjs
+
       - name: Official makers (skills.sh/official)
         id: official
         continue-on-error: true
@@ -60,12 +82,12 @@ jobs:
 
       - name: Commit if changed
         run: |
-          FILES="public/data/models.json lib/modelsMeta.ts lib/skillsSh.ts lib/official.ts"
+          FILES="public/data/models.json lib/modelsMeta.ts lib/skillsSh.ts lib/official.ts lib/audits.ts lib/skills.ts lib/hermes.ts lib/mcp.ts"
           if [ -n "$(git status --porcelain $FILES)" ]; then
             git config user.name "solidstate-bot"
             git config user.email "bot@users.noreply.github.com"
             git add $FILES
-            git commit -m "chore: weekly feed refresh (models, skills.sh stats, official makers)"
+            git commit -m "chore: weekly feed refresh (models, skills.sh stats, metadata, audits, official makers)"
             git push
             echo "Pushed refreshed feeds."
           else
@@ -73,9 +95,12 @@ jobs:
           fi
 
       - name: Fail the run if a feed failed
-        if: steps.models.outcome == 'failure' || steps.stats.outcome == 'failure' || steps.official.outcome == 'failure'
+        if: steps.models.outcome == 'failure' || steps.stats.outcome == 'failure' || steps.meta.outcome == 'failure' || steps.audits.outcome == 'failure' || steps.thirdparty.outcome == 'failure' || steps.official.outcome == 'failure'
         run: |
-          echo "models:   ${{ steps.models.outcome }}"
-          echo "stats:    ${{ steps.stats.outcome }}"
-          echo "official: ${{ steps.official.outcome }}"
+          echo "models:     ${{ steps.models.outcome }}"
+          echo "stats:      ${{ steps.stats.outcome }}"
+          echo "meta:       ${{ steps.meta.outcome }}"
+          echo "audits:     ${{ steps.audits.outcome }}"
+          echo "thirdparty: ${{ steps.thirdparty.outcome }}"
+          echo "official:   ${{ steps.official.outcome }}"
           exit 1

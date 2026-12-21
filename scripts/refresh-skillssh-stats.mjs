@@ -5,7 +5,9 @@
 // removes, renames, or re-ranks entries. Membership stays human-gated. It
 // updates stats.installs, stats.fetchedAt, and `trending` for the rows that
 // already exist, and prints what a human should look at (rows skills.sh no
-// longer serves, repos that moved, big entrants we don't list).
+// longer serves, repos that moved, big entrants we don't list). Existing
+// stats.stars values are preserved: GitHub repo stars are written by
+// scripts/refresh-skillssh-meta.mjs, and this rewrite must not drop them.
 //
 // Sources (public pages; the skills.sh JSON API needs a key since mid-2026):
 //   https://www.skills.sh/          all-time leaderboard (top 600, exact counts)
@@ -131,16 +133,18 @@ async function main() {
   const deltas = []
   const out = text.replace(ENTRY, (whole, a, path, b, statsBody, c, oldTrend) => {
     const oldN = Number((statsBody.match(/"installs":\s*(\d+)/) || [])[1] ?? NaN)
+    const stars = asCount((statsBody.match(/"stars":\s*(\d+)/) || [])[1] ?? null)
     const n = asCount(fresh.get(path))
     const t = String(trendSet.has(path))
+    const starLine = stars != null ? `\n      "stars": ${stars},` : ""
     if (t !== oldTrend) flips++
     if (n == null) {
       hidden++
-      return `${a}${path}${b}\n      "fetchedAt": "${today}"\n    ${c}${t}`
+      return `${a}${path}${b}${starLine}\n      "fetchedAt": "${today}"\n    ${c}${t}`
     }
     updated++
     if (Number.isFinite(oldN)) deltas.push({ path, from: oldN, to: n })
-    return `${a}${path}${b}\n      "installs": ${n},\n      "fetchedAt": "${today}"\n    ${c}${t}`
+    return `${a}${path}${b}\n      "installs": ${n},${starLine}\n      "fetchedAt": "${today}"\n    ${c}${t}`
   })
 
   const listed = new Set(entries.map((m) => m[2]))

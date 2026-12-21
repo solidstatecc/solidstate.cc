@@ -1,8 +1,8 @@
 name: Refresh ClawHub stats
 
-# Weekly stats-only refresh of lib/clawhub.ts (installs/stars/fetchedAt) so the
-# catalog numbers stay current without a manual push. Membership is NOT changed
-# here. New skills are still staged for human review separately.
+# Weekly refresh of lib/clawhub.ts (installs/stars/version/updatedAt/fetchedAt)
+# so the catalog numbers stay current without a manual push. Membership is NOT
+# changed here. New skills are still staged for human review separately.
 
 on:
   schedule:
@@ -35,7 +35,7 @@ jobs:
             git config user.name "solidstate-bot"
             git config user.email "bot@users.noreply.github.com"
             git add lib/clawhub.ts
-            git commit -m "chore: refresh ClawHub install/star stats [skip ci]"
+            git commit -m "chore: refresh ClawHub install/star/version stats [skip ci]"
             git push
             echo "Pushed refreshed stats."
           else

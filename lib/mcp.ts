@@ -1,3 +1,4 @@
+// Third-party meta (stars, version, updatedAt) refreshed 2026-12-21 by scripts/refresh-third-party-meta.mjs.
 // Solid State, official vendor MCP servers
 //
 // MCP servers are the connector layer: they let an agent operate the
@@ -26,7 +27,7 @@ export const mcpServers: Skill[] = [
     longDescription:
       "Official remote MCP server from GitHub, hosted at https://api.githubcopilot.com/mcp/ (Streamable HTTP). Exposes repositories, issues, pull requests, Actions, and code security as tools. OAuth on the remote endpoint; PAT supported. Also runs locally as a Go binary or Docker image. Indexed for discovery: Solid State has not audited this server.",
     author: "github",
-    version: "see upstream",
+    version: "2.4.1",
     platforms: ["generic"],
     categories: ["MCP", "Engineering"],
     installCommand: "https://api.githubcopilot.com/mcp/",
@@ -40,6 +41,8 @@ export const mcpServers: Skill[] = [
     featured: false,
     tags: ["mcp", "connector", "github", "remote"],
     createdAt: "2026-06-07",
+    updatedAt: "2026-12-20",
+    stats: { stars: 35436, fetchedAt: "2026-12-21" },
   },
   {
     id: "mcp-slack",
@@ -74,7 +77,7 @@ export const mcpServers: Skill[] = [
     longDescription:
       "Official MCP server from Notion. Remote at https://mcp.notion.com/mcp with OAuth, or local via the open-source @notionhq/notion-mcp-server package (MIT) with an API token. Upstream notes the local server may be sunset in favor of the remote. Indexed for discovery: Solid State has not audited this server.",
     author: "makenotion",
-    version: "see upstream",
+    version: "2.1.0",
     platforms: ["generic"],
     categories: ["MCP", "Productivity"],
     installCommand: "npx -y @notionhq/notion-mcp-server",
@@ -87,6 +90,8 @@ export const mcpServers: Skill[] = [
     featured: false,
     tags: ["mcp", "connector", "notion", "remote"],
     createdAt: "2026-06-07",
+    updatedAt: "2026-12-18",
+    stats: { stars: 4756, fetchedAt: "2026-12-21" },
   },
   {
     id: "mcp-stripe",
@@ -111,6 +116,8 @@ export const mcpServers: Skill[] = [
     featured: false,
     tags: ["mcp", "connector", "stripe", "payments", "remote"],
     createdAt: "2026-06-07",
+    updatedAt: "2026-12-19",
+    stats: { stars: 2150, fetchedAt: "2026-12-21" },
   },
   {
     id: "mcp-supabase",
@@ -135,6 +142,8 @@ export const mcpServers: Skill[] = [
     featured: false,
     tags: ["mcp", "connector", "supabase", "database", "remote"],
     createdAt: "2026-06-07",
+    updatedAt: "2026-12-18",
+    stats: { stars: 3067, fetchedAt: "2026-12-21" },
   },
   {
     id: "mcp-vercel",
@@ -228,6 +237,8 @@ export const mcpServers: Skill[] = [
     featured: false,
     tags: ["mcp", "connector", "sentry", "monitoring", "remote"],
     createdAt: "2026-06-07",
+    updatedAt: "2026-12-21",
+    stats: { stars: 1006, fetchedAt: "2026-12-21" },
   },
   {
     id: "mcp-cloudflare",
@@ -253,6 +264,8 @@ export const mcpServers: Skill[] = [
     featured: false,
     tags: ["mcp", "connector", "cloudflare", "infrastructure", "remote"],
     createdAt: "2026-06-07",
+    updatedAt: "2026-12-18",
+    stats: { stars: 1291, fetchedAt: "2026-12-21" },
   },
   {
     id: "mcp-atlassian",
@@ -278,6 +291,8 @@ export const mcpServers: Skill[] = [
     featured: false,
     tags: ["mcp", "connector", "atlassian", "jira", "confluence", "remote"],
     createdAt: "2026-06-07",
+    updatedAt: "2026-11-30",
+    stats: { stars: 1221, fetchedAt: "2026-12-21" },
   },
   {
     id: "mcp-asana",
@@ -312,7 +327,7 @@ export const mcpServers: Skill[] = [
     longDescription:
       "Official MCP server from PayPal. Remote at https://mcp.paypal.com/http (Streamable HTTP; /sse also live, sandbox at mcp.sandbox.paypal.com), or local via @paypal/mcp with an access token. Invoices, payments, disputes, subscriptions, and catalog management. Apache-2.0 agent toolkit. Indexed for discovery: Solid State has not audited this server.",
     author: "paypal",
-    version: "see upstream",
+    version: "1.8.0",
     platforms: ["generic"],
     categories: ["MCP", "Payments"],
     installCommand: "npx -y @paypal/mcp --tools=all",
@@ -325,6 +340,8 @@ export const mcpServers: Skill[] = [
     featured: false,
     tags: ["mcp", "connector", "paypal", "payments", "remote"],
     createdAt: "2026-06-07",
+    updatedAt: "2026-09-01",
+    stats: { stars: 206, fetchedAt: "2026-12-21" },
   },
   {
     id: "mcp-shopify-dev",
@@ -359,7 +376,7 @@ export const mcpServers: Skill[] = [
     longDescription:
       "Official MCP server from Hugging Face at https://huggingface.co/mcp. Model, dataset, Space, and paper search, semantic doc search, HF Jobs, and calling community Gradio Spaces as tools. Configure per-account at huggingface.co/settings/mcp with an HF token. MIT source. Indexed for discovery: Solid State has not audited this server.",
     author: "huggingface",
-    version: "see upstream",
+    version: "0.5.8",
     platforms: ["generic"],
     categories: ["MCP", "AI"],
     installCommand: "https://huggingface.co/mcp",
@@ -372,6 +389,8 @@ export const mcpServers: Skill[] = [
     featured: false,
     tags: ["mcp", "connector", "huggingface", "models", "remote"],
     createdAt: "2026-06-07",
+    updatedAt: "2026-12-16",
+    stats: { stars: 332, fetchedAt: "2026-12-21" },
   },
   {
     id: "mcp-canva",
@@ -419,6 +438,8 @@ export const mcpServers: Skill[] = [
     featured: false,
     tags: ["mcp", "connector", "zapier", "automation", "remote"],
     createdAt: "2026-06-07",
+    updatedAt: "2026-12-18",
+    stats: { stars: 475, fetchedAt: "2026-12-21" },
   },
   {
     id: "mcp-square",
@@ -430,7 +451,7 @@ export const mcpServers: Skill[] = [
     longDescription:
       "Official MCP server from Square (Block) at https://mcp.squareup.com/sse, with a sandbox-capable local instance from the Apache-2.0 repo. Meta-tools (get_service_info, get_type_info, make_api_request) cover payments, catalog, customers, bookings, and inventory. OAuth with granular scopes. Vendor-labeled Beta. Indexed for discovery: Solid State has not audited this server.",
     author: "square",
-    version: "see upstream",
+    version: "0.1.2",
     platforms: ["generic"],
     categories: ["MCP", "Payments"],
     installCommand: "https://mcp.squareup.com/sse",
@@ -443,6 +464,8 @@ export const mcpServers: Skill[] = [
     featured: false,
     tags: ["mcp", "connector", "square", "payments", "remote"],
     createdAt: "2026-06-07",
+    updatedAt: "2026-12-16",
+    stats: { stars: 113, fetchedAt: "2026-12-21" },
   },
   {
     id: "mcp-intercom",
@@ -490,6 +513,8 @@ export const mcpServers: Skill[] = [
     featured: false,
     tags: ["mcp", "connector", "netlify", "deployment"],
     createdAt: "2026-06-07",
+    updatedAt: "2026-12-18",
+    stats: { stars: 77, fetchedAt: "2026-12-21" },
   },
   {
     id: "mcp-neon",
@@ -514,6 +539,8 @@ export const mcpServers: Skill[] = [
     featured: false,
     tags: ["mcp", "connector", "neon", "postgres", "database", "remote"],
     createdAt: "2026-06-07",
+    updatedAt: "2026-12-19",
+    stats: { stars: 675, fetchedAt: "2026-12-21" },
   },
   {
     id: "mcp-hubspot",
@@ -561,6 +588,8 @@ export const mcpServers: Skill[] = [
     featured: false,
     tags: ["mcp", "connector", "x", "twitter", "social", "remote"],
     createdAt: "2026-06-30",
+    updatedAt: "2026-04-09",
+    stats: { stars: 876, fetchedAt: "2026-12-21" },
   },
   {
     id: "mcp-x-docs",
