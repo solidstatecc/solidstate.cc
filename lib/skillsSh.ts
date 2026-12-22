@@ -5,6 +5,7 @@
 // `trending` = present on skills.sh's live 24h board at capture time (a real fact,
 // not a modeled curve). kind=listing / provenance=indexed per the honest-directory rules.
 // Stats only: node scripts/refresh-skillssh-stats.mjs
+// Matt Pocock official set updated 2026-12-22: current names only, indexed metadata, no skill-body copy.
 import { Skill } from "./types"
 
 export const skillsSh: Skill[] = [
@@ -47,9 +48,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-26",
     "updatedAt": "2026-12-21",
     "stats": {
-      "installs": 4889047,
-      "stars": 44453,
-      "fetchedAt": "2026-12-21"
+      "installs": 4897312,
+      "stars": 44583,
+      "fetchedAt": "2026-12-22"
     },
     "source": "vercel-labs/skills",
     "external": true,
@@ -88,9 +89,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-09-03",
     "stats": {
-      "installs": 1280193,
-      "stars": 210274,
-      "fetchedAt": "2026-12-21"
+      "installs": 1284076,
+      "stars": 210605,
+      "fetchedAt": "2026-12-22"
     },
     "source": "anthropics/skills",
     "external": true,
@@ -131,9 +132,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-12-11",
     "stats": {
-      "installs": 1006409,
-      "stars": 36173,
-      "fetchedAt": "2026-12-21"
+      "installs": 1009320,
+      "stars": 36204,
+      "fetchedAt": "2026-12-22"
     },
     "source": "vercel-labs/agent-skills",
     "external": true,
@@ -176,9 +177,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-11-09",
     "stats": {
-      "installs": 1005571,
-      "stars": 36173,
-      "fetchedAt": "2026-12-21"
+      "installs": 1009123,
+      "stars": 36204,
+      "fetchedAt": "2026-12-22"
     },
     "source": "vercel-labs/agent-skills",
     "external": true,
@@ -192,7 +193,7 @@ export const skillsSh: Skill[] = [
     "description": "Remotion Best Practices. Open agent skill from remotion-dev/skills. Indexed from skills.sh.",
     "longDescription": "Remotion Best Practices is an open agent skill published by remotion-dev/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add remotion-dev/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery. It is not audited or authored by us. Source is public on the upstream repo.",
     "author": "remotion-dev/skills",
-    "version": "4.0.550",
+    "version": "4.0.551",
     "platforms": [
       "generic"
     ],
@@ -217,11 +218,11 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-01-19",
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-21",
     "stats": {
-      "installs": 1133112,
-      "stars": 9879,
-      "fetchedAt": "2026-12-21"
+      "installs": 1140545,
+      "stars": 9951,
+      "fetchedAt": "2026-12-22"
     },
     "source": "remotion-dev/skills",
     "external": true,
@@ -264,9 +265,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-04",
     "updatedAt": "2026-12-18",
     "stats": {
-      "installs": 938111,
-      "stars": 1722,
-      "fetchedAt": "2026-12-21"
+      "installs": 945510,
+      "stars": 1726,
+      "fetchedAt": "2026-12-22"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -309,9 +310,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-04",
     "updatedAt": "2026-12-01",
     "stats": {
-      "installs": 927066,
-      "stars": 1722,
-      "fetchedAt": "2026-12-21"
+      "installs": 934459,
+      "stars": 1726,
+      "fetchedAt": "2026-12-22"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -356,9 +357,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-04",
     "updatedAt": "2026-10-02",
     "stats": {
-      "installs": 926621,
-      "stars": 1722,
-      "fetchedAt": "2026-12-21"
+      "installs": 934014,
+      "stars": 1726,
+      "fetchedAt": "2026-12-22"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -401,9 +402,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-04",
     "updatedAt": "2026-12-08",
     "stats": {
-      "installs": 927674,
-      "stars": 1722,
-      "fetchedAt": "2026-12-21"
+      "installs": 935068,
+      "stars": 1726,
+      "fetchedAt": "2026-12-22"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -446,9 +447,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-29",
     "updatedAt": "2026-11-20",
     "stats": {
-      "installs": 928604,
-      "stars": 1722,
-      "fetchedAt": "2026-12-21"
+      "installs": 935999,
+      "stars": 1726,
+      "fetchedAt": "2026-12-22"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -491,9 +492,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-04",
     "updatedAt": "2026-12-10",
     "stats": {
-      "installs": 925441,
-      "stars": 1722,
-      "fetchedAt": "2026-12-21"
+      "installs": 932834,
+      "stars": 1726,
+      "fetchedAt": "2026-12-22"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -536,9 +537,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-04",
     "updatedAt": "2026-10-06",
     "stats": {
-      "installs": 924792,
-      "stars": 1722,
-      "fetchedAt": "2026-12-21"
+      "installs": 932184,
+      "stars": 1726,
+      "fetchedAt": "2026-12-22"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -581,9 +582,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-04",
     "updatedAt": "2026-11-09",
     "stats": {
-      "installs": 926317,
-      "stars": 1722,
-      "fetchedAt": "2026-12-21"
+      "installs": 933711,
+      "stars": 1726,
+      "fetchedAt": "2026-12-22"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -626,9 +627,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-04",
     "updatedAt": "2026-07-28",
     "stats": {
-      "installs": 924728,
-      "stars": 1722,
-      "fetchedAt": "2026-12-21"
+      "installs": 932120,
+      "stars": 1726,
+      "fetchedAt": "2026-12-22"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -671,9 +672,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-08",
     "updatedAt": "2026-10-02",
     "stats": {
-      "installs": 925051,
-      "stars": 1722,
-      "fetchedAt": "2026-12-21"
+      "installs": 932445,
+      "stars": 1726,
+      "fetchedAt": "2026-12-22"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -714,10 +715,11 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-02-18",
+    "updatedAt": "2026-07-17",
     "stats": {
       "installs": 396677,
-      "stars": 1722,
-      "fetchedAt": "2026-12-21"
+      "stars": 1726,
+      "fetchedAt": "2026-12-22"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -760,9 +762,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-18",
     "updatedAt": "2026-10-02",
     "stats": {
-      "installs": 924756,
-      "stars": 1722,
-      "fetchedAt": "2026-12-21"
+      "installs": 932148,
+      "stars": 1726,
+      "fetchedAt": "2026-12-22"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -805,9 +807,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-04",
     "updatedAt": "2026-10-02",
     "stats": {
-      "installs": 924705,
-      "stars": 1722,
-      "fetchedAt": "2026-12-21"
+      "installs": 932097,
+      "stars": 1726,
+      "fetchedAt": "2026-12-22"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -850,9 +852,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-04",
     "updatedAt": "2026-07-28",
     "stats": {
-      "installs": 923990,
-      "stars": 1722,
-      "fetchedAt": "2026-12-21"
+      "installs": 931382,
+      "stars": 1726,
+      "fetchedAt": "2026-12-22"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -895,9 +897,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-04",
     "updatedAt": "2026-10-09",
     "stats": {
-      "installs": 924388,
-      "stars": 1722,
-      "fetchedAt": "2026-12-21"
+      "installs": 931779,
+      "stars": 1726,
+      "fetchedAt": "2026-12-22"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -940,13 +942,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-12-21",
     "stats": {
-      "installs": 2168374,
-      "stars": 56605,
-      "fetchedAt": "2026-12-21"
+      "installs": 2188266,
+      "stars": 56654,
+      "fetchedAt": "2026-12-22"
     },
     "source": "vercel-labs/agent-browser",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "microsoft-azure-skills-azure-messaging",
@@ -985,9 +987,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-20",
     "updatedAt": "2026-07-28",
     "stats": {
-      "installs": 915646,
-      "stars": 1722,
-      "fetchedAt": "2026-12-21"
+      "installs": 923038,
+      "stars": 1726,
+      "fetchedAt": "2026-12-22"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -1028,10 +1030,11 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-02-24",
+    "updatedAt": "2026-07-08",
     "stats": {
       "installs": 355277,
-      "stars": 1722,
-      "fetchedAt": "2026-12-21"
+      "stars": 1726,
+      "fetchedAt": "2026-12-22"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -1074,9 +1077,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-27",
     "updatedAt": "2026-07-28",
     "stats": {
-      "installs": 880481,
-      "stars": 1722,
-      "fetchedAt": "2026-12-21"
+      "installs": 887872,
+      "stars": 1726,
+      "fetchedAt": "2026-12-22"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -1119,9 +1122,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-28",
     "updatedAt": "2026-11-09",
     "stats": {
-      "installs": 873243,
-      "stars": 1722,
-      "fetchedAt": "2026-12-21"
+      "installs": 880634,
+      "stars": 1726,
+      "fetchedAt": "2026-12-22"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -1158,9 +1161,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-04-20",
     "stats": {
-      "installs": 469434,
-      "stars": 210274,
-      "fetchedAt": "2026-12-21"
+      "installs": 470426,
+      "stars": 210605,
+      "fetchedAt": "2026-12-22"
     },
     "source": "anthropics/skills",
     "external": true,
@@ -1197,9 +1200,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-13",
     "updatedAt": "2026-08-15",
     "stats": {
-      "installs": 1746591,
-      "stars": 353902,
-      "fetchedAt": "2026-12-21"
+      "installs": 1751794,
+      "stars": 354722,
+      "fetchedAt": "2026-12-22"
     },
     "source": "mattpocock/skills",
     "external": true,
@@ -1243,8 +1246,8 @@ export const skillsSh: Skill[] = [
     "updatedAt": "2026-10-28",
     "stats": {
       "installs": 155407,
-      "stars": 1722,
-      "fetchedAt": "2026-12-21"
+      "stars": 1726,
+      "fetchedAt": "2026-12-22"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -1287,9 +1290,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-10",
     "updatedAt": "2026-10-14",
     "stats": {
-      "installs": 829027,
-      "stars": 1722,
-      "fetchedAt": "2026-12-21"
+      "installs": 836418,
+      "stars": 1726,
+      "fetchedAt": "2026-12-22"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -1330,9 +1333,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-21",
     "updatedAt": "2026-07-30",
     "stats": {
-      "installs": 526937,
-      "stars": 3261,
-      "fetchedAt": "2026-12-21"
+      "installs": 527789,
+      "stars": 3268,
+      "fetchedAt": "2026-12-22"
     },
     "source": "supabase/agent-skills",
     "external": true,
@@ -1373,9 +1376,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-26",
     "updatedAt": "2026-12-11",
     "stats": {
-      "installs": 517854,
-      "stars": 36173,
-      "fetchedAt": "2026-12-21"
+      "installs": 519501,
+      "stars": 36204,
+      "fetchedAt": "2026-12-22"
     },
     "source": "vercel-labs/agent-skills",
     "external": true,
@@ -1418,9 +1421,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-13",
     "updatedAt": "2026-10-20",
     "stats": {
-      "installs": 822164,
-      "stars": 1722,
-      "fetchedAt": "2026-12-21"
+      "installs": 829555,
+      "stars": 1726,
+      "fetchedAt": "2026-12-22"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -1463,7 +1466,7 @@ export const skillsSh: Skill[] = [
     "stats": {
       "installs": 14,
       "stars": 848,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "inference-sh/skills",
     "external": true,
@@ -1506,7 +1509,7 @@ export const skillsSh: Skill[] = [
     "stats": {
       "installs": 14,
       "stars": 848,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "inference-sh/skills",
     "external": true,
@@ -1547,10 +1550,11 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-01-19",
+    "updatedAt": "2026-12-21",
     "stats": {
-      "installs": 525769,
-      "stars": 166087,
-      "fetchedAt": "2026-12-21"
+      "installs": 527567,
+      "stars": 166508,
+      "fetchedAt": "2026-12-22"
     },
     "source": "nextlevelbuilder/ui-ux-pro-max-skill",
     "external": true,
@@ -1593,7 +1597,7 @@ export const skillsSh: Skill[] = [
     "stats": {
       "installs": 14,
       "stars": 848,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "inference-sh/skills",
     "external": true,
@@ -1630,9 +1634,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-12-12",
     "stats": {
-      "installs": 473890,
-      "stars": 341356,
-      "fetchedAt": "2026-12-21"
+      "installs": 474735,
+      "stars": 341883,
+      "fetchedAt": "2026-12-22"
     },
     "source": "obra/superpowers",
     "external": true,
@@ -1675,7 +1679,7 @@ export const skillsSh: Skill[] = [
     "stats": {
       "installs": 14,
       "stars": 848,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "inference-sh/skills",
     "external": true,
@@ -1714,7 +1718,7 @@ export const skillsSh: Skill[] = [
     "stats": {
       "installs": 14,
       "stars": 848,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "inference-sh/skills",
     "external": true,
@@ -1751,9 +1755,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-04",
     "updatedAt": "2026-10-06",
     "stats": {
-      "installs": 689346,
-      "stars": 127874,
-      "fetchedAt": "2026-12-21"
+      "installs": 690926,
+      "stars": 128087,
+      "fetchedAt": "2026-12-22"
     },
     "source": "juliusbrussee/caveman",
     "external": true,
@@ -1790,9 +1794,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-13",
     "updatedAt": "2026-12-14",
     "stats": {
-      "installs": 1403276,
-      "stars": 353902,
-      "fetchedAt": "2026-12-21"
+      "installs": 1406920,
+      "stars": 354722,
+      "fetchedAt": "2026-12-22"
     },
     "source": "mattpocock/skills",
     "external": true,
@@ -1833,7 +1837,7 @@ export const skillsSh: Skill[] = [
     "stats": {
       "installs": 13,
       "stars": 609,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "sleekdotdesign/agent-skills",
     "external": true,
@@ -1876,9 +1880,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-28",
     "updatedAt": "2026-12-09",
     "stats": {
-      "installs": 525072,
-      "stars": 18446,
-      "fetchedAt": "2026-12-21"
+      "installs": 526036,
+      "stars": 18458,
+      "fetchedAt": "2026-12-22"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -1919,9 +1923,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-28",
     "updatedAt": "2026-10-09",
     "stats": {
-      "installs": 521778,
-      "stars": 18446,
-      "fetchedAt": "2026-12-21"
+      "installs": 522737,
+      "stars": 18458,
+      "fetchedAt": "2026-12-22"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -1962,9 +1966,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-28",
     "updatedAt": "2026-09-22",
     "stats": {
-      "installs": 518510,
-      "stars": 18446,
-      "fetchedAt": "2026-12-21"
+      "installs": 519468,
+      "stars": 18458,
+      "fetchedAt": "2026-12-22"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -2005,9 +2009,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-28",
     "updatedAt": "2026-09-18",
     "stats": {
-      "installs": 518745,
-      "stars": 18446,
-      "fetchedAt": "2026-12-21"
+      "installs": 519707,
+      "stars": 18458,
+      "fetchedAt": "2026-12-22"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -2048,9 +2052,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-28",
     "updatedAt": "2026-10-29",
     "stats": {
-      "installs": 521455,
-      "stars": 18446,
-      "fetchedAt": "2026-12-21"
+      "installs": 522428,
+      "stars": 18458,
+      "fetchedAt": "2026-12-22"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -2091,9 +2095,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-28",
     "updatedAt": "2026-09-17",
     "stats": {
-      "installs": 514247,
-      "stars": 18446,
-      "fetchedAt": "2026-12-21"
+      "installs": 515200,
+      "stars": 18458,
+      "fetchedAt": "2026-12-22"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -2134,9 +2138,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-28",
     "updatedAt": "2026-12-10",
     "stats": {
-      "installs": 517481,
-      "stars": 18446,
-      "fetchedAt": "2026-12-21"
+      "installs": 518441,
+      "stars": 18458,
+      "fetchedAt": "2026-12-22"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -2177,9 +2181,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-28",
     "updatedAt": "2026-08-06",
     "stats": {
-      "installs": 515432,
-      "stars": 18446,
-      "fetchedAt": "2026-12-21"
+      "installs": 516387,
+      "stars": 18458,
+      "fetchedAt": "2026-12-22"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -2222,9 +2226,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-28",
     "updatedAt": "2026-09-15",
     "stats": {
-      "installs": 517800,
-      "stars": 18446,
-      "fetchedAt": "2026-12-21"
+      "installs": 518758,
+      "stars": 18458,
+      "fetchedAt": "2026-12-22"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -2265,9 +2269,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-28",
     "updatedAt": "2026-10-29",
     "stats": {
-      "installs": 515290,
-      "stars": 18446,
-      "fetchedAt": "2026-12-21"
+      "installs": 516242,
+      "stars": 18458,
+      "fetchedAt": "2026-12-22"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -2308,9 +2312,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-28",
     "updatedAt": "2026-09-15",
     "stats": {
-      "installs": 512566,
-      "stars": 18446,
-      "fetchedAt": "2026-12-21"
+      "installs": 513518,
+      "stars": 18458,
+      "fetchedAt": "2026-12-22"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -2349,10 +2353,11 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-03-28",
+    "updatedAt": "2026-11-09",
     "stats": {
-      "installs": 478675,
-      "stars": 18446,
-      "fetchedAt": "2026-12-21"
+      "installs": 478678,
+      "stars": 18458,
+      "fetchedAt": "2026-12-22"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -2391,10 +2396,11 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-03-28",
+    "updatedAt": "2026-11-09",
     "stats": {
-      "installs": 478888,
-      "stars": 18446,
-      "fetchedAt": "2026-12-21"
+      "installs": 478891,
+      "stars": 18458,
+      "fetchedAt": "2026-12-22"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -2435,9 +2441,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-28",
     "updatedAt": "2026-11-04",
     "stats": {
-      "installs": 511922,
-      "stars": 18446,
-      "fetchedAt": "2026-12-21"
+      "installs": 512874,
+      "stars": 18458,
+      "fetchedAt": "2026-12-22"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -2478,9 +2484,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-28",
     "updatedAt": "2026-07-30",
     "stats": {
-      "installs": 511691,
-      "stars": 18446,
-      "fetchedAt": "2026-12-21"
+      "installs": 512645,
+      "stars": 18458,
+      "fetchedAt": "2026-12-22"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -2527,7 +2533,7 @@ export const skillsSh: Skill[] = [
     "stats": {
       "installs": 13,
       "stars": 78,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "xixu-me/skills",
     "external": true,
@@ -2568,9 +2574,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-28",
     "updatedAt": "2026-08-21",
     "stats": {
-      "installs": 510788,
-      "stars": 18446,
-      "fetchedAt": "2026-12-21"
+      "installs": 511740,
+      "stars": 18458,
+      "fetchedAt": "2026-12-22"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -2611,9 +2617,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-28",
     "updatedAt": "2026-03-28",
     "stats": {
-      "installs": 509812,
-      "stars": 18446,
-      "fetchedAt": "2026-12-21"
+      "installs": 510764,
+      "stars": 18458,
+      "fetchedAt": "2026-12-22"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -2654,9 +2660,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-28",
     "updatedAt": "2026-05-26",
     "stats": {
-      "installs": 509938,
-      "stars": 18446,
-      "fetchedAt": "2026-12-21"
+      "installs": 510889,
+      "stars": 18458,
+      "fetchedAt": "2026-12-22"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -2699,9 +2705,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-28",
     "updatedAt": "2026-03-28",
     "stats": {
-      "installs": 509403,
-      "stars": 18446,
-      "fetchedAt": "2026-12-21"
+      "installs": 510354,
+      "stars": 18458,
+      "fetchedAt": "2026-12-22"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -2739,8 +2745,8 @@ export const skillsSh: Skill[] = [
     "updatedAt": "2026-04-21",
     "stats": {
       "installs": 12,
-      "stars": 22,
-      "fetchedAt": "2026-12-21"
+      "stars": 23,
+      "fetchedAt": "2026-12-22"
     },
     "source": "soultrace-ai/soultrace-skill",
     "external": true,
@@ -2781,9 +2787,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-10",
     "updatedAt": "2026-12-11",
     "stats": {
-      "installs": 1381404,
-      "stars": 353902,
-      "fetchedAt": "2026-12-21"
+      "installs": 1385180,
+      "stars": 354722,
+      "fetchedAt": "2026-12-22"
     },
     "source": "mattpocock/skills",
     "external": true,
@@ -2828,7 +2834,7 @@ export const skillsSh: Skill[] = [
     "stats": {
       "installs": 13,
       "stars": 78,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "xixu-me/skills",
     "external": true,
@@ -2869,9 +2875,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-28",
     "updatedAt": "2026-08-15",
     "stats": {
-      "installs": 1479967,
-      "stars": 353902,
-      "fetchedAt": "2026-12-21"
+      "installs": 1483981,
+      "stars": 354722,
+      "fetchedAt": "2026-12-22"
     },
     "source": "mattpocock/skills",
     "external": true,
@@ -2914,7 +2920,7 @@ export const skillsSh: Skill[] = [
     "stats": {
       "installs": 13,
       "stars": 78,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "xixu-me/skills",
     "external": true,
@@ -2957,9 +2963,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-20",
     "updatedAt": "2026-10-02",
     "stats": {
-      "installs": 798824,
-      "stars": 1722,
-      "fetchedAt": "2026-12-21"
+      "installs": 806216,
+      "stars": 1726,
+      "fetchedAt": "2026-12-22"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -2997,8 +3003,8 @@ export const skillsSh: Skill[] = [
     "updatedAt": "2026-12-07",
     "stats": {
       "installs": 271099,
-      "stars": 131138,
-      "fetchedAt": "2026-12-21"
+      "stars": 131252,
+      "fetchedAt": "2026-12-22"
     },
     "source": "shadcn/ui",
     "external": true,
@@ -3041,87 +3047,11 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-25",
     "updatedAt": "2026-10-28",
     "stats": {
-      "installs": 793194,
-      "stars": 1722,
-      "fetchedAt": "2026-12-21"
+      "installs": 800587,
+      "stars": 1726,
+      "fetchedAt": "2026-12-22"
     },
     "source": "microsoft/azure-skills",
-    "external": true,
-    "trending": false
-  },
-  {
-    "id": "mattpocock-skills-to-prd",
-    "name": "To PRD",
-    "slug": "mattpocock-skills-to-prd",
-    "kind": "listing",
-    "description": "To PRD. Open agent skill from mattpocock/skills. Indexed from skills.sh.",
-    "longDescription": "To PRD is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery. It is not audited or authored by us. Source is public on the upstream repo.",
-    "author": "mattpocock/skills",
-    "version": "see upstream",
-    "platforms": [
-      "generic"
-    ],
-    "categories": [
-      "Agent Workflows"
-    ],
-    "installCommand": "npx skills add mattpocock/skills",
-    "repoUrl": "https://github.com/mattpocock/skills",
-    "docsUrl": "https://www.skills.sh/mattpocock/skills/to-prd",
-    "license": "MIT",
-    "status": "stable",
-    "provenance": "indexed",
-    "price": "free",
-    "featured": false,
-    "tags": [
-      "to-prd",
-      "agent workflows"
-    ],
-    "createdAt": "2025-01-01",
-    "firstSeenAt": "2026-04-17",
-    "stats": {
-      "installs": 351610,
-      "stars": 353902,
-      "fetchedAt": "2026-12-21"
-    },
-    "source": "mattpocock/skills",
-    "external": true,
-    "trending": false
-  },
-  {
-    "id": "mattpocock-skills-to-issues",
-    "name": "To Issues",
-    "slug": "mattpocock-skills-to-issues",
-    "kind": "listing",
-    "description": "To Issues. Open agent skill from mattpocock/skills. Indexed from skills.sh.",
-    "longDescription": "To Issues is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery. It is not audited or authored by us. Source is public on the upstream repo.",
-    "author": "mattpocock/skills",
-    "version": "see upstream",
-    "platforms": [
-      "generic"
-    ],
-    "categories": [
-      "Agent Workflows"
-    ],
-    "installCommand": "npx skills add mattpocock/skills",
-    "repoUrl": "https://github.com/mattpocock/skills",
-    "docsUrl": "https://www.skills.sh/mattpocock/skills/to-issues",
-    "license": "MIT",
-    "status": "stable",
-    "provenance": "indexed",
-    "price": "free",
-    "featured": false,
-    "tags": [
-      "to-issues",
-      "agent workflows"
-    ],
-    "createdAt": "2025-01-01",
-    "firstSeenAt": "2026-04-17",
-    "stats": {
-      "installs": 339126,
-      "stars": 353902,
-      "fetchedAt": "2026-12-21"
-    },
-    "source": "mattpocock/skills",
     "external": true,
     "trending": false
   },
@@ -3160,49 +3090,11 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-02",
     "updatedAt": "2026-08-27",
     "stats": {
-      "installs": 485396,
-      "stars": 18446,
-      "fetchedAt": "2026-12-21"
+      "installs": 486348,
+      "stars": 18458,
+      "fetchedAt": "2026-12-22"
     },
     "source": "larksuite/cli",
-    "external": true,
-    "trending": false
-  },
-  {
-    "id": "mattpocock-skills-diagnose",
-    "name": "Diagnose",
-    "slug": "mattpocock-skills-diagnose",
-    "kind": "listing",
-    "description": "Diagnose. Open agent skill from mattpocock/skills. Indexed from skills.sh.",
-    "longDescription": "Diagnose is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery. It is not audited or authored by us. Source is public on the upstream repo.",
-    "author": "mattpocock/skills",
-    "version": "see upstream",
-    "platforms": [
-      "generic"
-    ],
-    "categories": [
-      "Agent Workflows"
-    ],
-    "installCommand": "npx skills add mattpocock/skills",
-    "repoUrl": "https://github.com/mattpocock/skills",
-    "docsUrl": "https://www.skills.sh/mattpocock/skills/diagnose",
-    "license": "MIT",
-    "status": "stable",
-    "provenance": "indexed",
-    "price": "free",
-    "featured": false,
-    "tags": [
-      "diagnose",
-      "agent workflows"
-    ],
-    "createdAt": "2025-01-01",
-    "firstSeenAt": "2026-04-28",
-    "stats": {
-      "installs": 227604,
-      "stars": 353902,
-      "fetchedAt": "2026-12-21"
-    },
-    "source": "mattpocock/skills",
     "external": true,
     "trending": false
   },
@@ -3239,7 +3131,7 @@ export const skillsSh: Skill[] = [
     "stats": {
       "installs": 12,
       "stars": 11,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "agentspace-so/skills",
     "external": true,
@@ -3280,87 +3172,11 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-30",
     "updatedAt": "2026-04-30",
     "stats": {
-      "installs": 460604,
-      "stars": 75,
-      "fetchedAt": "2026-12-21"
+      "installs": 460742,
+      "stars": 77,
+      "fetchedAt": "2026-12-22"
     },
     "source": "prime-skills/runcomfy-agent-skills",
-    "external": true,
-    "trending": false
-  },
-  {
-    "id": "mattpocock-skills-write-a-skill",
-    "name": "Write A Skill",
-    "slug": "mattpocock-skills-write-a-skill",
-    "kind": "listing",
-    "description": "Write A Skill. Open agent skill from mattpocock/skills. Indexed from skills.sh.",
-    "longDescription": "Write A Skill is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery. It is not audited or authored by us. Source is public on the upstream repo.",
-    "author": "mattpocock/skills",
-    "version": "see upstream",
-    "platforms": [
-      "generic"
-    ],
-    "categories": [
-      "Agent Workflows"
-    ],
-    "installCommand": "npx skills add mattpocock/skills",
-    "repoUrl": "https://github.com/mattpocock/skills",
-    "docsUrl": "https://www.skills.sh/mattpocock/skills/write-a-skill",
-    "license": "MIT",
-    "status": "stable",
-    "provenance": "indexed",
-    "price": "free",
-    "featured": false,
-    "tags": [
-      "write-a-skill",
-      "agent workflows"
-    ],
-    "createdAt": "2025-01-01",
-    "firstSeenAt": "2026-02-12",
-    "stats": {
-      "installs": 219753,
-      "stars": 353902,
-      "fetchedAt": "2026-12-21"
-    },
-    "source": "mattpocock/skills",
-    "external": true,
-    "trending": false
-  },
-  {
-    "id": "mattpocock-skills-zoom-out",
-    "name": "Zoom Out",
-    "slug": "mattpocock-skills-zoom-out",
-    "kind": "listing",
-    "description": "Zoom Out. Open agent skill from mattpocock/skills. Indexed from skills.sh.",
-    "longDescription": "Zoom Out is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery. It is not audited or authored by us. Source is public on the upstream repo.",
-    "author": "mattpocock/skills",
-    "version": "see upstream",
-    "platforms": [
-      "generic"
-    ],
-    "categories": [
-      "Agent Workflows"
-    ],
-    "installCommand": "npx skills add mattpocock/skills",
-    "repoUrl": "https://github.com/mattpocock/skills",
-    "docsUrl": "https://www.skills.sh/mattpocock/skills/zoom-out",
-    "license": "MIT",
-    "status": "stable",
-    "provenance": "indexed",
-    "price": "free",
-    "featured": false,
-    "tags": [
-      "zoom-out",
-      "agent workflows"
-    ],
-    "createdAt": "2025-01-01",
-    "firstSeenAt": "2026-04-17",
-    "stats": {
-      "installs": 219159,
-      "stars": 353902,
-      "fetchedAt": "2026-12-21"
-    },
-    "source": "mattpocock/skills",
     "external": true,
     "trending": false
   },
@@ -3395,9 +3211,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-28",
     "updatedAt": "2026-12-19",
     "stats": {
-      "installs": 1276928,
-      "stars": 353902,
-      "fetchedAt": "2026-12-21"
+      "installs": 1280426,
+      "stars": 354722,
+      "fetchedAt": "2026-12-22"
     },
     "source": "mattpocock/skills",
     "external": true,
@@ -3440,47 +3256,9 @@ export const skillsSh: Skill[] = [
     "stats": {
       "installs": 6,
       "stars": 17,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "agentspace-so/agent-skills",
-    "external": true,
-    "trending": false
-  },
-  {
-    "id": "mattpocock-skills-caveman",
-    "name": "Caveman",
-    "slug": "mattpocock-skills-caveman",
-    "kind": "listing",
-    "description": "Caveman. Open agent skill from mattpocock/skills. Indexed from skills.sh.",
-    "longDescription": "Caveman is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery. It is not audited or authored by us. Source is public on the upstream repo.",
-    "author": "mattpocock/skills",
-    "version": "see upstream",
-    "platforms": [
-      "generic"
-    ],
-    "categories": [
-      "Agent Workflows"
-    ],
-    "installCommand": "npx skills add mattpocock/skills",
-    "repoUrl": "https://github.com/mattpocock/skills",
-    "docsUrl": "https://www.skills.sh/mattpocock/skills/caveman",
-    "license": "MIT",
-    "status": "stable",
-    "provenance": "indexed",
-    "price": "free",
-    "featured": false,
-    "tags": [
-      "caveman",
-      "agent workflows"
-    ],
-    "createdAt": "2025-01-01",
-    "firstSeenAt": "2026-04-17",
-    "stats": {
-      "installs": 214575,
-      "stars": 353902,
-      "fetchedAt": "2026-12-21"
-    },
-    "source": "mattpocock/skills",
     "external": true,
     "trending": false
   },
@@ -3519,9 +3297,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-30",
     "updatedAt": "2026-05-18",
     "stats": {
-      "installs": 523675,
+      "installs": 524361,
       "stars": 471,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "lllllllama/rigorpilot-skills",
     "external": true,
@@ -3558,9 +3336,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-08",
     "updatedAt": "2026-12-14",
     "stats": {
-      "installs": 502524,
-      "stars": 128938,
-      "fetchedAt": "2026-12-21"
+      "installs": 504645,
+      "stars": 129318,
+      "fetchedAt": "2026-12-22"
     },
     "source": "pbakaus/impeccable",
     "external": true,
@@ -3601,10 +3379,11 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-04-02",
+    "updatedAt": "2026-12-21",
     "stats": {
       "installs": 362649,
-      "stars": 1722,
-      "fetchedAt": "2026-12-21"
+      "stars": 1726,
+      "fetchedAt": "2026-12-22"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -3641,9 +3420,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-28",
     "updatedAt": "2026-09-17",
     "stats": {
-      "installs": 1194557,
-      "stars": 353902,
-      "fetchedAt": "2026-12-21"
+      "installs": 1197835,
+      "stars": 354722,
+      "fetchedAt": "2026-12-22"
     },
     "source": "mattpocock/skills",
     "external": true,
@@ -3682,7 +3461,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 1000000,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -3723,7 +3502,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 1000000,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -3762,7 +3541,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 1000000,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -3801,7 +3580,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 1000000,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -3840,7 +3619,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 1000000,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -3879,7 +3658,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 1000000,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -3918,7 +3697,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 1000000,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -3957,7 +3736,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 1000000,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -3996,7 +3775,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 1000000,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -4035,7 +3814,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 1000000,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -4074,7 +3853,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 1000000,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -4113,7 +3892,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 970800,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -4152,7 +3931,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 1000000,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -4193,7 +3972,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 1000000,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -4232,7 +4011,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 1000000,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -4273,7 +4052,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 1000000,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -4312,7 +4091,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 1000000,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -4351,7 +4130,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 1000000,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -4392,7 +4171,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 1000000,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -4431,7 +4210,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 970000,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -4470,7 +4249,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 1000000,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -4509,7 +4288,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 1000000,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -4552,9 +4331,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-10",
     "updatedAt": "2026-10-14",
     "stats": {
-      "installs": 466070,
-      "stars": 18446,
-      "fetchedAt": "2026-12-21"
+      "installs": 467025,
+      "stars": 18458,
+      "fetchedAt": "2026-12-22"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -4595,9 +4374,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-11",
     "updatedAt": "2026-04-11",
     "stats": {
-      "installs": 462921,
-      "stars": 18446,
-      "fetchedAt": "2026-12-21"
+      "installs": 463872,
+      "stars": 18458,
+      "fetchedAt": "2026-12-22"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -4638,9 +4417,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-26",
     "updatedAt": "2026-12-11",
     "stats": {
-      "installs": 317782,
-      "stars": 36173,
-      "fetchedAt": "2026-12-21"
+      "installs": 318842,
+      "stars": 36204,
+      "fetchedAt": "2026-12-22"
     },
     "source": "vercel-labs/agent-skills",
     "external": true,
@@ -4683,7 +4462,7 @@ export const skillsSh: Skill[] = [
     "stats": {
       "installs": 13,
       "stars": 78,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "xixu-me/skills",
     "external": true,
@@ -4724,9 +4503,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-05-06",
     "updatedAt": "2026-05-06",
     "stats": {
-      "installs": 435684,
-      "stars": 75,
-      "fetchedAt": "2026-12-21"
+      "installs": 435819,
+      "stars": 77,
+      "fetchedAt": "2026-12-22"
     },
     "source": "prime-skills/runcomfy-agent-skills",
     "external": true,
@@ -4767,9 +4546,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-20",
     "updatedAt": "2026-11-16",
     "stats": {
-      "installs": 282860,
-      "stars": 210274,
-      "fetchedAt": "2026-12-21"
+      "installs": 283469,
+      "stars": 210605,
+      "fetchedAt": "2026-12-22"
     },
     "source": "anthropics/skills",
     "external": true,
@@ -4808,9 +4587,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-12-11",
     "stats": {
-      "installs": 291649,
-      "stars": 67455,
-      "fetchedAt": "2026-12-21"
+      "installs": 292614,
+      "stars": 67647,
+      "fetchedAt": "2026-12-22"
     },
     "source": "coreyhaines31/marketingskills",
     "external": true,
@@ -4851,9 +4630,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-20",
     "updatedAt": "2026-11-14",
     "stats": {
-      "installs": 255321,
-      "stars": 210274,
-      "fetchedAt": "2026-12-21"
+      "installs": 255956,
+      "stars": 210605,
+      "fetchedAt": "2026-12-22"
     },
     "source": "anthropics/skills",
     "external": true,
@@ -4890,9 +4669,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-12-12",
     "stats": {
-      "installs": 322954,
-      "stars": 341356,
-      "fetchedAt": "2026-12-21"
+      "installs": 323607,
+      "stars": 341883,
+      "fetchedAt": "2026-12-22"
     },
     "source": "obra/superpowers",
     "external": true,
@@ -4933,9 +4712,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-12-12",
     "stats": {
-      "installs": 384415,
-      "stars": 341356,
-      "fetchedAt": "2026-12-21"
+      "installs": 385648,
+      "stars": 341883,
+      "fetchedAt": "2026-12-22"
     },
     "source": "obra/superpowers",
     "external": true,
@@ -4972,9 +4751,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-12-12",
     "stats": {
-      "installs": 344277,
-      "stars": 341356,
-      "fetchedAt": "2026-12-21"
+      "installs": 345029,
+      "stars": 341883,
+      "fetchedAt": "2026-12-22"
     },
     "source": "obra/superpowers",
     "external": true,
@@ -5015,9 +4794,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-17",
     "updatedAt": "2026-11-13",
     "stats": {
-      "installs": 449116,
-      "stars": 18446,
-      "fetchedAt": "2026-12-21"
+      "installs": 450071,
+      "stars": 18458,
+      "fetchedAt": "2026-12-22"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -5054,9 +4833,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-22",
     "updatedAt": "2026-03-31",
     "stats": {
-      "installs": 133500,
-      "stars": 415,
-      "fetchedAt": "2026-12-21"
+      "installs": 133568,
+      "stars": 417,
+      "fetchedAt": "2026-12-22"
     },
     "source": "arvindrk/extract-design-system",
     "external": true,
@@ -5094,8 +4873,8 @@ export const skillsSh: Skill[] = [
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-04-17",
     "stats": {
-      "installs": 988000,
-      "fetchedAt": "2026-12-21"
+      "installs": 991500,
+      "fetchedAt": "2026-12-22"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -5132,9 +4911,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-05-09",
     "updatedAt": "2026-05-09",
     "stats": {
-      "installs": 423994,
-      "stars": 75,
-      "fetchedAt": "2026-12-21"
+      "installs": 424131,
+      "stars": 77,
+      "fetchedAt": "2026-12-22"
     },
     "source": "prime-skills/runcomfy-agent-skills",
     "external": true,
@@ -5173,9 +4952,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-12-09",
     "stats": {
-      "installs": 295550,
-      "stars": 67455,
-      "fetchedAt": "2026-12-21"
+      "installs": 296570,
+      "stars": 67647,
+      "fetchedAt": "2026-12-22"
     },
     "source": "coreyhaines31/marketingskills",
     "external": true,
@@ -5212,9 +4991,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-08",
     "updatedAt": "2026-08-23",
     "stats": {
-      "installs": 472279,
-      "stars": 127874,
-      "fetchedAt": "2026-12-21"
+      "installs": 473229,
+      "stars": 128087,
+      "fetchedAt": "2026-12-22"
     },
     "source": "juliusbrussee/caveman",
     "external": true,
@@ -5255,9 +5034,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-08",
     "updatedAt": "2026-08-23",
     "stats": {
-      "installs": 468212,
-      "stars": 127874,
-      "fetchedAt": "2026-12-21"
+      "installs": 469159,
+      "stars": 128087,
+      "fetchedAt": "2026-12-22"
     },
     "source": "juliusbrussee/caveman",
     "external": true,
@@ -5294,9 +5073,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-06",
     "updatedAt": "2026-11-23",
     "stats": {
-      "installs": 476113,
-      "stars": 127874,
-      "fetchedAt": "2026-12-21"
+      "installs": 477073,
+      "stars": 128087,
+      "fetchedAt": "2026-12-22"
     },
     "source": "juliusbrussee/caveman",
     "external": true,
@@ -5337,9 +5116,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-11-16",
     "stats": {
-      "installs": 242950,
-      "stars": 210274,
-      "fetchedAt": "2026-12-21"
+      "installs": 243525,
+      "stars": 210605,
+      "fetchedAt": "2026-12-22"
     },
     "source": "anthropics/skills",
     "external": true,
@@ -5376,9 +5155,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-05-06",
     "updatedAt": "2026-12-04",
     "stats": {
-      "installs": 1212669,
-      "stars": 353902,
-      "fetchedAt": "2026-12-21"
+      "installs": 1216204,
+      "stars": 354722,
+      "fetchedAt": "2026-12-22"
     },
     "source": "mattpocock/skills",
     "external": true,
@@ -5415,9 +5194,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-11",
     "updatedAt": "2026-10-06",
     "stats": {
-      "installs": 457500,
-      "stars": 127874,
-      "fetchedAt": "2026-12-21"
+      "installs": 458422,
+      "stars": 128087,
+      "fetchedAt": "2026-12-22"
     },
     "source": "juliusbrussee/caveman",
     "external": true,
@@ -5458,9 +5237,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-12-12",
     "stats": {
-      "installs": 318946,
-      "stars": 341356,
-      "fetchedAt": "2026-12-21"
+      "installs": 319617,
+      "stars": 341883,
+      "fetchedAt": "2026-12-22"
     },
     "source": "obra/superpowers",
     "external": true,
@@ -5501,9 +5280,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-09-19",
     "stats": {
-      "installs": 320568,
-      "stars": 341356,
-      "fetchedAt": "2026-12-21"
+      "installs": 321325,
+      "stars": 341883,
+      "fetchedAt": "2026-12-22"
     },
     "source": "obra/superpowers",
     "external": true,
@@ -5541,8 +5320,8 @@ export const skillsSh: Skill[] = [
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-04-30",
     "stats": {
-      "installs": 974300,
-      "fetchedAt": "2026-12-21"
+      "installs": 977800,
+      "fetchedAt": "2026-12-22"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -5583,10 +5362,11 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-01-29",
+    "updatedAt": "2026-12-21",
     "stats": {
-      "installs": 86200,
-      "stars": 1722,
-      "fetchedAt": "2026-12-21"
+      "installs": 86214,
+      "stars": 1726,
+      "fetchedAt": "2026-12-22"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -5627,9 +5407,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-11-16",
     "stats": {
-      "installs": 222310,
-      "stars": 210274,
-      "fetchedAt": "2026-12-21"
+      "installs": 222890,
+      "stars": 210605,
+      "fetchedAt": "2026-12-22"
     },
     "source": "anthropics/skills",
     "external": true,
@@ -5670,9 +5450,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-05",
     "updatedAt": "2026-10-02",
     "stats": {
-      "installs": 396112,
-      "stars": 3261,
-      "fetchedAt": "2026-12-21"
+      "installs": 396764,
+      "stars": 3268,
+      "fetchedAt": "2026-12-22"
     },
     "source": "supabase/agent-skills",
     "external": true,
@@ -5713,9 +5493,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-30",
     "updatedAt": "2026-09-15",
     "stats": {
-      "installs": 430851,
-      "stars": 18446,
-      "fetchedAt": "2026-12-21"
+      "installs": 431804,
+      "stars": 18458,
+      "fetchedAt": "2026-12-22"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -5756,9 +5536,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-05-13",
     "updatedAt": "2026-05-13",
     "stats": {
-      "installs": 405724,
-      "stars": 75,
-      "fetchedAt": "2026-12-21"
+      "installs": 405862,
+      "stars": 77,
+      "fetchedAt": "2026-12-22"
     },
     "source": "prime-skills/runcomfy-agent-skills",
     "external": true,
@@ -5799,9 +5579,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-05-13",
     "updatedAt": "2026-05-13",
     "stats": {
-      "installs": 405495,
-      "stars": 75,
-      "fetchedAt": "2026-12-21"
+      "installs": 405632,
+      "stars": 77,
+      "fetchedAt": "2026-12-22"
     },
     "source": "prime-skills/runcomfy-agent-skills",
     "external": true,
@@ -5838,9 +5618,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-05-13",
     "updatedAt": "2026-05-13",
     "stats": {
-      "installs": 402603,
-      "stars": 75,
-      "fetchedAt": "2026-12-21"
+      "installs": 402738,
+      "stars": 77,
+      "fetchedAt": "2026-12-22"
     },
     "source": "prime-skills/runcomfy-agent-skills",
     "external": true,
@@ -5881,9 +5661,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-05-13",
     "updatedAt": "2026-05-13",
     "stats": {
-      "installs": 402425,
-      "stars": 75,
-      "fetchedAt": "2026-12-21"
+      "installs": 402563,
+      "stars": 77,
+      "fetchedAt": "2026-12-22"
     },
     "source": "prime-skills/runcomfy-agent-skills",
     "external": true,
@@ -5920,9 +5700,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-12-12",
     "stats": {
-      "installs": 292188,
-      "stars": 341356,
-      "fetchedAt": "2026-12-21"
+      "installs": 292810,
+      "stars": 341883,
+      "fetchedAt": "2026-12-22"
     },
     "source": "obra/superpowers",
     "external": true,
@@ -5963,9 +5743,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-05-14",
     "updatedAt": "2026-05-14",
     "stats": {
-      "installs": 399410,
-      "stars": 75,
-      "fetchedAt": "2026-12-21"
+      "installs": 399547,
+      "stars": 77,
+      "fetchedAt": "2026-12-22"
     },
     "source": "prime-skills/runcomfy-agent-skills",
     "external": true,
@@ -6006,9 +5786,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-07-24",
     "stats": {
-      "installs": 323311,
-      "stars": 341356,
-      "fetchedAt": "2026-12-21"
+      "installs": 324451,
+      "stars": 341883,
+      "fetchedAt": "2026-12-22"
     },
     "source": "obra/superpowers",
     "external": true,
@@ -6045,10 +5825,11 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-02-21",
+    "updatedAt": "2026-12-17",
     "stats": {
-      "installs": 922303,
-      "stars": 131717,
-      "fetchedAt": "2026-12-21"
+      "installs": 925182,
+      "stars": 132103,
+      "fetchedAt": "2026-12-22"
     },
     "source": "leonxlnx/taste-skill",
     "external": true,
@@ -6083,10 +5864,11 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-03-04",
+    "updatedAt": "2026-04-11",
     "stats": {
       "installs": 85200,
-      "stars": 128938,
-      "fetchedAt": "2026-12-21"
+      "stars": 129318,
+      "fetchedAt": "2026-12-22"
     },
     "source": "pbakaus/impeccable",
     "external": true,
@@ -6127,9 +5909,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-07-24",
     "stats": {
-      "installs": 275623,
-      "stars": 341356,
-      "fetchedAt": "2026-12-21"
+      "installs": 276262,
+      "stars": 341883,
+      "fetchedAt": "2026-12-22"
     },
     "source": "obra/superpowers",
     "external": true,
@@ -6164,10 +5946,11 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-03-04",
+    "updatedAt": "2026-04-11",
     "stats": {
       "installs": 82600,
-      "stars": 128938,
-      "fetchedAt": "2026-12-21"
+      "stars": 129318,
+      "fetchedAt": "2026-12-22"
     },
     "source": "pbakaus/impeccable",
     "external": true,
@@ -6208,7 +5991,7 @@ export const skillsSh: Skill[] = [
     "stats": {
       "installs": 245017,
       "stars": 78,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "scrapegraphai/just-scrape",
     "external": true,
@@ -6245,9 +6028,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-12-12",
     "stats": {
-      "installs": 269985,
-      "stars": 341356,
-      "fetchedAt": "2026-12-21"
+      "installs": 270629,
+      "stars": 341883,
+      "fetchedAt": "2026-12-22"
     },
     "source": "obra/superpowers",
     "external": true,
@@ -6288,9 +6071,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-04-20",
     "stats": {
-      "installs": 239100,
-      "stars": 210274,
-      "fetchedAt": "2026-12-21"
+      "installs": 239978,
+      "stars": 210605,
+      "fetchedAt": "2026-12-22"
     },
     "source": "anthropics/skills",
     "external": true,
@@ -6329,9 +6112,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-11-09",
     "stats": {
-      "installs": 206138,
-      "stars": 67455,
-      "fetchedAt": "2026-12-21"
+      "installs": 206852,
+      "stars": 67647,
+      "fetchedAt": "2026-12-22"
     },
     "source": "coreyhaines31/marketingskills",
     "external": true,
@@ -6366,10 +6149,11 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-03-04",
+    "updatedAt": "2026-09-04",
     "stats": {
       "installs": 81900,
-      "stars": 128938,
-      "fetchedAt": "2026-12-21"
+      "stars": 129318,
+      "fetchedAt": "2026-12-22"
     },
     "source": "pbakaus/impeccable",
     "external": true,
@@ -6406,9 +6190,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-07-24",
     "stats": {
-      "installs": 270588,
-      "stars": 341356,
-      "fetchedAt": "2026-12-21"
+      "installs": 271199,
+      "stars": 341883,
+      "fetchedAt": "2026-12-22"
     },
     "source": "obra/superpowers",
     "external": true,
@@ -6445,9 +6229,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-12-12",
     "stats": {
-      "installs": 269660,
-      "stars": 341356,
-      "fetchedAt": "2026-12-21"
+      "installs": 270277,
+      "stars": 341883,
+      "fetchedAt": "2026-12-22"
     },
     "source": "obra/superpowers",
     "external": true,
@@ -6488,9 +6272,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-05-15",
     "updatedAt": "2026-05-15",
     "stats": {
-      "installs": 390831,
-      "stars": 75,
-      "fetchedAt": "2026-12-21"
+      "installs": 390966,
+      "stars": 77,
+      "fetchedAt": "2026-12-22"
     },
     "source": "prime-skills/runcomfy-agent-skills",
     "external": true,
@@ -6525,10 +6309,11 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-03-04",
+    "updatedAt": "2026-04-11",
     "stats": {
       "installs": 80000,
-      "stars": 128938,
-      "fetchedAt": "2026-12-21"
+      "stars": 129318,
+      "fetchedAt": "2026-12-22"
     },
     "source": "pbakaus/impeccable",
     "external": true,
@@ -6569,9 +6354,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-05-15",
     "updatedAt": "2026-05-15",
     "stats": {
-      "installs": 391509,
-      "stars": 75,
-      "fetchedAt": "2026-12-21"
+      "installs": 391644,
+      "stars": 77,
+      "fetchedAt": "2026-12-22"
     },
     "source": "prime-skills/runcomfy-agent-skills",
     "external": true,
@@ -6606,10 +6391,11 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-03-04",
+    "updatedAt": "2026-04-11",
     "stats": {
       "installs": 79800,
-      "stars": 128938,
-      "fetchedAt": "2026-12-21"
+      "stars": 129318,
+      "fetchedAt": "2026-12-22"
     },
     "source": "pbakaus/impeccable",
     "external": true,
@@ -6644,10 +6430,11 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-03-04",
+    "updatedAt": "2026-04-11",
     "stats": {
       "installs": 79500,
-      "stars": 128938,
-      "fetchedAt": "2026-12-21"
+      "stars": 129318,
+      "fetchedAt": "2026-12-22"
     },
     "source": "pbakaus/impeccable",
     "external": true,
@@ -6690,9 +6477,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-21",
     "updatedAt": "2026-12-09",
     "stats": {
-      "installs": 718324,
-      "stars": 1722,
-      "fetchedAt": "2026-12-21"
+      "installs": 725715,
+      "stars": 1726,
+      "fetchedAt": "2026-12-22"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -6727,10 +6514,11 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-03-04",
+    "updatedAt": "2026-04-11",
     "stats": {
       "installs": 78700,
-      "stars": 128938,
-      "fetchedAt": "2026-12-21"
+      "stars": 129318,
+      "fetchedAt": "2026-12-22"
     },
     "source": "pbakaus/impeccable",
     "external": true,
@@ -6767,9 +6555,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-12-12",
     "stats": {
-      "installs": 266792,
-      "stars": 341356,
-      "fetchedAt": "2026-12-21"
+      "installs": 267435,
+      "stars": 341883,
+      "fetchedAt": "2026-12-22"
     },
     "source": "obra/superpowers",
     "external": true,
@@ -6808,7 +6596,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-05-12",
     "stats": {
       "installs": 914600,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -6847,9 +6635,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-26",
     "updatedAt": "2026-12-11",
     "stats": {
-      "installs": 207482,
-      "stars": 67455,
-      "fetchedAt": "2026-12-21"
+      "installs": 208270,
+      "stars": 67647,
+      "fetchedAt": "2026-12-22"
     },
     "source": "coreyhaines31/marketingskills",
     "external": true,
@@ -6888,9 +6676,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-22",
     "updatedAt": "2026-12-09",
     "stats": {
-      "installs": 101800,
-      "stars": 124004,
-      "fetchedAt": "2026-12-21"
+      "installs": 101758,
+      "stars": 124072,
+      "fetchedAt": "2026-12-22"
     },
     "source": "browser-use/browser-use",
     "external": true,
@@ -6929,9 +6717,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-11-09",
     "stats": {
-      "installs": 185429,
-      "stars": 67455,
-      "fetchedAt": "2026-12-21"
+      "installs": 186031,
+      "stars": 67647,
+      "fetchedAt": "2026-12-22"
     },
     "source": "coreyhaines31/marketingskills",
     "external": true,
@@ -6968,10 +6756,11 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-03-15",
+    "updatedAt": "2026-10-19",
     "stats": {
-      "installs": 458983,
-      "stars": 131717,
-      "fetchedAt": "2026-12-21"
+      "installs": 458985,
+      "stars": 132103,
+      "fetchedAt": "2026-12-22"
     },
     "source": "leonxlnx/taste-skill",
     "external": true,
@@ -7010,13 +6799,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-06",
     "updatedAt": "2026-12-19",
     "stats": {
-      "installs": 1974943,
-      "stars": 111085,
-      "fetchedAt": "2026-12-21"
+      "installs": 1985155,
+      "stars": 111612,
+      "fetchedAt": "2026-12-22"
     },
     "source": "heygen-com/hyperframes",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "coreyhaines31-marketingskills-marketing-ideas",
@@ -7051,9 +6840,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-11-09",
     "stats": {
-      "installs": 180995,
-      "stars": 67455,
-      "fetchedAt": "2026-12-21"
+      "installs": 181553,
+      "stars": 67647,
+      "fetchedAt": "2026-12-22"
     },
     "source": "coreyhaines31/marketingskills",
     "external": true,
@@ -7090,10 +6879,11 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-03-01",
+    "updatedAt": "2026-10-19",
     "stats": {
-      "installs": 458875,
-      "stars": 131717,
-      "fetchedAt": "2026-12-21"
+      "installs": 458878,
+      "stars": 132103,
+      "fetchedAt": "2026-12-22"
     },
     "source": "leonxlnx/taste-skill",
     "external": true,
@@ -7132,9 +6922,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-16",
     "updatedAt": "2026-12-13",
     "stats": {
-      "installs": 552952,
-      "stars": 67021,
-      "fetchedAt": "2026-12-21"
+      "installs": 555226,
+      "stars": 67227,
+      "fetchedAt": "2026-12-22"
     },
     "source": "emilkowalski/skills",
     "external": true,
@@ -7171,11 +6961,11 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-03-31",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-21",
     "stats": {
-      "installs": 1999288,
-      "stars": 111085,
-      "fetchedAt": "2026-12-21"
+      "installs": 2009471,
+      "stars": 111612,
+      "fetchedAt": "2026-12-22"
     },
     "source": "heygen-com/hyperframes",
     "external": true,
@@ -7212,10 +7002,11 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-04-06",
+    "updatedAt": "2026-06-14",
     "stats": {
-      "installs": 92100,
-      "stars": 111085,
-      "fetchedAt": "2026-12-21"
+      "installs": 92071,
+      "stars": 111612,
+      "fetchedAt": "2026-12-22"
     },
     "source": "heygen-com/hyperframes",
     "external": true,
@@ -7254,9 +7045,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-12-13",
     "stats": {
-      "installs": 188886,
-      "stars": 67455,
-      "fetchedAt": "2026-12-21"
+      "installs": 189587,
+      "stars": 67647,
+      "fetchedAt": "2026-12-22"
     },
     "source": "coreyhaines31/marketingskills",
     "external": true,
@@ -7293,10 +7084,11 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-03-17",
+    "updatedAt": "2026-10-19",
     "stats": {
-      "installs": 425243,
-      "stars": 131717,
-      "fetchedAt": "2026-12-21"
+      "installs": 425245,
+      "stars": 132103,
+      "fetchedAt": "2026-12-22"
     },
     "source": "leonxlnx/taste-skill",
     "external": true,
@@ -7333,10 +7125,11 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-04-16",
+    "updatedAt": "2026-06-14",
     "stats": {
-      "installs": 89300,
-      "stars": 111085,
-      "fetchedAt": "2026-12-21"
+      "installs": 89315,
+      "stars": 111612,
+      "fetchedAt": "2026-12-22"
     },
     "source": "heygen-com/hyperframes",
     "external": true,
@@ -7373,11 +7166,11 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-04-15",
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-21",
     "stats": {
-      "installs": 1735368,
-      "stars": 111085,
-      "fetchedAt": "2026-12-21"
+      "installs": 1745189,
+      "stars": 111612,
+      "fetchedAt": "2026-12-22"
     },
     "source": "heygen-com/hyperframes",
     "external": true,
@@ -7418,9 +7211,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-11",
     "updatedAt": "2026-12-02",
     "stats": {
-      "installs": 201805,
+      "installs": 202162,
       "stars": 553,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "firebase/agent-skills",
     "external": true,
@@ -7460,8 +7253,8 @@ export const skillsSh: Skill[] = [
     "updatedAt": "2026-12-11",
     "stats": {
       "installs": 67000,
-      "stars": 67455,
-      "fetchedAt": "2026-12-21"
+      "stars": 67647,
+      "fetchedAt": "2026-12-22"
     },
     "source": "coreyhaines31/marketingskills",
     "external": true,
@@ -7502,9 +7295,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-11",
     "updatedAt": "2026-12-02",
     "stats": {
-      "installs": 200692,
+      "installs": 201047,
       "stars": 553,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "firebase/agent-skills",
     "external": true,
@@ -7543,10 +7336,11 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-05-11",
+    "updatedAt": "2026-11-09",
     "stats": {
-      "installs": 366980,
-      "stars": 18446,
-      "fetchedAt": "2026-12-21"
+      "installs": 366983,
+      "stars": 18458,
+      "fetchedAt": "2026-12-22"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -7583,10 +7377,11 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-03-01",
+    "updatedAt": "2026-10-18",
     "stats": {
-      "installs": 401163,
-      "stars": 131717,
-      "fetchedAt": "2026-12-21"
+      "installs": 401165,
+      "stars": 132103,
+      "fetchedAt": "2026-12-22"
     },
     "source": "leonxlnx/taste-skill",
     "external": true,
@@ -7627,9 +7422,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-11",
     "updatedAt": "2026-12-02",
     "stats": {
-      "installs": 195633,
+      "installs": 195980,
       "stars": 553,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "firebase/agent-skills",
     "external": true,
@@ -7664,10 +7459,11 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-03-16",
+    "updatedAt": "2026-04-11",
     "stats": {
       "installs": 64700,
-      "stars": 128938,
-      "fetchedAt": "2026-12-21"
+      "stars": 129318,
+      "fetchedAt": "2026-12-22"
     },
     "source": "pbakaus/impeccable",
     "external": true,
@@ -7708,9 +7504,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-11",
     "updatedAt": "2026-12-02",
     "stats": {
-      "installs": 194741,
+      "installs": 195080,
       "stars": 553,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "firebase/agent-skills",
     "external": true,
@@ -7751,9 +7547,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-17",
     "updatedAt": "2026-12-02",
     "stats": {
-      "installs": 193713,
+      "installs": 194052,
       "stars": 553,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "firebase/agent-skills",
     "external": true,
@@ -7797,9 +7593,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-10-28",
     "stats": {
-      "installs": 160819,
-      "stars": 210274,
-      "fetchedAt": "2026-12-21"
+      "installs": 161288,
+      "stars": 210605,
+      "fetchedAt": "2026-12-22"
     },
     "source": "anthropics/skills",
     "external": true,
@@ -7838,9 +7634,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-04-20",
     "stats": {
-      "installs": 157786,
-      "stars": 210274,
-      "fetchedAt": "2026-12-21"
+      "installs": 158427,
+      "stars": 210605,
+      "fetchedAt": "2026-12-22"
     },
     "source": "anthropics/skills",
     "external": true,
@@ -7877,10 +7673,11 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-03-19",
+    "updatedAt": "2026-10-19",
     "stats": {
-      "installs": 397020,
-      "stars": 131717,
-      "fetchedAt": "2026-12-21"
+      "installs": 397022,
+      "stars": 132103,
+      "fetchedAt": "2026-12-22"
     },
     "source": "leonxlnx/taste-skill",
     "external": true,
@@ -7915,10 +7712,11 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-03-16",
+    "updatedAt": "2026-04-11",
     "stats": {
       "installs": 62800,
-      "stars": 128938,
-      "fetchedAt": "2026-12-21"
+      "stars": 129318,
+      "fetchedAt": "2026-12-22"
     },
     "source": "pbakaus/impeccable",
     "external": true,
@@ -7955,10 +7753,11 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-03-20",
+    "updatedAt": "2026-10-19",
     "stats": {
-      "installs": 394973,
-      "stars": 131717,
-      "fetchedAt": "2026-12-21"
+      "installs": 394975,
+      "stars": 132103,
+      "fetchedAt": "2026-12-22"
     },
     "source": "leonxlnx/taste-skill",
     "external": true,
@@ -7995,9 +7794,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-05-01",
     "updatedAt": "2026-11-23",
     "stats": {
-      "installs": 412792,
-      "stars": 127874,
-      "fetchedAt": "2026-12-21"
+      "installs": 413696,
+      "stars": 128087,
+      "fetchedAt": "2026-12-22"
     },
     "source": "juliusbrussee/caveman",
     "external": true,
@@ -8040,9 +7839,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-21",
     "updatedAt": "2026-12-18",
     "stats": {
-      "installs": 106400,
+      "installs": 106486,
       "stars": 713,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "firecrawl/cli",
     "external": true,
@@ -8079,9 +7878,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-30",
     "updatedAt": "2026-11-23",
     "stats": {
-      "installs": 418992,
-      "stars": 127874,
-      "fetchedAt": "2026-12-21"
+      "installs": 419904,
+      "stars": 128087,
+      "fetchedAt": "2026-12-22"
     },
     "source": "juliusbrussee/caveman",
     "external": true,
@@ -8120,9 +7919,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-19",
     "updatedAt": "2026-12-13",
     "stats": {
-      "installs": 195434,
-      "stars": 67455,
-      "fetchedAt": "2026-12-21"
+      "installs": 196261,
+      "stars": 67647,
+      "fetchedAt": "2026-12-22"
     },
     "source": "coreyhaines31/marketingskills",
     "external": true,
@@ -8161,10 +7960,11 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-03-11",
+    "updatedAt": "2026-05-27",
     "stats": {
       "installs": 62500,
       "stars": 553,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "firebase/agent-skills",
     "external": true,
@@ -8203,10 +8003,11 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-03-11",
+    "updatedAt": "2026-05-27",
     "stats": {
       "installs": 62200,
       "stars": 553,
-      "fetchedAt": "2026-12-21"
+      "fetchedAt": "2026-12-22"
     },
     "source": "firebase/agent-skills",
     "external": true,
@@ -8246,10 +8047,790 @@ export const skillsSh: Skill[] = [
     "updatedAt": "2026-12-11",
     "stats": {
       "installs": 61200,
-      "stars": 67455,
-      "fetchedAt": "2026-12-21"
+      "stars": 67647,
+      "fetchedAt": "2026-12-22"
     },
     "source": "coreyhaines31/marketingskills",
+    "external": true,
+    "trending": false
+  },
+  {
+    "id": "mattpocock-skills-ask-matt",
+    "name": "Ask Matt",
+    "slug": "mattpocock-skills-ask-matt",
+    "kind": "listing",
+    "description": "Ask Matt. Open agent skill from mattpocock/skills. Indexed from skills.sh.",
+    "longDescription": "Ask Matt is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery. It is not audited or authored by us. Source is public on the upstream repo.",
+    "author": "mattpocock/skills",
+    "version": "see upstream",
+    "platforms": [
+      "generic"
+    ],
+    "categories": [
+      "Agent Workflows"
+    ],
+    "installCommand": "npx skills add mattpocock/skills",
+    "repoUrl": "https://github.com/mattpocock/skills",
+    "docsUrl": "https://www.skills.sh/mattpocock/skills/ask-matt",
+    "license": "MIT",
+    "status": "stable",
+    "provenance": "indexed",
+    "price": "free",
+    "featured": false,
+    "tags": [
+      "ask-matt",
+      "agent workflows"
+    ],
+    "createdAt": "2025-01-01",
+    "firstSeenAt": "2026-06-17",
+    "updatedAt": "2026-12-10",
+    "stats": {
+      "installs": 969058,
+      "stars": 354722,
+      "fetchedAt": "2026-12-22"
+    },
+    "source": "mattpocock/skills",
+    "external": true,
+    "trending": false
+  },
+  {
+    "id": "mattpocock-skills-to-spec",
+    "name": "To Spec",
+    "slug": "mattpocock-skills-to-spec",
+    "kind": "listing",
+    "description": "To Spec. Open agent skill from mattpocock/skills. Indexed from skills.sh.",
+    "longDescription": "To Spec is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery. It is not audited or authored by us. Source is public on the upstream repo.",
+    "author": "mattpocock/skills",
+    "version": "see upstream",
+    "platforms": [
+      "generic"
+    ],
+    "categories": [
+      "Agent Workflows"
+    ],
+    "installCommand": "npx skills add mattpocock/skills",
+    "repoUrl": "https://github.com/mattpocock/skills",
+    "docsUrl": "https://www.skills.sh/mattpocock/skills/to-spec",
+    "license": "MIT",
+    "status": "stable",
+    "provenance": "indexed",
+    "price": "free",
+    "featured": false,
+    "tags": [
+      "to-spec",
+      "agent workflows"
+    ],
+    "createdAt": "2025-01-01",
+    "firstSeenAt": "2026-07-02",
+    "updatedAt": "2026-08-19",
+    "stats": {
+      "installs": 947187,
+      "stars": 354722,
+      "fetchedAt": "2026-12-22"
+    },
+    "source": "mattpocock/skills",
+    "external": true,
+    "trending": false
+  },
+  {
+    "id": "mattpocock-skills-to-tickets",
+    "name": "To Tickets",
+    "slug": "mattpocock-skills-to-tickets",
+    "kind": "listing",
+    "description": "To Tickets. Open agent skill from mattpocock/skills. Indexed from skills.sh.",
+    "longDescription": "To Tickets is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery. It is not audited or authored by us. Source is public on the upstream repo.",
+    "author": "mattpocock/skills",
+    "version": "see upstream",
+    "platforms": [
+      "generic"
+    ],
+    "categories": [
+      "Agent Workflows"
+    ],
+    "installCommand": "npx skills add mattpocock/skills",
+    "repoUrl": "https://github.com/mattpocock/skills",
+    "docsUrl": "https://www.skills.sh/mattpocock/skills/to-tickets",
+    "license": "MIT",
+    "status": "stable",
+    "provenance": "indexed",
+    "price": "free",
+    "featured": false,
+    "tags": [
+      "to-tickets",
+      "agent workflows"
+    ],
+    "createdAt": "2025-01-01",
+    "firstSeenAt": "2026-07-02",
+    "updatedAt": "2026-11-29",
+    "stats": {
+      "installs": 941213,
+      "stars": 354722,
+      "fetchedAt": "2026-12-22"
+    },
+    "source": "mattpocock/skills",
+    "external": true,
+    "trending": false
+  },
+  {
+    "id": "mattpocock-skills-implement",
+    "name": "Implement",
+    "slug": "mattpocock-skills-implement",
+    "kind": "listing",
+    "description": "Implement. Open agent skill from mattpocock/skills. Indexed from skills.sh.",
+    "longDescription": "Implement is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery. It is not audited or authored by us. Source is public on the upstream repo.",
+    "author": "mattpocock/skills",
+    "version": "see upstream",
+    "platforms": [
+      "generic"
+    ],
+    "categories": [
+      "Agent Workflows"
+    ],
+    "installCommand": "npx skills add mattpocock/skills",
+    "repoUrl": "https://github.com/mattpocock/skills",
+    "docsUrl": "https://www.skills.sh/mattpocock/skills/implement",
+    "license": "MIT",
+    "status": "stable",
+    "provenance": "indexed",
+    "price": "free",
+    "featured": false,
+    "tags": [
+      "implement",
+      "agent workflows"
+    ],
+    "createdAt": "2025-01-01",
+    "firstSeenAt": "2026-06-17",
+    "updatedAt": "2026-12-15",
+    "stats": {
+      "installs": 996793,
+      "stars": 354722,
+      "fetchedAt": "2026-12-22"
+    },
+    "source": "mattpocock/skills",
+    "external": true,
+    "trending": false
+  },
+  {
+    "id": "mattpocock-skills-code-review",
+    "name": "Code Review",
+    "slug": "mattpocock-skills-code-review",
+    "kind": "listing",
+    "description": "Code Review. Open agent skill from mattpocock/skills. Indexed from skills.sh.",
+    "longDescription": "Code Review is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery. It is not audited or authored by us. Source is public on the upstream repo.",
+    "author": "mattpocock/skills",
+    "version": "see upstream",
+    "platforms": [
+      "generic"
+    ],
+    "categories": [
+      "Agent Workflows"
+    ],
+    "installCommand": "npx skills add mattpocock/skills",
+    "repoUrl": "https://github.com/mattpocock/skills",
+    "docsUrl": "https://www.skills.sh/mattpocock/skills/code-review",
+    "license": "MIT",
+    "status": "stable",
+    "provenance": "indexed",
+    "price": "free",
+    "featured": false,
+    "tags": [
+      "code-review",
+      "agent workflows"
+    ],
+    "createdAt": "2025-01-01",
+    "firstSeenAt": "2026-07-01",
+    "updatedAt": "2026-12-14",
+    "stats": {
+      "installs": 1037115,
+      "stars": 354722,
+      "fetchedAt": "2026-12-22"
+    },
+    "source": "mattpocock/skills",
+    "external": true,
+    "trending": false
+  },
+  {
+    "id": "mattpocock-skills-retro",
+    "name": "Retro",
+    "slug": "mattpocock-skills-retro",
+    "kind": "listing",
+    "description": "Retro. Open agent skill from mattpocock/skills. Indexed from skills.sh.",
+    "longDescription": "Retro is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery. It is not audited or authored by us. Source is public on the upstream repo.",
+    "author": "mattpocock/skills",
+    "version": "see upstream",
+    "platforms": [
+      "generic"
+    ],
+    "categories": [
+      "Agent Workflows"
+    ],
+    "installCommand": "npx skills add mattpocock/skills",
+    "repoUrl": "https://github.com/mattpocock/skills",
+    "docsUrl": "https://www.skills.sh/mattpocock/skills/retro",
+    "license": "MIT",
+    "status": "stable",
+    "provenance": "indexed",
+    "price": "free",
+    "featured": false,
+    "tags": [
+      "retro",
+      "agent workflows"
+    ],
+    "createdAt": "2025-01-01",
+    "firstSeenAt": "2026-08-24",
+    "updatedAt": "2026-12-04",
+    "stats": {
+      "installs": 483274,
+      "stars": 354722,
+      "fetchedAt": "2026-12-22"
+    },
+    "source": "mattpocock/skills",
+    "external": true,
+    "trending": false
+  },
+  {
+    "id": "mattpocock-skills-wayfinder",
+    "name": "Wayfinder",
+    "slug": "mattpocock-skills-wayfinder",
+    "kind": "listing",
+    "description": "Wayfinder. Open agent skill from mattpocock/skills. Indexed from skills.sh.",
+    "longDescription": "Wayfinder is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery. It is not audited or authored by us. Source is public on the upstream repo.",
+    "author": "mattpocock/skills",
+    "version": "see upstream",
+    "platforms": [
+      "generic"
+    ],
+    "categories": [
+      "Agent Workflows"
+    ],
+    "installCommand": "npx skills add mattpocock/skills",
+    "repoUrl": "https://github.com/mattpocock/skills",
+    "docsUrl": "https://www.skills.sh/mattpocock/skills/wayfinder",
+    "license": "MIT",
+    "status": "stable",
+    "provenance": "indexed",
+    "price": "free",
+    "featured": false,
+    "tags": [
+      "wayfinder",
+      "agent workflows"
+    ],
+    "createdAt": "2025-01-01",
+    "firstSeenAt": "2026-07-01",
+    "updatedAt": "2026-12-17",
+    "stats": {
+      "installs": 937121,
+      "stars": 354722,
+      "fetchedAt": "2026-12-22"
+    },
+    "source": "mattpocock/skills",
+    "external": true,
+    "trending": false
+  },
+  {
+    "id": "mattpocock-skills-research",
+    "name": "Research",
+    "slug": "mattpocock-skills-research",
+    "kind": "listing",
+    "description": "Research. Open agent skill from mattpocock/skills. Indexed from skills.sh.",
+    "longDescription": "Research is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery. It is not audited or authored by us. Source is public on the upstream repo.",
+    "author": "mattpocock/skills",
+    "version": "see upstream",
+    "platforms": [
+      "generic"
+    ],
+    "categories": [
+      "Agent Workflows"
+    ],
+    "installCommand": "npx skills add mattpocock/skills",
+    "repoUrl": "https://github.com/mattpocock/skills",
+    "docsUrl": "https://www.skills.sh/mattpocock/skills/research",
+    "license": "MIT",
+    "status": "stable",
+    "provenance": "indexed",
+    "price": "free",
+    "featured": false,
+    "tags": [
+      "research",
+      "agent workflows"
+    ],
+    "createdAt": "2025-01-01",
+    "firstSeenAt": "2026-07-02",
+    "updatedAt": "2026-10-29",
+    "stats": {
+      "installs": 935306,
+      "stars": 354722,
+      "fetchedAt": "2026-12-22"
+    },
+    "source": "mattpocock/skills",
+    "external": true,
+    "trending": false
+  },
+  {
+    "id": "mattpocock-skills-diagnosing-bugs",
+    "name": "Diagnosing Bugs",
+    "slug": "mattpocock-skills-diagnosing-bugs",
+    "kind": "listing",
+    "description": "Diagnosing Bugs. Open agent skill from mattpocock/skills. Indexed from skills.sh.",
+    "longDescription": "Diagnosing Bugs is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery. It is not audited or authored by us. Source is public on the upstream repo.",
+    "author": "mattpocock/skills",
+    "version": "see upstream",
+    "platforms": [
+      "generic"
+    ],
+    "categories": [
+      "Agent Workflows"
+    ],
+    "installCommand": "npx skills add mattpocock/skills",
+    "repoUrl": "https://github.com/mattpocock/skills",
+    "docsUrl": "https://www.skills.sh/mattpocock/skills/diagnosing-bugs",
+    "license": "MIT",
+    "status": "stable",
+    "provenance": "indexed",
+    "price": "free",
+    "featured": false,
+    "tags": [
+      "diagnosing-bugs",
+      "agent workflows"
+    ],
+    "createdAt": "2025-01-01",
+    "firstSeenAt": "2026-06-04",
+    "updatedAt": "2026-10-07",
+    "stats": {
+      "installs": 1069537,
+      "stars": 354722,
+      "fetchedAt": "2026-12-22"
+    },
+    "source": "mattpocock/skills",
+    "external": true,
+    "trending": false
+  },
+  {
+    "id": "mattpocock-skills-wizard",
+    "name": "Wizard",
+    "slug": "mattpocock-skills-wizard",
+    "kind": "listing",
+    "description": "Wizard. Open agent skill from mattpocock/skills. Indexed from skills.sh.",
+    "longDescription": "Wizard is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery. It is not audited or authored by us. Source is public on the upstream repo.",
+    "author": "mattpocock/skills",
+    "version": "see upstream",
+    "platforms": [
+      "generic"
+    ],
+    "categories": [
+      "Agent Workflows"
+    ],
+    "installCommand": "npx skills add mattpocock/skills",
+    "repoUrl": "https://github.com/mattpocock/skills",
+    "docsUrl": "https://www.skills.sh/mattpocock/skills/wizard",
+    "license": "MIT",
+    "status": "stable",
+    "provenance": "indexed",
+    "price": "free",
+    "featured": false,
+    "tags": [
+      "wizard",
+      "agent workflows"
+    ],
+    "createdAt": "2025-01-01",
+    "firstSeenAt": "2026-06-29",
+    "updatedAt": "2026-12-18",
+    "stats": {
+      "installs": 747613,
+      "stars": 354722,
+      "fetchedAt": "2026-12-22"
+    },
+    "source": "mattpocock/skills",
+    "external": true,
+    "trending": false
+  },
+  {
+    "id": "mattpocock-skills-implement-spec",
+    "name": "Implement Spec",
+    "slug": "mattpocock-skills-implement-spec",
+    "kind": "listing",
+    "description": "Implement Spec. Open agent skill from mattpocock/skills. Indexed from skills.sh.",
+    "longDescription": "Implement Spec is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery. It is not audited or authored by us. Source is public on the upstream repo.",
+    "author": "mattpocock/skills",
+    "version": "see upstream",
+    "platforms": [
+      "generic"
+    ],
+    "categories": [
+      "Agent Workflows"
+    ],
+    "installCommand": "npx skills add mattpocock/skills",
+    "repoUrl": "https://github.com/mattpocock/skills",
+    "docsUrl": "https://www.skills.sh/mattpocock/skills/implement-spec",
+    "license": "MIT",
+    "status": "stable",
+    "provenance": "indexed",
+    "price": "free",
+    "featured": false,
+    "tags": [
+      "implement-spec",
+      "agent workflows"
+    ],
+    "createdAt": "2025-01-01",
+    "firstSeenAt": "2026-08-21",
+    "updatedAt": "2026-12-05",
+    "stats": {
+      "installs": 480223,
+      "stars": 354722,
+      "fetchedAt": "2026-12-22"
+    },
+    "source": "mattpocock/skills",
+    "external": true,
+    "trending": false
+  },
+  {
+    "id": "mattpocock-skills-handoff",
+    "name": "Handoff",
+    "slug": "mattpocock-skills-handoff",
+    "kind": "listing",
+    "description": "Handoff. Open agent skill from mattpocock/skills. Indexed from skills.sh.",
+    "longDescription": "Handoff is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery. It is not audited or authored by us. Source is public on the upstream repo.",
+    "author": "mattpocock/skills",
+    "version": "see upstream",
+    "platforms": [
+      "generic"
+    ],
+    "categories": [
+      "Agent Workflows"
+    ],
+    "installCommand": "npx skills add mattpocock/skills",
+    "repoUrl": "https://github.com/mattpocock/skills",
+    "docsUrl": "https://www.skills.sh/mattpocock/skills/handoff",
+    "license": "MIT",
+    "status": "stable",
+    "provenance": "indexed",
+    "price": "free",
+    "featured": false,
+    "tags": [
+      "handoff",
+      "agent workflows"
+    ],
+    "createdAt": "2025-01-01",
+    "firstSeenAt": "2026-05-06",
+    "updatedAt": "2026-12-05",
+    "stats": {
+      "installs": 1276084,
+      "stars": 354722,
+      "fetchedAt": "2026-12-22"
+    },
+    "source": "mattpocock/skills",
+    "external": true,
+    "trending": false
+  },
+  {
+    "id": "mattpocock-skills-to-questionnaire",
+    "name": "To Questionnaire",
+    "slug": "mattpocock-skills-to-questionnaire",
+    "kind": "listing",
+    "description": "To Questionnaire. Open agent skill from mattpocock/skills. Indexed from skills.sh.",
+    "longDescription": "To Questionnaire is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery. It is not audited or authored by us. Source is public on the upstream repo.",
+    "author": "mattpocock/skills",
+    "version": "see upstream",
+    "platforms": [
+      "generic"
+    ],
+    "categories": [
+      "Agent Workflows"
+    ],
+    "installCommand": "npx skills add mattpocock/skills",
+    "repoUrl": "https://github.com/mattpocock/skills",
+    "docsUrl": "https://www.skills.sh/mattpocock/skills/to-questionnaire",
+    "license": "MIT",
+    "status": "stable",
+    "provenance": "indexed",
+    "price": "free",
+    "featured": false,
+    "tags": [
+      "to-questionnaire",
+      "agent workflows"
+    ],
+    "createdAt": "2025-01-01",
+    "firstSeenAt": "2026-07-14",
+    "updatedAt": "2026-08-19",
+    "stats": {
+      "installs": 696540,
+      "stars": 354722,
+      "fetchedAt": "2026-12-22"
+    },
+    "source": "mattpocock/skills",
+    "external": true,
+    "trending": false
+  },
+  {
+    "id": "mattpocock-skills-teach",
+    "name": "Teach",
+    "slug": "mattpocock-skills-teach",
+    "kind": "listing",
+    "description": "Teach. Open agent skill from mattpocock/skills. Indexed from skills.sh.",
+    "longDescription": "Teach is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery. It is not audited or authored by us. Source is public on the upstream repo.",
+    "author": "mattpocock/skills",
+    "version": "see upstream",
+    "platforms": [
+      "generic"
+    ],
+    "categories": [
+      "Agent Workflows"
+    ],
+    "installCommand": "npx skills add mattpocock/skills",
+    "repoUrl": "https://github.com/mattpocock/skills",
+    "docsUrl": "https://www.skills.sh/mattpocock/skills/teach",
+    "license": "MIT",
+    "status": "stable",
+    "provenance": "indexed",
+    "price": "free",
+    "featured": false,
+    "tags": [
+      "teach",
+      "agent workflows"
+    ],
+    "createdAt": "2025-01-01",
+    "firstSeenAt": "2026-05-27",
+    "updatedAt": "2026-12-14",
+    "stats": {
+      "installs": 1076439,
+      "stars": 354722,
+      "fetchedAt": "2026-12-22"
+    },
+    "source": "mattpocock/skills",
+    "external": true,
+    "trending": false
+  },
+  {
+    "id": "mattpocock-skills-wait-what",
+    "name": "Wait What",
+    "slug": "mattpocock-skills-wait-what",
+    "kind": "listing",
+    "description": "Wait What. Open agent skill from mattpocock/skills. Indexed from skills.sh.",
+    "longDescription": "Wait What is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery. It is not audited or authored by us. Source is public on the upstream repo.",
+    "author": "mattpocock/skills",
+    "version": "see upstream",
+    "platforms": [
+      "generic"
+    ],
+    "categories": [
+      "Agent Workflows"
+    ],
+    "installCommand": "npx skills add mattpocock/skills",
+    "repoUrl": "https://github.com/mattpocock/skills",
+    "docsUrl": "https://www.skills.sh/mattpocock/skills/wait-what",
+    "license": "MIT",
+    "status": "stable",
+    "provenance": "indexed",
+    "price": "free",
+    "featured": false,
+    "tags": [
+      "wait-what",
+      "agent workflows"
+    ],
+    "createdAt": "2025-01-01",
+    "firstSeenAt": "2026-08-05",
+    "updatedAt": "2026-09-17",
+    "stats": {
+      "installs": 645417,
+      "stars": 354722,
+      "fetchedAt": "2026-12-22"
+    },
+    "source": "mattpocock/skills",
+    "external": true,
+    "trending": false
+  },
+  {
+    "id": "mattpocock-skills-writing-for-agents",
+    "name": "Writing For Agents",
+    "slug": "mattpocock-skills-writing-for-agents",
+    "kind": "listing",
+    "description": "Writing For Agents. Open agent skill from mattpocock/skills. Indexed from skills.sh.",
+    "longDescription": "Writing For Agents is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery. It is not audited or authored by us. Source is public on the upstream repo.",
+    "author": "mattpocock/skills",
+    "version": "see upstream",
+    "platforms": [
+      "generic"
+    ],
+    "categories": [
+      "Agent Workflows"
+    ],
+    "installCommand": "npx skills add mattpocock/skills",
+    "repoUrl": "https://github.com/mattpocock/skills",
+    "docsUrl": "https://www.skills.sh/mattpocock/skills/writing-for-agents",
+    "license": "MIT",
+    "status": "stable",
+    "provenance": "indexed",
+    "price": "free",
+    "featured": false,
+    "tags": [
+      "writing-for-agents",
+      "agent workflows"
+    ],
+    "createdAt": "2025-01-01",
+    "firstSeenAt": "2026-07-27",
+    "updatedAt": "2026-08-19",
+    "stats": {
+      "installs": 691541,
+      "stars": 354722,
+      "fetchedAt": "2026-12-22"
+    },
+    "source": "mattpocock/skills",
+    "external": true,
+    "trending": false
+  },
+  {
+    "id": "mattpocock-skills-pr",
+    "name": "PR",
+    "slug": "mattpocock-skills-pr",
+    "kind": "listing",
+    "description": "PR. Open agent skill from mattpocock/skills. Indexed from skills.sh.",
+    "longDescription": "PR is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery. It is not audited or authored by us. Source is public on the upstream repo.",
+    "author": "mattpocock/skills",
+    "version": "see upstream",
+    "platforms": [
+      "generic"
+    ],
+    "categories": [
+      "Agent Workflows"
+    ],
+    "installCommand": "npx skills add mattpocock/skills",
+    "repoUrl": "https://github.com/mattpocock/skills",
+    "docsUrl": "https://www.skills.sh/mattpocock/skills/pr",
+    "license": "MIT",
+    "status": "stable",
+    "provenance": "indexed",
+    "price": "free",
+    "featured": false,
+    "tags": [
+      "pr",
+      "agent workflows"
+    ],
+    "createdAt": "2025-01-01",
+    "firstSeenAt": "2026-09-17",
+    "updatedAt": "2026-09-24",
+    "stats": {
+      "installs": 367642,
+      "stars": 354722,
+      "fetchedAt": "2026-12-22"
+    },
+    "source": "mattpocock/skills",
+    "external": true,
+    "trending": false
+  },
+  {
+    "id": "mattpocock-skills-codebase-design",
+    "name": "Codebase Design",
+    "slug": "mattpocock-skills-codebase-design",
+    "kind": "listing",
+    "description": "Codebase Design. Open agent skill from mattpocock/skills. Indexed from skills.sh.",
+    "longDescription": "Codebase Design is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery. It is not audited or authored by us. Source is public on the upstream repo.",
+    "author": "mattpocock/skills",
+    "version": "see upstream",
+    "platforms": [
+      "generic"
+    ],
+    "categories": [
+      "Agent Workflows"
+    ],
+    "installCommand": "npx skills add mattpocock/skills",
+    "repoUrl": "https://github.com/mattpocock/skills",
+    "docsUrl": "https://www.skills.sh/mattpocock/skills/codebase-design",
+    "license": "MIT",
+    "status": "stable",
+    "provenance": "indexed",
+    "price": "free",
+    "featured": false,
+    "tags": [
+      "codebase-design",
+      "agent workflows"
+    ],
+    "createdAt": "2025-01-01",
+    "firstSeenAt": "2026-06-04",
+    "updatedAt": "2026-10-29",
+    "stats": {
+      "installs": 1099010,
+      "stars": 354722,
+      "fetchedAt": "2026-12-22"
+    },
+    "source": "mattpocock/skills",
+    "external": true,
+    "trending": false
+  },
+  {
+    "id": "mattpocock-skills-domain-modeling",
+    "name": "Domain Modeling",
+    "slug": "mattpocock-skills-domain-modeling",
+    "kind": "listing",
+    "description": "Domain Modeling. Open agent skill from mattpocock/skills. Indexed from skills.sh.",
+    "longDescription": "Domain Modeling is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery. It is not audited or authored by us. Source is public on the upstream repo.",
+    "author": "mattpocock/skills",
+    "version": "see upstream",
+    "platforms": [
+      "generic"
+    ],
+    "categories": [
+      "Agent Workflows"
+    ],
+    "installCommand": "npx skills add mattpocock/skills",
+    "repoUrl": "https://github.com/mattpocock/skills",
+    "docsUrl": "https://www.skills.sh/mattpocock/skills/domain-modeling",
+    "license": "MIT",
+    "status": "stable",
+    "provenance": "indexed",
+    "price": "free",
+    "featured": false,
+    "tags": [
+      "domain-modeling",
+      "agent workflows"
+    ],
+    "createdAt": "2025-01-01",
+    "firstSeenAt": "2026-06-04",
+    "updatedAt": "2026-12-10",
+    "stats": {
+      "installs": 1141184,
+      "stars": 354722,
+      "fetchedAt": "2026-12-22"
+    },
+    "source": "mattpocock/skills",
+    "external": true,
+    "trending": false
+  },
+  {
+    "id": "mattpocock-skills-grilling",
+    "name": "Grilling",
+    "slug": "mattpocock-skills-grilling",
+    "kind": "listing",
+    "description": "Grilling. Open agent skill from mattpocock/skills. Indexed from skills.sh.",
+    "longDescription": "Grilling is an open agent skill published by mattpocock/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add mattpocock/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery. It is not audited or authored by us. Source is public on the upstream repo.",
+    "author": "mattpocock/skills",
+    "version": "see upstream",
+    "platforms": [
+      "generic"
+    ],
+    "categories": [
+      "Agent Workflows"
+    ],
+    "installCommand": "npx skills add mattpocock/skills",
+    "repoUrl": "https://github.com/mattpocock/skills",
+    "docsUrl": "https://www.skills.sh/mattpocock/skills/grilling",
+    "license": "MIT",
+    "status": "stable",
+    "provenance": "indexed",
+    "price": "free",
+    "featured": false,
+    "tags": [
+      "grilling",
+      "agent workflows"
+    ],
+    "createdAt": "2025-01-01",
+    "firstSeenAt": "2026-06-04",
+    "updatedAt": "2026-12-09",
+    "stats": {
+      "installs": 1317481,
+      "stars": 354722,
+      "fetchedAt": "2026-12-22"
+    },
+    "source": "mattpocock/skills",
     "external": true,
     "trending": false
   }

@@ -25,6 +25,26 @@ const nextConfig: NextConfig = {
         destination: "/",
         permanent: true,
       },
+      {
+        source: "/skills/mattpocock-skills-to-prd",
+        destination: "/skills/mattpocock-skills-to-spec",
+        permanent: true,
+      },
+      {
+        source: "/skills/mattpocock-skills-to-issues",
+        destination: "/skills/mattpocock-skills-to-tickets",
+        permanent: true,
+      },
+      {
+        source: "/skills/mattpocock-skills-diagnose",
+        destination: "/skills/mattpocock-skills-diagnosing-bugs",
+        permanent: true,
+      },
+      {
+        source: "/skills/mattpocock-skills-write-a-skill",
+        destination: "/skills/mattpocock-skills-writing-for-agents",
+        permanent: true,
+      },
     ]
   },
 }

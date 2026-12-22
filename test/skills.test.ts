@@ -12,6 +12,46 @@ import {
   PLATFORMS,
 } from "../lib/skills"
 import { clawhubListings } from "../lib/clawhub"
+import nextConfig from "../next.config"
+
+const MATT_POCOCK_OFFICIAL = [
+  "setup-matt-pocock-skills",
+  "ask-matt",
+  "grill-with-docs",
+  "to-spec",
+  "to-tickets",
+  "implement",
+  "code-review",
+  "retro",
+  "wayfinder",
+  "prototype",
+  "research",
+  "improve-codebase-architecture",
+  "diagnosing-bugs",
+  "triage",
+  "wizard",
+  "implement-spec",
+  "grill-me",
+  "handoff",
+  "to-questionnaire",
+  "teach",
+  "wait-what",
+  "writing-for-agents",
+  "pr",
+  "codebase-design",
+  "domain-modeling",
+  "grilling",
+  "tdd",
+] as const
+
+const MATT_POCOCK_RETIRED = [
+  "to-prd",
+  "to-issues",
+  "diagnose",
+  "write-a-skill",
+  "zoom-out",
+  "caveman",
+] as const
 
 describe("skills catalog", () => {
   it("has unique slugs", () => {
@@ -68,6 +108,54 @@ describe("skills catalog", () => {
     assert.equal(postgres.stats?.stars, supabase.stats?.stars)
     assert.ok(postgres.updatedAt)
     assert.ok(supabase.updatedAt)
+  })
+
+  it("keeps an updated date on listings whose GitHub folder name differs", () => {
+    const taste = getSkillBySlug("leonxlnx-taste-skill-design-taste-frontend")
+    const polish = getSkillBySlug("pbakaus-impeccable-polish")
+    const renamed = getSkillBySlug("leonxlnx-taste-skill-minimalist-ui")
+    assert.ok(taste?.updatedAt)
+    assert.ok(polish?.updatedAt)
+    assert.ok(renamed?.updatedAt)
+  })
+
+  it("lists the official Matt Pocock skills as attributed MIT indexes", () => {
+    for (const name of MATT_POCOCK_OFFICIAL) {
+      const skill = getSkillBySlug(`mattpocock-skills-${name}`)
+      assert.ok(skill, `missing official listing ${name}`)
+      assert.equal(skill.kind, "listing")
+      assert.equal(skill.provenance, "indexed")
+      assert.equal(skill.license, "MIT")
+      assert.equal(skill.author, "mattpocock/skills")
+      assert.equal(skill.source, "mattpocock/skills")
+      assert.equal(skill.repoUrl, "https://github.com/mattpocock/skills")
+      assert.equal(skill.docsUrl, `https://www.skills.sh/mattpocock/skills/${name}`)
+      assert.equal(skill.installCommand, "npx skills add mattpocock/skills")
+      assert.match(skill.longDescription, /Solid State indexes this listing for discovery/)
+      assert.match(skill.longDescription, /It is not audited or authored by us/)
+      assert.ok(skill.longDescription.length < 600)
+      assert.doesNotMatch(skill.longDescription, /Call the Skill tool/)
+      assert.doesNotMatch(skill.description, /SKILL\.md/)
+    }
+  })
+
+  it("does not keep retired Matt Pocock skill names in the catalog", () => {
+    for (const name of MATT_POCOCK_RETIRED) {
+      assert.equal(getSkillBySlug(`mattpocock-skills-${name}`), undefined)
+    }
+  })
+
+  it("redirects renamed Matt Pocock listing URLs to the current skill", async () => {
+    const redirects = (await nextConfig.redirects?.()) ?? []
+    const bySource = Object.fromEntries(redirects.map((row) => [row.source, row]))
+    assert.equal(bySource["/skills/mattpocock-skills-to-prd"]?.destination, "/skills/mattpocock-skills-to-spec")
+    assert.equal(bySource["/skills/mattpocock-skills-to-issues"]?.destination, "/skills/mattpocock-skills-to-tickets")
+    assert.equal(bySource["/skills/mattpocock-skills-diagnose"]?.destination, "/skills/mattpocock-skills-diagnosing-bugs")
+    assert.equal(
+      bySource["/skills/mattpocock-skills-write-a-skill"]?.destination,
+      "/skills/mattpocock-skills-writing-for-agents"
+    )
+    assert.equal(bySource["/skills/mattpocock-skills-to-prd"]?.permanent, true)
   })
 })
 
