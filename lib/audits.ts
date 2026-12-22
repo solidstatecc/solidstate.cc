@@ -1,7 +1,7 @@
 // AUTO-GENERATED, security audit verdicts mirrored from skills.sh partners.
 // Verdicts are theirs, not ours. We surface them with attribution.
 // Skills not listed are not yet audited.
-// Regenerated 2026-12-21 by scripts/refresh-audits.mjs.
+// Regenerated 2026-12-22 by scripts/refresh-audits.mjs.
 
 export type AuditStatus = "pass" | "warn" | "fail"
 
@@ -76,7 +76,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T10:01:30.886Z"
+        "auditedAt": "2026-12-21T20:27:16.836Z"
       },
       {
         "provider": "Socket",
@@ -89,7 +89,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-21T10:00:58.110159+00:00"
+        "auditedAt": "2026-12-21T20:26:58.221343+00:00"
       },
       {
         "provider": "Runlayer",
@@ -537,6 +537,39 @@ export const audits: AuditRow[] = [
         "status": "pass",
         "riskLevel": "NONE",
         "auditedAt": "2026-04-15T22:00:20.229Z"
+      }
+    ]
+  },
+  {
+    "id": "mattpocock/skills/ask-matt",
+    "name": "Ask Matt",
+    "slug": "mattpocock-skills-ask-matt",
+    "source": "mattpocock/skills",
+    "gen": "Safe",
+    "socket": "Pass",
+    "snyk": "Med Risk",
+    "snykRisk": "medium",
+    "url": "https://www.skills.sh/mattpocock/skills/ask-matt",
+    "partners": [
+      {
+        "provider": "Gen Agent Trust Hub",
+        "slug": "agent-trust-hub",
+        "status": "pass",
+        "riskLevel": "SAFE",
+        "auditedAt": "2026-12-21T11:02:54.395Z"
+      },
+      {
+        "provider": "Socket",
+        "slug": "socket",
+        "status": "pass",
+        "auditedAt": "2026-12-11T20:38:55.367Z"
+      },
+      {
+        "provider": "Snyk",
+        "slug": "snyk",
+        "status": "warn",
+        "riskLevel": "MEDIUM",
+        "auditedAt": "2026-12-10T20:38:06.232185+00:00"
       }
     ]
   },
@@ -1783,39 +1816,6 @@ export const audits: AuditRow[] = [
     ]
   },
   {
-    "id": "mattpocock/skills/caveman",
-    "name": "Caveman",
-    "slug": "mattpocock-skills-caveman",
-    "source": "mattpocock/skills",
-    "gen": "Safe",
-    "socket": "Pass",
-    "snyk": "Low Risk",
-    "snykRisk": "low",
-    "url": "https://www.skills.sh/mattpocock/skills/caveman",
-    "partners": [
-      {
-        "provider": "Gen Agent Trust Hub",
-        "slug": "agent-trust-hub",
-        "status": "pass",
-        "riskLevel": "SAFE",
-        "auditedAt": "2026-05-19T18:26:00.172Z"
-      },
-      {
-        "provider": "Socket",
-        "slug": "socket",
-        "status": "pass",
-        "auditedAt": "2026-05-19T18:25:57.216Z"
-      },
-      {
-        "provider": "Snyk",
-        "slug": "snyk",
-        "status": "pass",
-        "riskLevel": "LOW",
-        "auditedAt": "2026-05-19T18:25:52.889763+00:00"
-      }
-    ]
-  },
-  {
     "id": "juliusbrussee/caveman/caveman-commit",
     "name": "Caveman Commit",
     "slug": "juliusbrussee-caveman-caveman-commit",
@@ -2005,6 +2005,72 @@ export const audits: AuditRow[] = [
         "status": "fail",
         "riskLevel": "CRITICAL",
         "auditedAt": "2026-12-21T11:15:55.887097+00:00"
+      }
+    ]
+  },
+  {
+    "id": "mattpocock/skills/code-review",
+    "name": "Code Review",
+    "slug": "mattpocock-skills-code-review",
+    "source": "mattpocock/skills",
+    "gen": "Safe",
+    "socket": "Pass",
+    "snyk": "Med Risk",
+    "snykRisk": "medium",
+    "url": "https://www.skills.sh/mattpocock/skills/code-review",
+    "partners": [
+      {
+        "provider": "Gen Agent Trust Hub",
+        "slug": "agent-trust-hub",
+        "status": "pass",
+        "riskLevel": "SAFE",
+        "auditedAt": "2026-12-21T11:02:54.901Z"
+      },
+      {
+        "provider": "Socket",
+        "slug": "socket",
+        "status": "pass",
+        "auditedAt": "2026-12-21T10:01:04.937Z"
+      },
+      {
+        "provider": "Snyk",
+        "slug": "snyk",
+        "status": "warn",
+        "riskLevel": "MEDIUM",
+        "auditedAt": "2026-12-21T11:03:12.503086+00:00"
+      }
+    ]
+  },
+  {
+    "id": "mattpocock/skills/codebase-design",
+    "name": "Codebase Design",
+    "slug": "mattpocock-skills-codebase-design",
+    "source": "mattpocock/skills",
+    "gen": "Safe",
+    "socket": "Pass",
+    "snyk": "Low Risk",
+    "snykRisk": "low",
+    "url": "https://www.skills.sh/mattpocock/skills/codebase-design",
+    "partners": [
+      {
+        "provider": "Gen Agent Trust Hub",
+        "slug": "agent-trust-hub",
+        "status": "pass",
+        "riskLevel": "SAFE",
+        "auditedAt": "2026-12-21T11:01:55.280Z"
+      },
+      {
+        "provider": "Socket",
+        "slug": "socket",
+        "status": "pass",
+        "auditedAt": "2026-12-21T10:01:04.938Z"
+      },
+      {
+        "provider": "Snyk",
+        "slug": "snyk",
+        "status": "pass",
+        "riskLevel": "LOW",
+        "auditedAt": "2026-10-29T20:22:26.747591+00:00"
       }
     ]
   },
@@ -2458,35 +2524,35 @@ export const audits: AuditRow[] = [
     ]
   },
   {
-    "id": "mattpocock/skills/diagnose",
-    "name": "Diagnose",
-    "slug": "mattpocock-skills-diagnose",
+    "id": "mattpocock/skills/diagnosing-bugs",
+    "name": "Diagnosing Bugs",
+    "slug": "mattpocock-skills-diagnosing-bugs",
     "source": "mattpocock/skills",
     "gen": "Safe",
     "socket": "Pass",
-    "snyk": "Low Risk",
-    "snykRisk": "low",
-    "url": "https://www.skills.sh/mattpocock/skills/diagnose",
+    "snyk": "High Risk",
+    "snykRisk": "high",
+    "url": "https://www.skills.sh/mattpocock/skills/diagnosing-bugs",
     "partners": [
       {
         "provider": "Gen Agent Trust Hub",
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-05-19T18:26:13.507Z"
+        "auditedAt": "2026-12-21T11:01:16.250Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-05-19T18:25:57.735Z"
+        "auditedAt": "2026-12-21T10:01:04.818Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
-        "status": "pass",
-        "riskLevel": "LOW",
-        "auditedAt": "2026-05-19T18:25:53.831264+00:00"
+        "status": "fail",
+        "riskLevel": "HIGH",
+        "auditedAt": "2026-12-21T11:00:47.227872+00:00"
       }
     ]
   },
@@ -2628,6 +2694,39 @@ export const audits: AuditRow[] = [
         "status": "pass",
         "riskLevel": "LOW",
         "auditedAt": "2026-04-16T09:22:02.392Z"
+      }
+    ]
+  },
+  {
+    "id": "mattpocock/skills/domain-modeling",
+    "name": "Domain Modeling",
+    "slug": "mattpocock-skills-domain-modeling",
+    "source": "mattpocock/skills",
+    "gen": "Safe",
+    "socket": "Pass",
+    "snyk": "Critical Risk",
+    "snykRisk": "critical",
+    "url": "https://www.skills.sh/mattpocock/skills/domain-modeling",
+    "partners": [
+      {
+        "provider": "Gen Agent Trust Hub",
+        "slug": "agent-trust-hub",
+        "status": "pass",
+        "riskLevel": "SAFE",
+        "auditedAt": "2026-12-21T11:02:51.579Z"
+      },
+      {
+        "provider": "Socket",
+        "slug": "socket",
+        "status": "pass",
+        "auditedAt": "2026-12-05T20:34:36.686Z"
+      },
+      {
+        "provider": "Snyk",
+        "slug": "snyk",
+        "status": "fail",
+        "riskLevel": "CRITICAL",
+        "auditedAt": "2026-12-04T20:34:37.056979+00:00"
       }
     ]
   },
@@ -2784,8 +2883,8 @@ export const audits: AuditRow[] = [
     "source": "vercel-labs/skills",
     "gen": "Safe",
     "socket": "Pass",
-    "snyk": "Critical Risk",
-    "snykRisk": "critical",
+    "snyk": "Med Risk",
+    "snykRisk": "medium",
     "url": "https://www.skills.sh/vercel-labs/skills/find-skills",
     "partners": [
       {
@@ -2793,7 +2892,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:01:57.688Z"
+        "auditedAt": "2026-12-21T20:26:42.752Z"
       },
       {
         "provider": "Socket",
@@ -2804,9 +2903,9 @@ export const audits: AuditRow[] = [
       {
         "provider": "Snyk",
         "slug": "snyk",
-        "status": "fail",
-        "riskLevel": "CRITICAL",
-        "auditedAt": "2026-12-21T11:02:10.351038+00:00"
+        "status": "warn",
+        "riskLevel": "MEDIUM",
+        "auditedAt": "2026-12-21T20:26:26.659823+00:00"
       },
       {
         "provider": "Runlayer",
@@ -2981,7 +3080,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-02T22:55:12.242Z"
+        "auditedAt": "2026-12-21T16:25:28.442Z"
       },
       {
         "provider": "Socket",
@@ -3122,7 +3221,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-18T19:52:19.395Z"
+        "auditedAt": "2026-12-21T19:41:57.314Z"
       },
       {
         "provider": "Socket",
@@ -3135,7 +3234,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "fail",
         "riskLevel": "CRITICAL",
-        "auditedAt": "2026-12-18T19:52:06.599496+00:00"
+        "auditedAt": "2026-12-21T19:41:39.392457+00:00"
       },
       {
         "provider": "Runlayer",
@@ -3401,6 +3500,39 @@ export const audits: AuditRow[] = [
     ]
   },
   {
+    "id": "mattpocock/skills/grilling",
+    "name": "Grilling",
+    "slug": "mattpocock-skills-grilling",
+    "source": "mattpocock/skills",
+    "gen": "Safe",
+    "socket": "Pass",
+    "snyk": "Med Risk",
+    "snykRisk": "medium",
+    "url": "https://www.skills.sh/mattpocock/skills/grilling",
+    "partners": [
+      {
+        "provider": "Gen Agent Trust Hub",
+        "slug": "agent-trust-hub",
+        "status": "pass",
+        "riskLevel": "SAFE",
+        "auditedAt": "2026-12-21T10:01:48.103Z"
+      },
+      {
+        "provider": "Socket",
+        "slug": "socket",
+        "status": "pass",
+        "auditedAt": "2026-12-21T10:01:06.121Z"
+      },
+      {
+        "provider": "Snyk",
+        "slug": "snyk",
+        "status": "warn",
+        "riskLevel": "MEDIUM",
+        "auditedAt": "2026-12-21T10:01:07.176556+00:00"
+      }
+    ]
+  },
+  {
     "id": "heygen-com/hyperframes/gsap",
     "name": "GSAP",
     "slug": "heygen-com-hyperframes-gsap",
@@ -3437,6 +3569,39 @@ export const audits: AuditRow[] = [
         "status": "pass",
         "riskLevel": "NONE",
         "auditedAt": "2026-04-16T07:35:20.534Z"
+      }
+    ]
+  },
+  {
+    "id": "mattpocock/skills/handoff",
+    "name": "Handoff",
+    "slug": "mattpocock-skills-handoff",
+    "source": "mattpocock/skills",
+    "gen": "Safe",
+    "socket": "Pass",
+    "snyk": "Low Risk",
+    "snykRisk": "low",
+    "url": "https://www.skills.sh/mattpocock/skills/handoff",
+    "partners": [
+      {
+        "provider": "Gen Agent Trust Hub",
+        "slug": "agent-trust-hub",
+        "status": "pass",
+        "riskLevel": "SAFE",
+        "auditedAt": "2026-12-21T10:01:25.285Z"
+      },
+      {
+        "provider": "Socket",
+        "slug": "socket",
+        "status": "pass",
+        "auditedAt": "2026-12-06T20:37:13.688Z"
+      },
+      {
+        "provider": "Snyk",
+        "slug": "snyk",
+        "status": "pass",
+        "riskLevel": "LOW",
+        "auditedAt": "2026-12-21T10:01:07.281057+00:00"
       }
     ]
   },
@@ -3534,8 +3699,8 @@ export const audits: AuditRow[] = [
     "source": "heygen-com/hyperframes",
     "gen": "Safe",
     "socket": "Pass",
-    "snyk": "Med Risk",
-    "snykRisk": "medium",
+    "snyk": "Critical Risk",
+    "snykRisk": "critical",
     "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-cli",
     "partners": [
       {
@@ -3543,7 +3708,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-20T20:27:50.848Z"
+        "auditedAt": "2026-12-21T20:27:49.474Z"
       },
       {
         "provider": "Socket",
@@ -3554,9 +3719,9 @@ export const audits: AuditRow[] = [
       {
         "provider": "Snyk",
         "slug": "snyk",
-        "status": "warn",
-        "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-20T20:27:08.695837+00:00"
+        "status": "fail",
+        "riskLevel": "CRITICAL",
+        "auditedAt": "2026-12-21T20:27:27.739948+00:00"
       },
       {
         "provider": "ZeroLeaks",
@@ -3574,8 +3739,8 @@ export const audits: AuditRow[] = [
     "source": "heygen-com/hyperframes",
     "gen": "Safe",
     "socket": "Pass",
-    "snyk": "Critical Risk",
-    "snykRisk": "critical",
+    "snyk": "Med Risk",
+    "snykRisk": "medium",
     "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-registry",
     "partners": [
       {
@@ -3583,7 +3748,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T10:01:55.838Z"
+        "auditedAt": "2026-12-21T20:28:24.083Z"
       },
       {
         "provider": "Socket",
@@ -3594,9 +3759,9 @@ export const audits: AuditRow[] = [
       {
         "provider": "Snyk",
         "slug": "snyk",
-        "status": "fail",
-        "riskLevel": "CRITICAL",
-        "auditedAt": "2026-12-18T20:26:20.289602+00:00"
+        "status": "warn",
+        "riskLevel": "MEDIUM",
+        "auditedAt": "2026-12-21T20:27:51.195993+00:00"
       },
       {
         "provider": "ZeroLeaks",
@@ -3677,6 +3842,72 @@ export const audits: AuditRow[] = [
         "status": "pass",
         "riskLevel": "NONE",
         "auditedAt": "2026-04-15T22:08:29.687Z"
+      }
+    ]
+  },
+  {
+    "id": "mattpocock/skills/implement",
+    "name": "Implement",
+    "slug": "mattpocock-skills-implement",
+    "source": "mattpocock/skills",
+    "gen": "Safe",
+    "socket": "Pass",
+    "snyk": "Med Risk",
+    "snykRisk": "medium",
+    "url": "https://www.skills.sh/mattpocock/skills/implement",
+    "partners": [
+      {
+        "provider": "Gen Agent Trust Hub",
+        "slug": "agent-trust-hub",
+        "status": "pass",
+        "riskLevel": "SAFE",
+        "auditedAt": "2026-12-21T10:01:29.158Z"
+      },
+      {
+        "provider": "Socket",
+        "slug": "socket",
+        "status": "pass",
+        "auditedAt": "2026-12-16T20:38:30.799Z"
+      },
+      {
+        "provider": "Snyk",
+        "slug": "snyk",
+        "status": "warn",
+        "riskLevel": "MEDIUM",
+        "auditedAt": "2026-12-21T10:01:05.296721+00:00"
+      }
+    ]
+  },
+  {
+    "id": "mattpocock/skills/implement-spec",
+    "name": "Implement Spec",
+    "slug": "mattpocock-skills-implement-spec",
+    "source": "mattpocock/skills",
+    "gen": "Safe",
+    "socket": "Pass",
+    "snyk": "Med Risk",
+    "snykRisk": "medium",
+    "url": "https://www.skills.sh/mattpocock/skills/implement-spec",
+    "partners": [
+      {
+        "provider": "Gen Agent Trust Hub",
+        "slug": "agent-trust-hub",
+        "status": "pass",
+        "riskLevel": "SAFE",
+        "auditedAt": "2026-12-21T10:01:33.347Z"
+      },
+      {
+        "provider": "Socket",
+        "slug": "socket",
+        "status": "pass",
+        "auditedAt": "2026-12-21T10:01:05.748Z"
+      },
+      {
+        "provider": "Snyk",
+        "slug": "snyk",
+        "status": "warn",
+        "riskLevel": "MEDIUM",
+        "auditedAt": "2026-12-21T10:01:06.326092+00:00"
       }
     ]
   },
@@ -5294,6 +5525,39 @@ export const audits: AuditRow[] = [
     ]
   },
   {
+    "id": "mattpocock/skills/pr",
+    "name": "PR",
+    "slug": "mattpocock-skills-pr",
+    "source": "mattpocock/skills",
+    "gen": "Safe",
+    "socket": "Pass",
+    "snyk": "Low Risk",
+    "snykRisk": "low",
+    "url": "https://www.skills.sh/mattpocock/skills/pr",
+    "partners": [
+      {
+        "provider": "Gen Agent Trust Hub",
+        "slug": "agent-trust-hub",
+        "status": "pass",
+        "riskLevel": "SAFE",
+        "auditedAt": "2026-12-21T10:01:34.294Z"
+      },
+      {
+        "provider": "Socket",
+        "slug": "socket",
+        "status": "pass",
+        "auditedAt": "2026-12-21T10:01:05.782Z"
+      },
+      {
+        "provider": "Snyk",
+        "slug": "snyk",
+        "status": "pass",
+        "riskLevel": "LOW",
+        "auditedAt": "2026-12-21T10:01:06.472121+00:00"
+      }
+    ]
+  },
+  {
     "id": "coreyhaines31/marketingskills/product-marketing-context",
     "name": "Product Marketing Context",
     "slug": "coreyhaines31-marketingskills-product-marketing-context",
@@ -5568,8 +5832,8 @@ export const audits: AuditRow[] = [
     "source": "remotion-dev/skills",
     "gen": "Safe",
     "socket": "Pass",
-    "snyk": "Critical Risk",
-    "snykRisk": "critical",
+    "snyk": "High Risk",
+    "snykRisk": "high",
     "url": "https://www.skills.sh/remotion-dev/skills/remotion-best-practices",
     "partners": [
       {
@@ -5577,7 +5841,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T10:01:15.651Z"
+        "auditedAt": "2026-12-21T20:32:56.866Z"
       },
       {
         "provider": "Socket",
@@ -5589,8 +5853,8 @@ export const audits: AuditRow[] = [
         "provider": "Snyk",
         "slug": "snyk",
         "status": "fail",
-        "riskLevel": "CRITICAL",
-        "auditedAt": "2026-12-21T10:00:54.192844+00:00"
+        "riskLevel": "HIGH",
+        "auditedAt": "2026-12-21T20:32:51.126118+00:00"
       },
       {
         "provider": "Runlayer",
@@ -5699,6 +5963,72 @@ export const audits: AuditRow[] = [
         "status": "pass",
         "riskLevel": "NONE",
         "auditedAt": "2026-04-16T10:11:02.913Z"
+      }
+    ]
+  },
+  {
+    "id": "mattpocock/skills/research",
+    "name": "Research",
+    "slug": "mattpocock-skills-research",
+    "source": "mattpocock/skills",
+    "gen": "Safe",
+    "socket": "Pass",
+    "snyk": "Low Risk",
+    "snykRisk": "low",
+    "url": "https://www.skills.sh/mattpocock/skills/research",
+    "partners": [
+      {
+        "provider": "Gen Agent Trust Hub",
+        "slug": "agent-trust-hub",
+        "status": "pass",
+        "riskLevel": "SAFE",
+        "auditedAt": "2026-12-21T11:02:54.856Z"
+      },
+      {
+        "provider": "Socket",
+        "slug": "socket",
+        "status": "pass",
+        "auditedAt": "2026-12-21T10:01:04.984Z"
+      },
+      {
+        "provider": "Snyk",
+        "slug": "snyk",
+        "status": "pass",
+        "riskLevel": "LOW",
+        "auditedAt": "2026-10-29T20:24:48.924566+00:00"
+      }
+    ]
+  },
+  {
+    "id": "mattpocock/skills/retro",
+    "name": "Retro",
+    "slug": "mattpocock-skills-retro",
+    "source": "mattpocock/skills",
+    "gen": "Safe",
+    "socket": "Pass",
+    "snyk": "Med Risk",
+    "snykRisk": "medium",
+    "url": "https://www.skills.sh/mattpocock/skills/retro",
+    "partners": [
+      {
+        "provider": "Gen Agent Trust Hub",
+        "slug": "agent-trust-hub",
+        "status": "pass",
+        "riskLevel": "SAFE",
+        "auditedAt": "2026-12-21T10:01:20.594Z"
+      },
+      {
+        "provider": "Socket",
+        "slug": "socket",
+        "status": "pass",
+        "auditedAt": "2026-12-05T20:37:29.979Z"
+      },
+      {
+        "provider": "Snyk",
+        "slug": "snyk",
+        "status": "warn",
+        "riskLevel": "MEDIUM",
+        "auditedAt": "2026-12-21T10:01:04.176595+00:00"
       }
     ]
   },
@@ -6312,6 +6642,39 @@ export const audits: AuditRow[] = [
     ]
   },
   {
+    "id": "mattpocock/skills/teach",
+    "name": "Teach",
+    "slug": "mattpocock-skills-teach",
+    "source": "mattpocock/skills",
+    "gen": "Safe",
+    "socket": "Pass",
+    "snyk": "Med Risk",
+    "snykRisk": "medium",
+    "url": "https://www.skills.sh/mattpocock/skills/teach",
+    "partners": [
+      {
+        "provider": "Gen Agent Trust Hub",
+        "slug": "agent-trust-hub",
+        "status": "pass",
+        "riskLevel": "SAFE",
+        "auditedAt": "2026-12-21T10:01:48.522Z"
+      },
+      {
+        "provider": "Socket",
+        "slug": "socket",
+        "status": "pass",
+        "auditedAt": "2026-12-21T10:01:05.835Z"
+      },
+      {
+        "provider": "Snyk",
+        "slug": "snyk",
+        "status": "warn",
+        "riskLevel": "MEDIUM",
+        "auditedAt": "2026-12-21T10:01:07.605954+00:00"
+      }
+    ]
+  },
+  {
     "id": "obra/superpowers/test-driven-development",
     "name": "Test Driven Development",
     "slug": "obra-superpowers-test-driven-development",
@@ -6359,68 +6722,101 @@ export const audits: AuditRow[] = [
     ]
   },
   {
-    "id": "mattpocock/skills/to-issues",
-    "name": "To Issues",
-    "slug": "mattpocock-skills-to-issues",
-    "source": "mattpocock/skills",
-    "gen": "Safe",
-    "socket": "Pass",
-    "snyk": "Med Risk",
-    "snykRisk": "medium",
-    "url": "https://www.skills.sh/mattpocock/skills/to-issues",
-    "partners": [
-      {
-        "provider": "Gen Agent Trust Hub",
-        "slug": "agent-trust-hub",
-        "status": "pass",
-        "riskLevel": "SAFE",
-        "auditedAt": "2026-05-19T18:26:10.275Z"
-      },
-      {
-        "provider": "Socket",
-        "slug": "socket",
-        "status": "pass",
-        "auditedAt": "2026-05-19T18:26:05.139Z"
-      },
-      {
-        "provider": "Snyk",
-        "slug": "snyk",
-        "status": "warn",
-        "riskLevel": "MEDIUM",
-        "auditedAt": "2026-05-19T18:26:02.275517+00:00"
-      }
-    ]
-  },
-  {
-    "id": "mattpocock/skills/to-prd",
-    "name": "To PRD",
-    "slug": "mattpocock-skills-to-prd",
+    "id": "mattpocock/skills/to-questionnaire",
+    "name": "To Questionnaire",
+    "slug": "mattpocock-skills-to-questionnaire",
     "source": "mattpocock/skills",
     "gen": "Safe",
     "socket": "Pass",
     "snyk": "Low Risk",
     "snykRisk": "low",
-    "url": "https://www.skills.sh/mattpocock/skills/to-prd",
+    "url": "https://www.skills.sh/mattpocock/skills/to-questionnaire",
     "partners": [
       {
         "provider": "Gen Agent Trust Hub",
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-05-19T18:26:18.907Z"
+        "auditedAt": "2026-12-21T10:01:31.511Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-05-19T18:26:05.522Z"
+        "auditedAt": "2026-12-21T10:01:05.957Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "pass",
         "riskLevel": "LOW",
-        "auditedAt": "2026-05-19T18:26:02.420421+00:00"
+        "auditedAt": "2026-12-21T10:01:07.495700+00:00"
+      }
+    ]
+  },
+  {
+    "id": "mattpocock/skills/to-spec",
+    "name": "To Spec",
+    "slug": "mattpocock-skills-to-spec",
+    "source": "mattpocock/skills",
+    "gen": "Safe",
+    "socket": "Pass",
+    "snyk": "Low Risk",
+    "snykRisk": "low",
+    "url": "https://www.skills.sh/mattpocock/skills/to-spec",
+    "partners": [
+      {
+        "provider": "Gen Agent Trust Hub",
+        "slug": "agent-trust-hub",
+        "status": "pass",
+        "riskLevel": "SAFE",
+        "auditedAt": "2026-12-21T10:01:52.303Z"
+      },
+      {
+        "provider": "Socket",
+        "slug": "socket",
+        "status": "pass",
+        "auditedAt": "2026-08-19T13:27:02.478Z"
+      },
+      {
+        "provider": "Snyk",
+        "slug": "snyk",
+        "status": "pass",
+        "riskLevel": "LOW",
+        "auditedAt": "2026-12-21T10:01:05.358495+00:00"
+      }
+    ]
+  },
+  {
+    "id": "mattpocock/skills/to-tickets",
+    "name": "To Tickets",
+    "slug": "mattpocock-skills-to-tickets",
+    "source": "mattpocock/skills",
+    "gen": "Safe",
+    "socket": "Pass",
+    "snyk": "Med Risk",
+    "snykRisk": "medium",
+    "url": "https://www.skills.sh/mattpocock/skills/to-tickets",
+    "partners": [
+      {
+        "provider": "Gen Agent Trust Hub",
+        "slug": "agent-trust-hub",
+        "status": "pass",
+        "riskLevel": "SAFE",
+        "auditedAt": "2026-12-21T11:01:42.427Z"
+      },
+      {
+        "provider": "Socket",
+        "slug": "socket",
+        "status": "pass",
+        "auditedAt": "2026-11-29T20:33:16.987Z"
+      },
+      {
+        "provider": "Snyk",
+        "slug": "snyk",
+        "status": "warn",
+        "riskLevel": "MEDIUM",
+        "auditedAt": "2026-11-29T20:33:24.257255+00:00"
       }
     ]
   },
@@ -6560,20 +6956,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:11:18.593Z"
+        "auditedAt": "2026-12-21T22:15:32.988Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T11:03:03.446Z"
+        "auditedAt": "2026-12-21T22:14:59.793Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "pass",
         "riskLevel": "LOW",
-        "auditedAt": "2026-12-17T22:11:33.063345+00:00"
+        "auditedAt": "2026-12-21T22:14:30.328677+00:00"
       },
       {
         "provider": "Runlayer",
@@ -6914,6 +7310,72 @@ export const audits: AuditRow[] = [
     ]
   },
   {
+    "id": "mattpocock/skills/wait-what",
+    "name": "Wait What",
+    "slug": "mattpocock-skills-wait-what",
+    "source": "mattpocock/skills",
+    "gen": "Safe",
+    "socket": "Pass",
+    "snyk": "Low Risk",
+    "snykRisk": "low",
+    "url": "https://www.skills.sh/mattpocock/skills/wait-what",
+    "partners": [
+      {
+        "provider": "Gen Agent Trust Hub",
+        "slug": "agent-trust-hub",
+        "status": "pass",
+        "riskLevel": "SAFE",
+        "auditedAt": "2026-12-21T10:01:38.632Z"
+      },
+      {
+        "provider": "Socket",
+        "slug": "socket",
+        "status": "pass",
+        "auditedAt": "2026-12-21T10:01:07.140Z"
+      },
+      {
+        "provider": "Snyk",
+        "slug": "snyk",
+        "status": "pass",
+        "riskLevel": "LOW",
+        "auditedAt": "2026-12-21T10:01:07.428928+00:00"
+      }
+    ]
+  },
+  {
+    "id": "mattpocock/skills/wayfinder",
+    "name": "Wayfinder",
+    "slug": "mattpocock-skills-wayfinder",
+    "source": "mattpocock/skills",
+    "gen": "Safe",
+    "socket": "Pass",
+    "snyk": "Med Risk",
+    "snykRisk": "medium",
+    "url": "https://www.skills.sh/mattpocock/skills/wayfinder",
+    "partners": [
+      {
+        "provider": "Gen Agent Trust Hub",
+        "slug": "agent-trust-hub",
+        "status": "pass",
+        "riskLevel": "SAFE",
+        "auditedAt": "2026-12-21T11:07:32.162Z"
+      },
+      {
+        "provider": "Socket",
+        "slug": "socket",
+        "status": "pass",
+        "auditedAt": "2026-12-21T10:01:04.691Z"
+      },
+      {
+        "provider": "Snyk",
+        "slug": "snyk",
+        "status": "warn",
+        "riskLevel": "MEDIUM",
+        "auditedAt": "2026-12-17T20:41:33.955198+00:00"
+      }
+    ]
+  },
+  {
     "id": "vercel-labs/agent-skills/web-design-guidelines",
     "name": "Web Design Guidelines",
     "slug": "vercel-labs-agent-skills-web-design-guidelines",
@@ -7048,49 +7510,68 @@ export const audits: AuditRow[] = [
     ]
   },
   {
-    "id": "mattpocock/skills/write-a-skill",
-    "name": "Write A Skill",
-    "slug": "mattpocock-skills-write-a-skill",
+    "id": "mattpocock/skills/wizard",
+    "name": "Wizard",
+    "slug": "mattpocock-skills-wizard",
     "source": "mattpocock/skills",
     "gen": "Safe",
     "socket": "Pass",
-    "snyk": "Low Risk",
-    "snykRisk": "low",
-    "url": "https://www.skills.sh/mattpocock/skills/write-a-skill",
+    "snyk": "High Risk",
+    "snykRisk": "high",
+    "url": "https://www.skills.sh/mattpocock/skills/wizard",
     "partners": [
       {
         "provider": "Gen Agent Trust Hub",
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-05-19T18:26:18.778Z"
+        "auditedAt": "2026-12-21T11:56:51.380Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-05-19T18:26:07.815Z"
+        "auditedAt": "2026-12-21T10:01:05.120Z"
+      },
+      {
+        "provider": "Snyk",
+        "slug": "snyk",
+        "status": "fail",
+        "riskLevel": "HIGH",
+        "auditedAt": "2026-12-21T11:01:37.525853+00:00"
+      }
+    ]
+  },
+  {
+    "id": "mattpocock/skills/writing-for-agents",
+    "name": "Writing For Agents",
+    "slug": "mattpocock-skills-writing-for-agents",
+    "source": "mattpocock/skills",
+    "gen": "Safe",
+    "socket": "Pass",
+    "snyk": "Low Risk",
+    "snykRisk": "low",
+    "url": "https://www.skills.sh/mattpocock/skills/writing-for-agents",
+    "partners": [
+      {
+        "provider": "Gen Agent Trust Hub",
+        "slug": "agent-trust-hub",
+        "status": "pass",
+        "riskLevel": "SAFE",
+        "auditedAt": "2026-12-21T10:01:22.868Z"
+      },
+      {
+        "provider": "Socket",
+        "slug": "socket",
+        "status": "pass",
+        "auditedAt": "2026-12-21T10:01:06.205Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "pass",
         "riskLevel": "LOW",
-        "auditedAt": "2026-05-19T18:26:04.414550+00:00"
-      },
-      {
-        "provider": "Runlayer",
-        "slug": "runlayer",
-        "status": "warn",
-        "riskLevel": "MEDIUM",
-        "auditedAt": "2026-02-22T02:51:45.692Z"
-      },
-      {
-        "provider": "ZeroLeaks",
-        "slug": "zeroleaks",
-        "status": "pass",
-        "riskLevel": "NONE",
-        "auditedAt": "2026-04-16T12:24:18.907Z"
+        "auditedAt": "2026-08-20T07:32:20.440388+00:00"
       }
     ]
   },
@@ -7232,39 +7713,6 @@ export const audits: AuditRow[] = [
         "status": "pass",
         "riskLevel": "NONE",
         "auditedAt": "2026-04-16T10:18:16.929Z"
-      }
-    ]
-  },
-  {
-    "id": "mattpocock/skills/zoom-out",
-    "name": "Zoom Out",
-    "slug": "mattpocock-skills-zoom-out",
-    "source": "mattpocock/skills",
-    "gen": "Safe",
-    "socket": "Pass",
-    "snyk": "Low Risk",
-    "snykRisk": "low",
-    "url": "https://www.skills.sh/mattpocock/skills/zoom-out",
-    "partners": [
-      {
-        "provider": "Gen Agent Trust Hub",
-        "slug": "agent-trust-hub",
-        "status": "pass",
-        "riskLevel": "SAFE",
-        "auditedAt": "2026-05-19T18:26:11.621Z"
-      },
-      {
-        "provider": "Socket",
-        "slug": "socket",
-        "status": "pass",
-        "auditedAt": "2026-05-19T18:26:09.086Z"
-      },
-      {
-        "provider": "Snyk",
-        "slug": "snyk",
-        "status": "pass",
-        "riskLevel": "LOW",
-        "auditedAt": "2026-05-19T18:26:06.675586+00:00"
       }
     ]
   }
