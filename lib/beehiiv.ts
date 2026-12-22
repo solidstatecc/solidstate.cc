@@ -13,26 +13,33 @@ export async function createBeehiivSubscription(email: string): Promise<BeehiivR
     return { ok: false, status: 503, error: "Could not add that email. Try again." }
   }
 
-  const res = await fetch(
-    `https://api.beehiiv.com/v2/publications/${publicationId}/subscriptions`,
-    {
-      method: "POST",
-      headers: {
-        Authorization: `Bearer ${apiKey}`,
-        "Content-Type": "application/json",
-        Accept: "application/json",
-      },
-      body: JSON.stringify({
-        email,
-        reactivate_existing: true,
-        send_welcome_email: true,
-        utm_source: "solidstate.cc",
-        utm_medium: "website",
-        referring_site: "https://solidstate.cc",
-        tier: "free",
-      }),
-    }
-  )
+  let res: Response
+  try {
+    res = await fetch(
+      `https://api.beehiiv.com/v2/publications/${publicationId}/subscriptions`,
+      {
+        method: "POST",
+        headers: {
+          Authorization: `Bearer ${apiKey}`,
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          email,
+          reactivate_existing: true,
+          send_welcome_email: true,
+          utm_source: "solidstate.cc",
+          utm_medium: "website",
+          referring_site: "https://solidstate.cc",
+          tier: "free",
+        }),
+        signal: AbortSignal.timeout(8_000),
+      }
+    )
+  } catch (err) {
+    console.error("beehiiv subscribe failed:", err instanceof Error ? err.name : err)
+    return { ok: false, status: 502, error: "Could not add that email. Try again." }
+  }
 
   const body = await res.json().catch(() => null)
   if (!res.ok) {
