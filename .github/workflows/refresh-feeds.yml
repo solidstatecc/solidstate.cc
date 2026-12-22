@@ -79,6 +79,7 @@ jobs:
         run: |
           npm ci --no-audit --no-fund
           npx tsc --noEmit
+          npm test
 
       - name: Commit if changed
         run: |
