@@ -24,7 +24,7 @@ describe("matchSkillFolder", () => {
   it("matches a skill by SKILL.md frontmatter name when the folder differs", () => {
     const tree = [blob("skills/taste-skill/SKILL.md")]
     const names = new Map([["skills/taste-skill/SKILL.md", "design-taste-frontend"]])
-    const matched = matchSkillFolder(tree, "design-taste-frontend", "taste-skill", names)
+    const matched = matchSkillFolder(tree, "design-taste-frontend", "taste-skill", names as never)
     assert.equal(matched.folder, "skills/taste-skill")
   })
 

@@ -25,9 +25,16 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+          cache: npm
 
       - name: Refresh stats from ClawHub
         run: node scripts/refresh-clawhub-stats.mjs
+
+      - name: Typecheck and test
+        run: |
+          npm ci --no-audit --no-fund
+          npx tsc --noEmit
+          npm test
 
       - name: Commit if changed
         run: |
