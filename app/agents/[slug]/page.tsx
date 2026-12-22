@@ -5,6 +5,7 @@ import { agents, getAgentBySlug, SURFACE_LABEL } from "@/lib/agents"
 import { skills } from "@/lib/skills"
 import { JsonLd } from "@/components/JsonLd"
 import { breadcrumbsJsonLd } from "@/lib/seo"
+import { pageMeta } from "@/lib/pageMeta"
 
 type Props = {
   params: Promise<{ slug: string }>
@@ -21,27 +22,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
   const agent = getAgentBySlug(slug)
   if (!agent) return {}
-  const title = `${agent.name} skills`
-  const description = `How skills install on ${agent.name}, and which Solid State catalog skills run there. ${agent.description}`
-  return {
-    title,
-    description,
-    alternates: { canonical: `/agents/${agent.slug}` },
-    openGraph: {
-      type: "website",
-      siteName: "Solid State",
-      url: `https://solidstate.cc/agents/${agent.slug}`,
-      title,
-      description,
-      images: ["/opengraph-image.png"],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title,
-      description,
-      images: ["/opengraph-image.png"],
-    },
-  }
+  return pageMeta({
+    title: `${agent.name} skills`,
+    description: `How skills install on ${agent.name}, and which Solid State catalog skills run there. ${agent.description}`,
+    path: `/agents/${agent.slug}`,
+  })
 }
 
 export default async function AgentPage({ params }: Props) {

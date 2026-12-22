@@ -5,6 +5,7 @@ import { glossary, getTermBySlug } from "@/lib/glossary"
 import { LEVEL_LABEL, LEVEL_NAME } from "@/lib/types"
 import { JsonLd } from "@/components/JsonLd"
 import { termJsonLd, breadcrumbsJsonLd } from "@/lib/seo"
+import { pageMeta } from "@/lib/pageMeta"
 
 type Props = {
   params: Promise<{ slug: string }>
@@ -18,26 +19,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
   const term = getTermBySlug(slug)
   if (!term) return {}
-  const title = `What is ${term.term}?`
-  return {
-    title,
+  return pageMeta({
+    title: `What is ${term.term}?`,
     description: term.short,
-    alternates: { canonical: `/glossary/${term.slug}` },
-    openGraph: {
-      type: "article",
-      siteName: "Solid State",
-      url: `https://solidstate.cc/glossary/${term.slug}`,
-      title,
-      description: term.short,
-      images: ["/opengraph-image.png"],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title,
-      description: term.short,
-      images: ["/opengraph-image.png"],
-    },
-  }
+    path: `/glossary/${term.slug}`,
+    type: "article",
+  })
 }
 
 export default async function GlossaryTermPage({ params }: Props) {
