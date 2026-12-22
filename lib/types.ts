@@ -1,17 +1,3 @@
-// Solid State: Skill type definitions
-// Replaces lib/types.ts on solidstatecc/solidstate.cc.
-//
-// Changes from the old version:
-//   1. Adds `kind` to distinguish Solid State originals from third-party listings.
-//   2. Adds `license` (SPDX identifier) so the directory can refuse to list
-//      anything we can't legally surface and can render a license badge.
-//   3. Adds `status` so we can ship a skill record before the build is done
-//      ("planned" → "alpha" → "stable").
-//   4. Removes the `verified: true` boolean facade in favor of a `provenance`
-//      enum, verification is meaningful, a checkbox is decorative.
-//   5. Stats are now optional. No record may carry a non-zero install count
-//      that isn't backed by a real telemetry source.
-
 export type Platform =
   | "claude"
   | "grok"
@@ -167,8 +153,6 @@ export interface Skill {
   trending?: boolean
 }
 
-// ---------------------------------------------------------------------------
-
 export const CHANNEL_LABEL: Record<DistributionChannel, string> = {
   self: "Solid State",
   clawmart: "Claw Mart",
@@ -213,10 +197,6 @@ export const PROVENANCE_LABEL: Record<Provenance, string> = {
   indexed: "Indexed",
   mirrored: "Mirrored",
 }
-
-// =====================
-// Glossary (unchanged)
-// =====================
 
 export type GlossaryLevel = "beginner" | "intermediate" | "advanced" | "expert"
 

@@ -32,7 +32,6 @@ export default function HomePage() {
   return (
     <div style={{ backgroundColor: "var(--bg)", minHeight: "100vh" }}>
 
-      {/* Hero */}
       <section style={{
         padding: "120px 32px 80px",
         borderBottom: "1px solid var(--border)",
@@ -64,7 +63,6 @@ export default function HomePage() {
           The marketplace: sourced, licensed, no fake installs.
         </p>
 
-        {/* Stats */}
         <div className="ss-stats" style={{
           display: "flex",
           gap: "0",
@@ -107,7 +105,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Ship Kit, the system SKU */}
       <section style={{
         maxWidth: "1200px",
         margin: "0 auto",
@@ -158,7 +155,6 @@ export default function HomePage() {
         </Link>
       </section>
 
-      {/* Featured */}
       <section style={{
         maxWidth: "1200px",
         margin: "0 auto",
@@ -243,7 +239,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Agents ranked by catalog coverage */}
       <section style={{
         maxWidth: "1200px",
         margin: "0 auto",
@@ -277,7 +272,6 @@ export default function HomePage() {
           </Link>
         </div>
 
-        {/* Hero cards, top 4 runtimes */}
         <div style={{
           display: "grid",
           gridTemplateColumns: "repeat(auto-fill, minmax(min(100%, 240px), 1fr))",
@@ -404,7 +398,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Category boards, top skills by measured installs */}
       <section style={{
         maxWidth: "1200px",
         margin: "0 auto",
@@ -517,7 +510,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* All Skills, zine index */}
       <section style={{
         maxWidth: "1200px",
         margin: "0 auto",

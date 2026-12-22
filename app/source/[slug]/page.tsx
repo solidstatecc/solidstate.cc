@@ -61,7 +61,6 @@ export default async function SourcePage({ params }: Props) {
           group.skills
         )}
       />
-      {/* Breadcrumb */}
       <div style={{ borderBottom: "1px solid var(--bg)", padding: "14px 24px" }}>
         <div style={{ maxWidth: "1200px", margin: "0 auto" }}>
           <nav
@@ -86,7 +85,6 @@ export default async function SourcePage({ params }: Props) {
       </div>
 
       <div style={{ maxWidth: "1200px", margin: "0 auto", padding: "40px 24px" }}>
-        {/* Header */}
         <div style={{ marginBottom: "40px", maxWidth: "720px" }}>
           <div
             style={{
@@ -152,7 +150,6 @@ export default async function SourcePage({ params }: Props) {
             )}
           </div>
 
-          {/* Pack-level install */}
           {group.installCommand && (
             <div
               style={{
@@ -208,7 +205,6 @@ export default async function SourcePage({ params }: Props) {
           </p>
         </div>
 
-        {/* Member skills */}
         <div
           style={{
             display: "grid",

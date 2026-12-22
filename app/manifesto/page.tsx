@@ -56,7 +56,6 @@ export default function ManifestoPage() {
           ["Manifesto"],
         ])}
       />
-      {/* Header */}
       <section
         style={{
           maxWidth: "1100px",
@@ -105,7 +104,6 @@ export default function ManifestoPage() {
         </p>
       </section>
 
-      {/* Sections */}
       <section
         style={{
           maxWidth: "1100px",
@@ -165,7 +163,6 @@ export default function ManifestoPage() {
           </div>
         ))}
 
-        {/* Sign-off */}
         <div
           style={{
             marginTop: "80px",

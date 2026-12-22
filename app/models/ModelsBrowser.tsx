@@ -221,7 +221,6 @@ export function ModelsBrowser({ initial }: { initial?: ModelsData }) {
         a.ms-out:hover { color: var(--fg); }
       `}</style>
 
-      {/* Controls */}
       <div style={{ display: "flex", flexWrap: "wrap", gap: "8px", marginBottom: "24px" }}>
         <input
           type="text"
@@ -251,7 +250,6 @@ export function ModelsBrowser({ initial }: { initial?: ModelsData }) {
         <Toggle on={openOnly} label="Open weights" onClick={toggleOpen} />
       </div>
 
-      {/* Count */}
       <div
         style={{
           fontFamily: mono,
@@ -265,7 +263,6 @@ export function ModelsBrowser({ initial }: { initial?: ModelsData }) {
         {filtered.length.toLocaleString("en-US")} models
       </div>
 
-      {/* Table */}
       <div style={{ overflowX: "auto", border: "1px solid var(--border)" }}>
         <table style={{ width: "100%", borderCollapse: "collapse" }}>
           <thead>

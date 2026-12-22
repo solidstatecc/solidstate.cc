@@ -1,10 +1,10 @@
-// AUTO-GENERATED, skills indexed from the public skills.sh leaderboard
-// (captured 2026-05-29). Install counts are real, from skills.sh telemetry.
-// Stats (installs, trending) refreshed 2026-12-22 by scripts/refresh-skillssh-stats.mjs.
-// Meta (stars, version, first seen, updated) refreshed 2026-12-22 by scripts/refresh-skillssh-meta.mjs.
+// AUTO-GENERATED, skills indexed from the public skills.sh leaderboard.
+// Install counts are real, from skills.sh telemetry.
+// Stats (installs, trending) refreshed by scripts/refresh-skillssh-stats.mjs.
+// Meta (stars, version, first seen, updated) refreshed by scripts/refresh-skillssh-meta.mjs.
 // `trending` = present on skills.sh's live 24h board at capture time (a real fact,
 // not a modeled curve). kind=listing / provenance=indexed per the honest-directory rules.
-// Membership: regenerate via outputs/compile_skills.py (not in this repo). Stats only: node scripts/refresh-skillssh-stats.mjs
+// Stats only: node scripts/refresh-skillssh-stats.mjs
 // Matt Pocock official set updated 2026-12-22: current names only, indexed metadata, no skill-body copy.
 import { Skill } from "./types"
 

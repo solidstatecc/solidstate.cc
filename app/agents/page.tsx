@@ -31,7 +31,6 @@ export default function AgentsPage() {
           ),
         ]}
       />
-      {/* Header */}
       <section
         style={{
           maxWidth: "1200px",
@@ -84,7 +83,6 @@ export default function AgentsPage() {
         </p>
       </section>
 
-      {/* Grid */}
       <section style={{ maxWidth: "1200px", margin: "0 auto", padding: "64px 32px 96px" }}>
         <div
           style={{

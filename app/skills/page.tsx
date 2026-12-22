@@ -34,7 +34,6 @@ export default function SkillsPage() {
           ),
         ]}
       />
-      {/* Header */}
       <div
         style={{
           borderBottom: "1px solid var(--bg)",

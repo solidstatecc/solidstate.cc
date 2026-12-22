@@ -14,9 +14,7 @@
  *   NEXT_PUBLIC_SUPABASE_URL    , already set
  *
  * Storage object: products/ai-seo-kit/ai-seo-kit-v1.0.0.zip (private
- * bucket "products", upload via one-shot edge-function relay or Dashboard).
- * Thor: upload drafts/ai-seo-kit-v1.0.0.zip to the "products" bucket under
- * the path ai-seo-kit/ai-seo-kit-v1.0.0.zip before go-live.
+ * bucket "products").
  */
 
 import { NextResponse } from "next/server"
