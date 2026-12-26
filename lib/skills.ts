@@ -9,7 +9,7 @@
 //   - "Listings" link to upstream repos. We don't claim authorship.
 //   - "Originals" are Solid State / Visionaire authored, status reflects reality.
 
-import { Skill, License } from "./types"
+import { Skill } from "./types"
 import { skillsSh } from "./skillsSh"
 import { clawhubListings } from "./clawhub"
 import { hermesListings } from "./hermes"
@@ -1230,27 +1230,6 @@ export function getTopByCategory(category: string, n = 5): Skill[] {
     .slice(0, n)
 }
 
-/**
- * Licenses that do NOT grant us the right to host, mirror, bundle, or sell a skill.
- * "undeclared" = upstream author stated nothing (all rights reserved by default).
- * "unknown"    = we couldn't determine it.
- * Either way: index + link out is fine, hosting is not.
- */
-export const HOSTING_BLOCKED_LICENSES: License[] = ["undeclared", "unknown"]
-
-/**
- * Guard: may Solid State host / mirror / sell this skill?
- * Indexing and linking out are always allowed; this gates the `mirrored`/paid path only.
- */
-export function canMirrorOrSell(s: Skill): boolean {
-  return !HOSTING_BLOCKED_LICENSES.includes(s.license)
-}
-
-/** Strict filter: only list things whose license we've actually verified. */
-export function getPublishableListings(): Skill[] {
-  return getListings().filter((s) => !HOSTING_BLOCKED_LICENSES.includes(s.license))
-}
-
 export const CATEGORIES = Array.from(
   new Set(skills.flatMap((s) => s.categories))
 ).sort()
@@ -1294,7 +1273,4 @@ export const STATS = {
   totalSkills: skills.length,
   originals: getOriginals().length,
   listings: getListings().length,
-  totalPlatforms: PLATFORMS.length,
-  // Real, summed from skills.sh telemetry across indexed listings only.
-  indexedInstalls: skillsSh.reduce((sum, s) => sum + (s.stats?.installs ?? 0), 0),
 }

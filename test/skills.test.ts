@@ -6,10 +6,7 @@ import {
   getFeaturedSkills,
   getOriginals,
   getListings,
-  canMirrorOrSell,
-  getPublishableListings,
   STATS,
-  PLATFORMS,
 } from "../lib/skills"
 import { clawhubListings } from "../lib/clawhub"
 import nextConfig from "../next.config"
@@ -70,28 +67,12 @@ describe("skills catalog", () => {
     assert.equal(STATS.totalSkills, skills.length)
     assert.equal(STATS.originals, getOriginals().length)
     assert.equal(STATS.listings, getListings().length)
-    assert.equal(STATS.totalPlatforms, PLATFORMS.length)
     assert.equal(STATS.originals + STATS.listings, STATS.totalSkills)
   })
 
   it("marks featured skills from the catalog", () => {
     for (const skill of getFeaturedSkills()) {
       assert.equal(skill.featured, true)
-    }
-  })
-
-  it("blocks hosting for undeclared and unknown licenses", () => {
-    const blocked = skills.find((s) => s.license === "unknown" || s.license === "undeclared")
-    if (blocked) assert.equal(canMirrorOrSell(blocked), false)
-    const allowed = skills.find((s) => s.license === "MIT")
-    if (allowed) assert.equal(canMirrorOrSell(allowed), true)
-  })
-
-  it("publishes only listings with a usable license", () => {
-    for (const skill of getPublishableListings()) {
-      assert.equal(skill.kind, "listing")
-      assert.notEqual(skill.license, "unknown")
-      assert.notEqual(skill.license, "undeclared")
     }
   })
 

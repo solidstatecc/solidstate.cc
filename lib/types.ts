@@ -167,20 +167,6 @@ export interface Skill {
   trending?: boolean
 }
 
-// ---------------------------------------------------------------------------
-
-export const CHANNEL_LABEL: Record<DistributionChannel, string> = {
-  self: "Solid State",
-  clawmart: "Claw Mart",
-  agentic: "Agentic Market",
-}
-
-export const CHANNEL_URL: Record<DistributionChannel, string> = {
-  self: "https://solidstate.cc",
-  clawmart: "https://www.shopclawmart.com/",
-  agentic: "https://agentic.market/",
-}
-
 export const LICENSE_LABEL: Record<License, string> = {
   MIT: "MIT",
   "Apache-2.0": "Apache 2.0",
@@ -197,21 +183,6 @@ export const LICENSE_LABEL: Record<License, string> = {
   proprietary: "Proprietary",
   undeclared: "License not stated",
   unknown: "License unknown",
-}
-
-export const STATUS_LABEL: Record<Status, string> = {
-  planned: "Planned",
-  alpha: "Alpha",
-  beta: "Beta",
-  stable: "Stable",
-  deprecated: "Deprecated",
-}
-
-export const PROVENANCE_LABEL: Record<Provenance, string> = {
-  "first-party": "First-party",
-  audited: "Audited",
-  indexed: "Indexed",
-  mirrored: "Mirrored",
 }
 
 // =====================
