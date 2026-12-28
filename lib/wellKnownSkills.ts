@@ -117,9 +117,9 @@ export function extractDescription(skillMd: string): string {
   if (!fm) return ""
   const parsed = parseYamlDescription(fm[1])
   return parsed
-    .replace(/\s+/g, " ")
-    .replace(/\u2014/g, ", ")
+    .replace(/\s*\u2014\s*/g, ", ")
     .replace(/\u2013/g, "-")
+    .replace(/\s+/g, " ")
     .trim()
     .slice(0, 1024)
 }

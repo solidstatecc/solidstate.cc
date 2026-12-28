@@ -6,7 +6,7 @@ If you are an agent, read this file before guessing.
 ## What this is
 
 Solid State is a skills marketplace for AI agents.
-Originals we wrote. Listings we index. Mirrors we host with attribution.
+Originals we wrote. Listings we index.
 
 No fake install counts. No borrowed authorship. Every listing links to its real source, license, and provenance.
 

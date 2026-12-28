@@ -100,6 +100,20 @@ describe("AI discovery files", () => {
     assert.doesNotMatch(extractDescription(folded), /^>-/)
   })
 
+  it("keeps well-known skill descriptions free of spaced-comma artifacts", () => {
+    const dashed = [
+      "---",
+      "name: skill-provenance",
+      "description: returns one verdict — RUN / REVIEW / DO NOT RUN",
+      "---",
+      "",
+      "Body",
+    ].join("\n")
+    const description = extractDescription(dashed)
+    assert.doesNotMatch(description, / ,/)
+    assert.equal(description, "returns one verdict, RUN / REVIEW / DO NOT RUN")
+  })
+
   it("puts a Home URL on hub breadcrumbs", () => {
     const crumbs = breadcrumbsJsonLd([
       ["Home", "/"],
