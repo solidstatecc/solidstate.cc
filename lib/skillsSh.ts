@@ -46,15 +46,15 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-01-26",
-    "updatedAt": "2026-12-21",
+    "updatedAt": "2026-12-22",
     "stats": {
-      "installs": 4897312,
-      "stars": 44583,
-      "fetchedAt": "2026-12-22"
+      "installs": 4934115,
+      "stars": 45499,
+      "fetchedAt": "2026-12-28"
     },
     "source": "vercel-labs/skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "anthropics-skills-frontend-design",
@@ -89,13 +89,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-09-03",
     "stats": {
-      "installs": 1284076,
-      "stars": 210605,
-      "fetchedAt": "2026-12-22"
+      "installs": 1306749,
+      "stars": 213063,
+      "fetchedAt": "2026-12-28"
     },
     "source": "anthropics/skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "vercel-labs-agent-skills-vercel-react-best-practices",
@@ -132,13 +132,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-12-11",
     "stats": {
-      "installs": 1009320,
-      "stars": 36204,
-      "fetchedAt": "2026-12-22"
+      "installs": 1024226,
+      "stars": 36475,
+      "fetchedAt": "2026-12-28"
     },
     "source": "vercel-labs/agent-skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "vercel-labs-agent-skills-web-design-guidelines",
@@ -177,13 +177,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-11-09",
     "stats": {
-      "installs": 1009123,
-      "stars": 36204,
-      "fetchedAt": "2026-12-22"
+      "installs": 1029180,
+      "stars": 36475,
+      "fetchedAt": "2026-12-28"
     },
     "source": "vercel-labs/agent-skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "remotion-dev-skills-remotion-best-practices",
@@ -193,7 +193,7 @@ export const skillsSh: Skill[] = [
     "description": "Remotion Best Practices. Open agent skill from remotion-dev/skills. Indexed from skills.sh.",
     "longDescription": "Remotion Best Practices is an open agent skill published by remotion-dev/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add remotion-dev/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery. It is not audited or authored by us. Source is public on the upstream repo.",
     "author": "remotion-dev/skills",
-    "version": "4.0.551",
+    "version": "4.0.552",
     "platforms": [
       "generic"
     ],
@@ -218,15 +218,15 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-01-19",
-    "updatedAt": "2026-12-21",
+    "updatedAt": "2026-12-28",
     "stats": {
-      "installs": 1140545,
-      "stars": 9951,
-      "fetchedAt": "2026-12-22"
+      "installs": 1186824,
+      "stars": 10480,
+      "fetchedAt": "2026-12-28"
     },
     "source": "remotion-dev/skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "microsoft-azure-skills-microsoft-foundry",
@@ -265,13 +265,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-04",
     "updatedAt": "2026-12-18",
     "stats": {
-      "installs": 945510,
-      "stars": 1726,
-      "fetchedAt": "2026-12-22"
+      "installs": 957220,
+      "stars": 1732,
+      "fetchedAt": "2026-12-28"
     },
     "source": "microsoft/azure-skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "microsoft-azure-skills-azure-ai",
@@ -310,13 +310,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-04",
     "updatedAt": "2026-12-01",
     "stats": {
-      "installs": 934459,
-      "stars": 1726,
-      "fetchedAt": "2026-12-22"
+      "installs": 946155,
+      "stars": 1732,
+      "fetchedAt": "2026-12-28"
     },
     "source": "microsoft/azure-skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "microsoft-azure-skills-azure-deploy",
@@ -357,9 +357,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-04",
     "updatedAt": "2026-10-02",
     "stats": {
-      "installs": 934014,
-      "stars": 1726,
-      "fetchedAt": "2026-12-22"
+      "installs": 945692,
+      "stars": 1732,
+      "fetchedAt": "2026-12-28"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -402,13 +402,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-04",
     "updatedAt": "2026-12-08",
     "stats": {
-      "installs": 935068,
-      "stars": 1726,
-      "fetchedAt": "2026-12-22"
+      "installs": 946746,
+      "stars": 1732,
+      "fetchedAt": "2026-12-28"
     },
     "source": "microsoft/azure-skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "microsoft-azure-skills-azure-diagnostics",
@@ -447,13 +447,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-29",
     "updatedAt": "2026-11-20",
     "stats": {
-      "installs": 935999,
-      "stars": 1726,
-      "fetchedAt": "2026-12-22"
+      "installs": 947685,
+      "stars": 1732,
+      "fetchedAt": "2026-12-28"
     },
     "source": "microsoft/azure-skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "microsoft-azure-skills-azure-storage",
@@ -492,9 +492,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-04",
     "updatedAt": "2026-12-10",
     "stats": {
-      "installs": 932834,
-      "stars": 1726,
-      "fetchedAt": "2026-12-22"
+      "installs": 944512,
+      "stars": 1732,
+      "fetchedAt": "2026-12-28"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -537,9 +537,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-04",
     "updatedAt": "2026-10-06",
     "stats": {
-      "installs": 932184,
-      "stars": 1726,
-      "fetchedAt": "2026-12-22"
+      "installs": 943857,
+      "stars": 1732,
+      "fetchedAt": "2026-12-28"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -582,9 +582,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-04",
     "updatedAt": "2026-11-09",
     "stats": {
-      "installs": 933711,
-      "stars": 1726,
-      "fetchedAt": "2026-12-22"
+      "installs": 945388,
+      "stars": 1732,
+      "fetchedAt": "2026-12-28"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -627,9 +627,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-04",
     "updatedAt": "2026-07-28",
     "stats": {
-      "installs": 932120,
-      "stars": 1726,
-      "fetchedAt": "2026-12-22"
+      "installs": 943815,
+      "stars": 1732,
+      "fetchedAt": "2026-12-28"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -672,9 +672,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-08",
     "updatedAt": "2026-10-02",
     "stats": {
-      "installs": 932445,
-      "stars": 1726,
-      "fetchedAt": "2026-12-22"
+      "installs": 944124,
+      "stars": 1732,
+      "fetchedAt": "2026-12-28"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -718,12 +718,12 @@ export const skillsSh: Skill[] = [
     "updatedAt": "2026-07-17",
     "stats": {
       "installs": 396677,
-      "stars": 1726,
-      "fetchedAt": "2026-12-22"
+      "stars": 1732,
+      "fetchedAt": "2026-12-28"
     },
     "source": "microsoft/azure-skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "microsoft-azure-skills-azure-resource-lookup",
@@ -762,9 +762,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-18",
     "updatedAt": "2026-10-02",
     "stats": {
-      "installs": 932148,
-      "stars": 1726,
-      "fetchedAt": "2026-12-22"
+      "installs": 943825,
+      "stars": 1732,
+      "fetchedAt": "2026-12-28"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -807,9 +807,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-04",
     "updatedAt": "2026-10-02",
     "stats": {
-      "installs": 932097,
-      "stars": 1726,
-      "fetchedAt": "2026-12-22"
+      "installs": 943772,
+      "stars": 1732,
+      "fetchedAt": "2026-12-28"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -852,9 +852,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-04",
     "updatedAt": "2026-07-28",
     "stats": {
-      "installs": 931382,
-      "stars": 1726,
-      "fetchedAt": "2026-12-22"
+      "installs": 943056,
+      "stars": 1732,
+      "fetchedAt": "2026-12-28"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -897,9 +897,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-04",
     "updatedAt": "2026-10-09",
     "stats": {
-      "installs": 931779,
-      "stars": 1726,
-      "fetchedAt": "2026-12-22"
+      "installs": 943452,
+      "stars": 1732,
+      "fetchedAt": "2026-12-28"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -942,9 +942,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-12-21",
     "stats": {
-      "installs": 2188266,
-      "stars": 56654,
-      "fetchedAt": "2026-12-22"
+      "installs": 2275575,
+      "stars": 56971,
+      "fetchedAt": "2026-12-28"
     },
     "source": "vercel-labs/agent-browser",
     "external": true,
@@ -987,13 +987,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-20",
     "updatedAt": "2026-07-28",
     "stats": {
-      "installs": 923038,
-      "stars": 1726,
-      "fetchedAt": "2026-12-22"
+      "installs": 934711,
+      "stars": 1732,
+      "fetchedAt": "2026-12-28"
     },
     "source": "microsoft/azure-skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "microsoft-azure-skills-azure-hosted-copilot-sdk",
@@ -1033,12 +1033,12 @@ export const skillsSh: Skill[] = [
     "updatedAt": "2026-07-08",
     "stats": {
       "installs": 355277,
-      "stars": 1726,
-      "fetchedAt": "2026-12-22"
+      "stars": 1732,
+      "fetchedAt": "2026-12-28"
     },
     "source": "microsoft/azure-skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "microsoft-azure-skills-azure-compute",
@@ -1077,13 +1077,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-27",
     "updatedAt": "2026-07-28",
     "stats": {
-      "installs": 887872,
-      "stars": 1726,
-      "fetchedAt": "2026-12-22"
+      "installs": 899547,
+      "stars": 1732,
+      "fetchedAt": "2026-12-28"
     },
     "source": "microsoft/azure-skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "microsoft-azure-skills-azure-cloud-migrate",
@@ -1122,9 +1122,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-28",
     "updatedAt": "2026-11-09",
     "stats": {
-      "installs": 880634,
-      "stars": 1726,
-      "fetchedAt": "2026-12-22"
+      "installs": 892307,
+      "stars": 1732,
+      "fetchedAt": "2026-12-28"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -1161,13 +1161,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-04-20",
     "stats": {
-      "installs": 470426,
-      "stars": 210605,
-      "fetchedAt": "2026-12-22"
+      "installs": 476192,
+      "stars": 213063,
+      "fetchedAt": "2026-12-28"
     },
     "source": "anthropics/skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "mattpocock-skills-grill-me",
@@ -1200,13 +1200,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-13",
     "updatedAt": "2026-08-15",
     "stats": {
-      "installs": 1751794,
-      "stars": 354722,
-      "fetchedAt": "2026-12-22"
+      "installs": 1777250,
+      "stars": 359205,
+      "fetchedAt": "2026-12-28"
     },
     "source": "mattpocock/skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "microsoft-azure-skills-azure-cost-optimization",
@@ -1246,8 +1246,8 @@ export const skillsSh: Skill[] = [
     "updatedAt": "2026-10-28",
     "stats": {
       "installs": 155407,
-      "stars": 1726,
-      "fetchedAt": "2026-12-22"
+      "stars": 1732,
+      "fetchedAt": "2026-12-28"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -1290,9 +1290,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-10",
     "updatedAt": "2026-10-14",
     "stats": {
-      "installs": 836418,
-      "stars": 1726,
-      "fetchedAt": "2026-12-22"
+      "installs": 848091,
+      "stars": 1732,
+      "fetchedAt": "2026-12-28"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -1333,13 +1333,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-21",
     "updatedAt": "2026-07-30",
     "stats": {
-      "installs": 527789,
-      "stars": 3268,
-      "fetchedAt": "2026-12-22"
+      "installs": 533125,
+      "stars": 3305,
+      "fetchedAt": "2026-12-28"
     },
     "source": "supabase/agent-skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "vercel-labs-agent-skills-vercel-composition-patterns",
@@ -1376,13 +1376,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-26",
     "updatedAt": "2026-12-11",
     "stats": {
-      "installs": 519501,
-      "stars": 36204,
-      "fetchedAt": "2026-12-22"
+      "installs": 528302,
+      "stars": 36475,
+      "fetchedAt": "2026-12-28"
     },
     "source": "vercel-labs/agent-skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "microsoft-azure-skills-azure-upgrade",
@@ -1421,9 +1421,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-13",
     "updatedAt": "2026-10-20",
     "stats": {
-      "installs": 829555,
-      "stars": 1726,
-      "fetchedAt": "2026-12-22"
+      "installs": 841228,
+      "stars": 1732,
+      "fetchedAt": "2026-12-28"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -1435,7 +1435,7 @@ export const skillsSh: Skill[] = [
     "slug": "skills-shell-skills-ai-image-generation",
     "kind": "listing",
     "description": "AI Image Generation. Open agent skill from inference-sh/skills. Indexed from skills.sh.",
-    "longDescription": "AI Image Generation is an open agent skill published by inference-sh/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add inference-sh/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery. It is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "AI Image Generation is an open agent skill published by inference-sh/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add inference-sh/skills\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery. It is not audited or authored by us. Source is public on the upstream repo.",
     "author": "inference-sh/skills",
     "version": "see upstream",
     "platforms": [
@@ -1462,11 +1462,10 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-01-31",
-    "updatedAt": "2026-11-17",
+    "updatedAt": "2026-12-23",
     "stats": {
-      "installs": 14,
-      "stars": 848,
-      "fetchedAt": "2026-12-22"
+      "stars": 851,
+      "fetchedAt": "2026-12-28"
     },
     "source": "inference-sh/skills",
     "external": true,
@@ -1478,7 +1477,7 @@ export const skillsSh: Skill[] = [
     "slug": "skills-shell-skills-ai-video-generation",
     "kind": "listing",
     "description": "AI Video Generation. Open agent skill from inference-sh/skills. Indexed from skills.sh.",
-    "longDescription": "AI Video Generation is an open agent skill published by inference-sh/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add inference-sh/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery. It is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "AI Video Generation is an open agent skill published by inference-sh/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add inference-sh/skills\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery. It is not audited or authored by us. Source is public on the upstream repo.",
     "author": "inference-sh/skills",
     "version": "see upstream",
     "platforms": [
@@ -1505,11 +1504,10 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-01-31",
-    "updatedAt": "2026-11-17",
+    "updatedAt": "2026-12-23",
     "stats": {
-      "installs": 14,
-      "stars": 848,
-      "fetchedAt": "2026-12-22"
+      "stars": 851,
+      "fetchedAt": "2026-12-28"
     },
     "source": "inference-sh/skills",
     "external": true,
@@ -1550,15 +1548,15 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-01-19",
-    "updatedAt": "2026-12-21",
+    "updatedAt": "2026-12-27",
     "stats": {
-      "installs": 527567,
-      "stars": 166508,
-      "fetchedAt": "2026-12-22"
+      "installs": 538335,
+      "stars": 174542,
+      "fetchedAt": "2026-12-28"
     },
     "source": "nextlevelbuilder/ui-ux-pro-max-skill",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "skills-shell-skills-ai-avatar-video",
@@ -1566,7 +1564,7 @@ export const skillsSh: Skill[] = [
     "slug": "skills-shell-skills-ai-avatar-video",
     "kind": "listing",
     "description": "AI Avatar Video. Open agent skill from inference-sh/skills. Indexed from skills.sh.",
-    "longDescription": "AI Avatar Video is an open agent skill published by inference-sh/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add inference-sh/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery. It is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "AI Avatar Video is an open agent skill published by inference-sh/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add inference-sh/skills\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery. It is not audited or authored by us. Source is public on the upstream repo.",
     "author": "inference-sh/skills",
     "version": "see upstream",
     "platforms": [
@@ -1593,11 +1591,10 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-01-31",
-    "updatedAt": "2026-11-17",
+    "updatedAt": "2026-12-23",
     "stats": {
-      "installs": 14,
-      "stars": 848,
-      "fetchedAt": "2026-12-22"
+      "stars": 851,
+      "fetchedAt": "2026-12-28"
     },
     "source": "inference-sh/skills",
     "external": true,
@@ -1634,13 +1631,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-12-12",
     "stats": {
-      "installs": 474735,
-      "stars": 341883,
-      "fetchedAt": "2026-12-22"
+      "installs": 479527,
+      "stars": 344912,
+      "fetchedAt": "2026-12-28"
     },
     "source": "obra/superpowers",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "skills-shell-skills-remotion-render",
@@ -1648,7 +1645,7 @@ export const skillsSh: Skill[] = [
     "slug": "skills-shell-skills-remotion-render",
     "kind": "listing",
     "description": "Remotion Render. Open agent skill from inference-sh/skills. Indexed from skills.sh.",
-    "longDescription": "Remotion Render is an open agent skill published by inference-sh/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add inference-sh/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery. It is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Remotion Render is an open agent skill published by inference-sh/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add inference-sh/skills\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery. It is not audited or authored by us. Source is public on the upstream repo.",
     "author": "inference-sh/skills",
     "version": "see upstream",
     "platforms": [
@@ -1675,11 +1672,10 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-02-20",
-    "updatedAt": "2026-05-12",
+    "updatedAt": "2026-12-27",
     "stats": {
-      "installs": 14,
-      "stars": 848,
-      "fetchedAt": "2026-12-22"
+      "stars": 851,
+      "fetchedAt": "2026-12-28"
     },
     "source": "inference-sh/skills",
     "external": true,
@@ -1691,7 +1687,7 @@ export const skillsSh: Skill[] = [
     "slug": "skills-shell-skills-twitter-automation",
     "kind": "listing",
     "description": "Twitter Automation. Open agent skill from inference-sh/skills. Indexed from skills.sh.",
-    "longDescription": "Twitter Automation is an open agent skill published by inference-sh/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add inference-sh/skills\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery. It is not audited or authored by us. Source is public on the upstream repo.",
+    "longDescription": "Twitter Automation is an open agent skill published by inference-sh/skills, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add inference-sh/skills\n\nNo current skills.sh install count for this listing. Solid State indexes this listing for discovery. It is not audited or authored by us. Source is public on the upstream repo.",
     "author": "inference-sh/skills",
     "version": "see upstream",
     "platforms": [
@@ -1714,11 +1710,10 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-01-31",
-    "updatedAt": "2026-11-17",
+    "updatedAt": "2026-12-23",
     "stats": {
-      "installs": 14,
-      "stars": 848,
-      "fetchedAt": "2026-12-22"
+      "stars": 851,
+      "fetchedAt": "2026-12-28"
     },
     "source": "inference-sh/skills",
     "external": true,
@@ -1755,13 +1750,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-04",
     "updatedAt": "2026-10-06",
     "stats": {
-      "installs": 690926,
-      "stars": 128087,
-      "fetchedAt": "2026-12-22"
+      "installs": 698378,
+      "stars": 129181,
+      "fetchedAt": "2026-12-28"
     },
     "source": "juliusbrussee/caveman",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "mattpocock-skills-improve-codebase-architecture",
@@ -1792,11 +1787,11 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-03-13",
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-27",
     "stats": {
-      "installs": 1406920,
-      "stars": 354722,
-      "fetchedAt": "2026-12-22"
+      "installs": 1423008,
+      "stars": 359205,
+      "fetchedAt": "2026-12-28"
     },
     "source": "mattpocock/skills",
     "external": true,
@@ -1836,8 +1831,8 @@ export const skillsSh: Skill[] = [
     "updatedAt": "2026-11-30",
     "stats": {
       "installs": 13,
-      "stars": 609,
-      "fetchedAt": "2026-12-22"
+      "stars": 611,
+      "fetchedAt": "2026-12-28"
     },
     "source": "sleekdotdesign/agent-skills",
     "external": true,
@@ -1880,13 +1875,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-28",
     "updatedAt": "2026-12-09",
     "stats": {
-      "installs": 526036,
-      "stars": 18458,
-      "fetchedAt": "2026-12-22"
+      "installs": 533482,
+      "stars": 18513,
+      "fetchedAt": "2026-12-28"
     },
     "source": "larksuite/cli",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "larksuite-cli-lark-base",
@@ -1923,13 +1918,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-28",
     "updatedAt": "2026-10-09",
     "stats": {
-      "installs": 522737,
-      "stars": 18458,
-      "fetchedAt": "2026-12-22"
+      "installs": 530112,
+      "stars": 18513,
+      "fetchedAt": "2026-12-28"
     },
     "source": "larksuite/cli",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "larksuite-cli-lark-im",
@@ -1964,15 +1959,15 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-03-28",
-    "updatedAt": "2026-09-22",
+    "updatedAt": "2026-12-22",
     "stats": {
-      "installs": 519468,
-      "stars": 18458,
-      "fetchedAt": "2026-12-22"
+      "installs": 526846,
+      "stars": 18513,
+      "fetchedAt": "2026-12-28"
     },
     "source": "larksuite/cli",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "larksuite-cli-lark-drive",
@@ -2009,13 +2004,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-28",
     "updatedAt": "2026-09-18",
     "stats": {
-      "installs": 519707,
-      "stars": 18458,
-      "fetchedAt": "2026-12-22"
+      "installs": 527109,
+      "stars": 18513,
+      "fetchedAt": "2026-12-28"
     },
     "source": "larksuite/cli",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "larksuite-cli-lark-shared",
@@ -2052,13 +2047,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-28",
     "updatedAt": "2026-10-29",
     "stats": {
-      "installs": 522428,
-      "stars": 18458,
-      "fetchedAt": "2026-12-22"
+      "installs": 529882,
+      "stars": 18513,
+      "fetchedAt": "2026-12-28"
     },
     "source": "larksuite/cli",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "larksuite-cli-lark-calendar",
@@ -2095,9 +2090,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-28",
     "updatedAt": "2026-09-17",
     "stats": {
-      "installs": 515200,
-      "stars": 18458,
-      "fetchedAt": "2026-12-22"
+      "installs": 522532,
+      "stars": 18513,
+      "fetchedAt": "2026-12-28"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -2138,9 +2133,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-28",
     "updatedAt": "2026-12-10",
     "stats": {
-      "installs": 518441,
-      "stars": 18458,
-      "fetchedAt": "2026-12-22"
+      "installs": 525838,
+      "stars": 18513,
+      "fetchedAt": "2026-12-28"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -2181,9 +2176,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-28",
     "updatedAt": "2026-08-06",
     "stats": {
-      "installs": 516387,
-      "stars": 18458,
-      "fetchedAt": "2026-12-22"
+      "installs": 523726,
+      "stars": 18513,
+      "fetchedAt": "2026-12-28"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -2226,9 +2221,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-28",
     "updatedAt": "2026-09-15",
     "stats": {
-      "installs": 518758,
-      "stars": 18458,
-      "fetchedAt": "2026-12-22"
+      "installs": 526117,
+      "stars": 18513,
+      "fetchedAt": "2026-12-28"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -2269,9 +2264,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-28",
     "updatedAt": "2026-10-29",
     "stats": {
-      "installs": 516242,
-      "stars": 18458,
-      "fetchedAt": "2026-12-22"
+      "installs": 523577,
+      "stars": 18513,
+      "fetchedAt": "2026-12-28"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -2312,13 +2307,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-28",
     "updatedAt": "2026-09-15",
     "stats": {
-      "installs": 513518,
-      "stars": 18458,
-      "fetchedAt": "2026-12-22"
+      "installs": 520843,
+      "stars": 18513,
+      "fetchedAt": "2026-12-28"
     },
     "source": "larksuite/cli",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "larksuite-cli-lark-vc",
@@ -2355,13 +2350,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-28",
     "updatedAt": "2026-11-09",
     "stats": {
-      "installs": 478678,
-      "stars": 18458,
-      "fetchedAt": "2026-12-22"
+      "installs": 478702,
+      "stars": 18513,
+      "fetchedAt": "2026-12-28"
     },
     "source": "larksuite/cli",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "larksuite-cli-lark-minutes",
@@ -2398,13 +2393,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-28",
     "updatedAt": "2026-11-09",
     "stats": {
-      "installs": 478891,
-      "stars": 18458,
-      "fetchedAt": "2026-12-22"
+      "installs": 478915,
+      "stars": 18513,
+      "fetchedAt": "2026-12-28"
     },
     "source": "larksuite/cli",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "larksuite-cli-lark-event",
@@ -2441,13 +2436,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-28",
     "updatedAt": "2026-11-04",
     "stats": {
-      "installs": 512874,
-      "stars": 18458,
-      "fetchedAt": "2026-12-22"
+      "installs": 520185,
+      "stars": 18513,
+      "fetchedAt": "2026-12-28"
     },
     "source": "larksuite/cli",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "larksuite-cli-lark-contact",
@@ -2484,13 +2479,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-28",
     "updatedAt": "2026-07-30",
     "stats": {
-      "installs": 512645,
-      "stars": 18458,
-      "fetchedAt": "2026-12-22"
+      "installs": 519965,
+      "stars": 18513,
+      "fetchedAt": "2026-12-28"
     },
     "source": "larksuite/cli",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "xixu-me-skills-github-actions-docs",
@@ -2533,7 +2528,7 @@ export const skillsSh: Skill[] = [
     "stats": {
       "installs": 13,
       "stars": 78,
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-28"
     },
     "source": "xixu-me/skills",
     "external": true,
@@ -2574,13 +2569,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-28",
     "updatedAt": "2026-08-21",
     "stats": {
-      "installs": 511740,
-      "stars": 18458,
-      "fetchedAt": "2026-12-22"
+      "installs": 519047,
+      "stars": 18513,
+      "fetchedAt": "2026-12-28"
     },
     "source": "larksuite/cli",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "larksuite-cli-lark-openapi-explorer",
@@ -2617,9 +2612,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-28",
     "updatedAt": "2026-03-28",
     "stats": {
-      "installs": 510764,
-      "stars": 18458,
-      "fetchedAt": "2026-12-22"
+      "installs": 518074,
+      "stars": 18513,
+      "fetchedAt": "2026-12-28"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -2660,9 +2655,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-28",
     "updatedAt": "2026-05-26",
     "stats": {
-      "installs": 510889,
-      "stars": 18458,
-      "fetchedAt": "2026-12-22"
+      "installs": 518196,
+      "stars": 18513,
+      "fetchedAt": "2026-12-28"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -2705,9 +2700,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-28",
     "updatedAt": "2026-03-28",
     "stats": {
-      "installs": 510354,
-      "stars": 18458,
-      "fetchedAt": "2026-12-22"
+      "installs": 517662,
+      "stars": 18513,
+      "fetchedAt": "2026-12-28"
     },
     "source": "larksuite/cli",
     "external": true,
@@ -2746,7 +2741,7 @@ export const skillsSh: Skill[] = [
     "stats": {
       "installs": 12,
       "stars": 23,
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-28"
     },
     "source": "soultrace-ai/soultrace-skill",
     "external": true,
@@ -2787,9 +2782,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-10",
     "updatedAt": "2026-12-11",
     "stats": {
-      "installs": 1385180,
-      "stars": 354722,
-      "fetchedAt": "2026-12-22"
+      "installs": 1402074,
+      "stars": 359205,
+      "fetchedAt": "2026-12-28"
     },
     "source": "mattpocock/skills",
     "external": true,
@@ -2834,7 +2829,7 @@ export const skillsSh: Skill[] = [
     "stats": {
       "installs": 13,
       "stars": 78,
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-28"
     },
     "source": "xixu-me/skills",
     "external": true,
@@ -2875,13 +2870,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-28",
     "updatedAt": "2026-08-15",
     "stats": {
-      "installs": 1483981,
-      "stars": 354722,
-      "fetchedAt": "2026-12-22"
+      "installs": 1502379,
+      "stars": 359205,
+      "fetchedAt": "2026-12-28"
     },
     "source": "mattpocock/skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "xixu-me-skills-use-my-browser",
@@ -2920,7 +2915,7 @@ export const skillsSh: Skill[] = [
     "stats": {
       "installs": 13,
       "stars": 78,
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-28"
     },
     "source": "xixu-me/skills",
     "external": true,
@@ -2963,9 +2958,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-20",
     "updatedAt": "2026-10-02",
     "stats": {
-      "installs": 806216,
-      "stars": 1726,
-      "fetchedAt": "2026-12-22"
+      "installs": 817890,
+      "stars": 1732,
+      "fetchedAt": "2026-12-28"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -3003,12 +2998,12 @@ export const skillsSh: Skill[] = [
     "updatedAt": "2026-12-07",
     "stats": {
       "installs": 271099,
-      "stars": 131252,
-      "fetchedAt": "2026-12-22"
+      "stars": 131850,
+      "fetchedAt": "2026-12-28"
     },
     "source": "shadcn/ui",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "microsoft-azure-skills-azure-kubernetes",
@@ -3047,9 +3042,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-25",
     "updatedAt": "2026-10-28",
     "stats": {
-      "installs": 800587,
-      "stars": 1726,
-      "fetchedAt": "2026-12-22"
+      "installs": 812264,
+      "stars": 1732,
+      "fetchedAt": "2026-12-28"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -3090,13 +3085,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-02",
     "updatedAt": "2026-08-27",
     "stats": {
-      "installs": 486348,
-      "stars": 18458,
-      "fetchedAt": "2026-12-22"
+      "installs": 493656,
+      "stars": 18513,
+      "fetchedAt": "2026-12-28"
     },
     "source": "larksuite/cli",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "agentspace-so-skills-agentspace",
@@ -3131,7 +3126,7 @@ export const skillsSh: Skill[] = [
     "stats": {
       "installs": 12,
       "stars": 11,
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-28"
     },
     "source": "agentspace-so/skills",
     "external": true,
@@ -3172,9 +3167,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-30",
     "updatedAt": "2026-04-30",
     "stats": {
-      "installs": 460742,
+      "installs": 13,
       "stars": 77,
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-28"
     },
     "source": "prime-skills/runcomfy-agent-skills",
     "external": true,
@@ -3211,13 +3206,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-28",
     "updatedAt": "2026-12-19",
     "stats": {
-      "installs": 1280426,
-      "stars": 354722,
-      "fetchedAt": "2026-12-22"
+      "installs": 1296437,
+      "stars": 359205,
+      "fetchedAt": "2026-12-28"
     },
     "source": "mattpocock/skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "agentspace-so-agent-skills-gpt-image-2",
@@ -3256,7 +3251,7 @@ export const skillsSh: Skill[] = [
     "stats": {
       "installs": 6,
       "stars": 17,
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-28"
     },
     "source": "agentspace-so/agent-skills",
     "external": true,
@@ -3297,9 +3292,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-30",
     "updatedAt": "2026-05-18",
     "stats": {
-      "installs": 524361,
-      "stars": 471,
-      "fetchedAt": "2026-12-22"
+      "installs": 13,
+      "stars": 472,
+      "fetchedAt": "2026-12-28"
     },
     "source": "lllllllama/rigorpilot-skills",
     "external": true,
@@ -3313,7 +3308,7 @@ export const skillsSh: Skill[] = [
     "description": "Impeccable. Open agent skill from pbakaus/impeccable. Indexed from skills.sh.",
     "longDescription": "Impeccable is an open agent skill published by pbakaus/impeccable, indexed from the skills.sh ecosystem. Install it into any compatible agent (Claude Code, Cursor, Codex, and more):\n\n    npx skills add pbakaus/impeccable\n\nInstall count is real, sourced from skills.sh public telemetry. Solid State indexes this listing for discovery. It is not audited or authored by us. Source is public on the upstream repo.",
     "author": "pbakaus/impeccable",
-    "version": "4.13.16",
+    "version": "4.13.21",
     "platforms": [
       "generic"
     ],
@@ -3334,15 +3329,15 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-04-08",
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-24",
     "stats": {
-      "installs": 504645,
-      "stars": 129318,
-      "fetchedAt": "2026-12-22"
+      "installs": 516714,
+      "stars": 132083,
+      "fetchedAt": "2026-12-28"
     },
     "source": "pbakaus/impeccable",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "microsoft-azure-skills-azure-cost",
@@ -3382,12 +3377,12 @@ export const skillsSh: Skill[] = [
     "updatedAt": "2026-12-21",
     "stats": {
       "installs": 362649,
-      "stars": 1726,
-      "fetchedAt": "2026-12-22"
+      "stars": 1732,
+      "fetchedAt": "2026-12-28"
     },
     "source": "microsoft/azure-skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "mattpocock-skills-triage",
@@ -3420,9 +3415,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-28",
     "updatedAt": "2026-09-17",
     "stats": {
-      "installs": 1197835,
-      "stars": 354722,
-      "fetchedAt": "2026-12-22"
+      "installs": 1211969,
+      "stars": 359205,
+      "fetchedAt": "2026-12-28"
     },
     "source": "mattpocock/skills",
     "external": true,
@@ -3461,7 +3456,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 1000000,
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-28"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -3502,7 +3497,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 1000000,
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-28"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -3541,7 +3536,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 1000000,
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-28"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -3580,7 +3575,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 1000000,
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-28"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -3619,7 +3614,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 1000000,
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-28"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -3658,7 +3653,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 1000000,
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-28"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -3697,7 +3692,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 1000000,
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-28"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -3736,7 +3731,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 1000000,
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-28"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -3775,7 +3770,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 1000000,
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-28"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -3814,7 +3809,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 1000000,
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-28"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -3853,7 +3848,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 1000000,
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-28"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -3892,7 +3887,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 970800,
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-28"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -3931,7 +3926,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 1000000,
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-28"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -3972,7 +3967,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 1000000,
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-28"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -4011,7 +4006,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 1000000,
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-28"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -4052,7 +4047,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 1000000,
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-28"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -4091,7 +4086,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 1000000,
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-28"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -4130,7 +4125,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 1000000,
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-28"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -4171,7 +4166,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 1000000,
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-28"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -4210,7 +4205,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 970000,
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-28"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -4249,7 +4244,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 1000000,
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-28"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -4288,7 +4283,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-14",
     "stats": {
       "installs": 1000000,
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-28"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -4331,13 +4326,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-10",
     "updatedAt": "2026-10-14",
     "stats": {
-      "installs": 467025,
-      "stars": 18458,
-      "fetchedAt": "2026-12-22"
+      "installs": 474342,
+      "stars": 18513,
+      "fetchedAt": "2026-12-28"
     },
     "source": "larksuite/cli",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "larksuite-cli-lark-attendance",
@@ -4374,13 +4369,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-11",
     "updatedAt": "2026-04-11",
     "stats": {
-      "installs": 463872,
-      "stars": 18458,
-      "fetchedAt": "2026-12-22"
+      "installs": 471181,
+      "stars": 18513,
+      "fetchedAt": "2026-12-28"
     },
     "source": "larksuite/cli",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "vercel-labs-agent-skills-vercel-react-native-skills",
@@ -4417,13 +4412,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-26",
     "updatedAt": "2026-12-11",
     "stats": {
-      "installs": 318842,
-      "stars": 36204,
-      "fetchedAt": "2026-12-22"
+      "installs": 324926,
+      "stars": 36475,
+      "fetchedAt": "2026-12-28"
     },
     "source": "vercel-labs/agent-skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "xixu-me-skills-develop-userscripts",
@@ -4462,7 +4457,7 @@ export const skillsSh: Skill[] = [
     "stats": {
       "installs": 13,
       "stars": 78,
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-28"
     },
     "source": "xixu-me/skills",
     "external": true,
@@ -4503,9 +4498,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-05-06",
     "updatedAt": "2026-05-06",
     "stats": {
-      "installs": 435819,
+      "installs": 12,
       "stars": 77,
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-28"
     },
     "source": "prime-skills/runcomfy-agent-skills",
     "external": true,
@@ -4546,13 +4541,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-20",
     "updatedAt": "2026-11-16",
     "stats": {
-      "installs": 283469,
-      "stars": 210605,
-      "fetchedAt": "2026-12-22"
+      "installs": 286924,
+      "stars": 213063,
+      "fetchedAt": "2026-12-28"
     },
     "source": "anthropics/skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "coreyhaines31-marketingskills-seo-audit",
@@ -4587,13 +4582,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-12-11",
     "stats": {
-      "installs": 292614,
-      "stars": 67647,
-      "fetchedAt": "2026-12-22"
+      "installs": 297689,
+      "stars": 68995,
+      "fetchedAt": "2026-12-28"
     },
     "source": "coreyhaines31/marketingskills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "anthropics-skills-pdf",
@@ -4630,13 +4625,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-20",
     "updatedAt": "2026-11-14",
     "stats": {
-      "installs": 255956,
-      "stars": 210605,
-      "fetchedAt": "2026-12-22"
+      "installs": 259342,
+      "stars": 213063,
+      "fetchedAt": "2026-12-28"
     },
     "source": "anthropics/skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "obra-superpowers-using-superpowers",
@@ -4669,9 +4664,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-12-12",
     "stats": {
-      "installs": 323607,
-      "stars": 341883,
-      "fetchedAt": "2026-12-22"
+      "installs": 327295,
+      "stars": 344912,
+      "fetchedAt": "2026-12-28"
     },
     "source": "obra/superpowers",
     "external": true,
@@ -4712,13 +4707,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-12-12",
     "stats": {
-      "installs": 385648,
-      "stars": 341883,
-      "fetchedAt": "2026-12-22"
+      "installs": 392484,
+      "stars": 344912,
+      "fetchedAt": "2026-12-28"
     },
     "source": "obra/superpowers",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "obra-superpowers-writing-plans",
@@ -4751,13 +4746,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-12-12",
     "stats": {
-      "installs": 345029,
-      "stars": 341883,
-      "fetchedAt": "2026-12-22"
+      "installs": 349612,
+      "stars": 344912,
+      "fetchedAt": "2026-12-28"
     },
     "source": "obra/superpowers",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "larksuite-cli-lark-okr",
@@ -4794,13 +4789,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-17",
     "updatedAt": "2026-11-13",
     "stats": {
-      "installs": 450071,
-      "stars": 18458,
-      "fetchedAt": "2026-12-22"
+      "installs": 457387,
+      "stars": 18513,
+      "fetchedAt": "2026-12-28"
     },
     "source": "larksuite/cli",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "arvindrk-extract-design-system-extract-design-system",
@@ -4833,9 +4828,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-22",
     "updatedAt": "2026-03-31",
     "stats": {
-      "installs": 133568,
-      "stars": 417,
-      "fetchedAt": "2026-12-22"
+      "installs": 133819,
+      "stars": 432,
+      "fetchedAt": "2026-12-28"
     },
     "source": "arvindrk/extract-design-system",
     "external": true,
@@ -4873,8 +4868,8 @@ export const skillsSh: Skill[] = [
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-04-17",
     "stats": {
-      "installs": 991500,
-      "fetchedAt": "2026-12-22"
+      "installs": 1000000,
+      "fetchedAt": "2026-12-28"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -4911,9 +4906,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-05-09",
     "updatedAt": "2026-05-09",
     "stats": {
-      "installs": 424131,
+      "installs": 12,
       "stars": 77,
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-28"
     },
     "source": "prime-skills/runcomfy-agent-skills",
     "external": true,
@@ -4952,13 +4947,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-12-09",
     "stats": {
-      "installs": 296570,
-      "stars": 67647,
-      "fetchedAt": "2026-12-22"
+      "installs": 302141,
+      "stars": 68995,
+      "fetchedAt": "2026-12-28"
     },
     "source": "coreyhaines31/marketingskills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "juliusbrussee-caveman-caveman-commit",
@@ -4991,13 +4986,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-08",
     "updatedAt": "2026-08-23",
     "stats": {
-      "installs": 473229,
-      "stars": 128087,
-      "fetchedAt": "2026-12-22"
+      "installs": 477342,
+      "stars": 129181,
+      "fetchedAt": "2026-12-28"
     },
     "source": "juliusbrussee/caveman",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "juliusbrussee-caveman-caveman-review",
@@ -5034,13 +5029,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-08",
     "updatedAt": "2026-08-23",
     "stats": {
-      "installs": 469159,
-      "stars": 128087,
-      "fetchedAt": "2026-12-22"
+      "installs": 473277,
+      "stars": 129181,
+      "fetchedAt": "2026-12-28"
     },
     "source": "juliusbrussee/caveman",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "juliusbrussee-caveman-caveman-compress",
@@ -5073,13 +5068,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-06",
     "updatedAt": "2026-11-23",
     "stats": {
-      "installs": 477073,
-      "stars": 128087,
-      "fetchedAt": "2026-12-22"
+      "installs": 481225,
+      "stars": 129181,
+      "fetchedAt": "2026-12-28"
     },
     "source": "juliusbrussee/caveman",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "anthropics-skills-docx",
@@ -5116,13 +5111,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-11-16",
     "stats": {
-      "installs": 243525,
-      "stars": 210605,
-      "fetchedAt": "2026-12-22"
+      "installs": 246702,
+      "stars": 213063,
+      "fetchedAt": "2026-12-28"
     },
     "source": "anthropics/skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "mattpocock-skills-prototype",
@@ -5155,9 +5150,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-05-06",
     "updatedAt": "2026-12-04",
     "stats": {
-      "installs": 1216204,
-      "stars": 354722,
-      "fetchedAt": "2026-12-22"
+      "installs": 1231893,
+      "stars": 359205,
+      "fetchedAt": "2026-12-28"
     },
     "source": "mattpocock/skills",
     "external": true,
@@ -5194,13 +5189,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-11",
     "updatedAt": "2026-10-06",
     "stats": {
-      "installs": 458422,
-      "stars": 128087,
-      "fetchedAt": "2026-12-22"
+      "installs": 462393,
+      "stars": 129181,
+      "fetchedAt": "2026-12-28"
     },
     "source": "juliusbrussee/caveman",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "obra-superpowers-requesting-code-review",
@@ -5237,9 +5232,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-12-12",
     "stats": {
-      "installs": 319617,
-      "stars": 341883,
-      "fetchedAt": "2026-12-22"
+      "installs": 323555,
+      "stars": 344912,
+      "fetchedAt": "2026-12-28"
     },
     "source": "obra/superpowers",
     "external": true,
@@ -5280,9 +5275,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-09-19",
     "stats": {
-      "installs": 321325,
-      "stars": 341883,
-      "fetchedAt": "2026-12-22"
+      "installs": 326025,
+      "stars": 344912,
+      "fetchedAt": "2026-12-28"
     },
     "source": "obra/superpowers",
     "external": true,
@@ -5320,8 +5315,8 @@ export const skillsSh: Skill[] = [
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-04-30",
     "stats": {
-      "installs": 977800,
-      "fetchedAt": "2026-12-22"
+      "installs": 997600,
+      "fetchedAt": "2026-12-28"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -5365,8 +5360,8 @@ export const skillsSh: Skill[] = [
     "updatedAt": "2026-12-21",
     "stats": {
       "installs": 86214,
-      "stars": 1726,
-      "fetchedAt": "2026-12-22"
+      "stars": 1732,
+      "fetchedAt": "2026-12-28"
     },
     "source": "microsoft/azure-skills",
     "external": true,
@@ -5407,13 +5402,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-11-16",
     "stats": {
-      "installs": 222890,
-      "stars": 210605,
-      "fetchedAt": "2026-12-22"
+      "installs": 225948,
+      "stars": 213063,
+      "fetchedAt": "2026-12-28"
     },
     "source": "anthropics/skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "supabase-agent-skills-supabase",
@@ -5450,13 +5445,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-05",
     "updatedAt": "2026-10-02",
     "stats": {
-      "installs": 396764,
-      "stars": 3268,
-      "fetchedAt": "2026-12-22"
+      "installs": 400792,
+      "stars": 3305,
+      "fetchedAt": "2026-12-28"
     },
     "source": "supabase/agent-skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "larksuite-cli-lark-markdown",
@@ -5493,13 +5488,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-30",
     "updatedAt": "2026-09-15",
     "stats": {
-      "installs": 431804,
-      "stars": 18458,
-      "fetchedAt": "2026-12-22"
+      "installs": 439136,
+      "stars": 18513,
+      "fetchedAt": "2026-12-28"
     },
     "source": "larksuite/cli",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "agentspace-so-runcomfy-agent-skills-ai-image-generation",
@@ -5536,9 +5531,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-05-13",
     "updatedAt": "2026-05-13",
     "stats": {
-      "installs": 405862,
+      "installs": 12,
       "stars": 77,
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-28"
     },
     "source": "prime-skills/runcomfy-agent-skills",
     "external": true,
@@ -5579,9 +5574,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-05-13",
     "updatedAt": "2026-05-13",
     "stats": {
-      "installs": 405632,
+      "installs": 12,
       "stars": 77,
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-28"
     },
     "source": "prime-skills/runcomfy-agent-skills",
     "external": true,
@@ -5618,9 +5613,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-05-13",
     "updatedAt": "2026-05-13",
     "stats": {
-      "installs": 402738,
+      "installs": 12,
       "stars": 77,
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-28"
     },
     "source": "prime-skills/runcomfy-agent-skills",
     "external": true,
@@ -5661,9 +5656,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-05-13",
     "updatedAt": "2026-05-13",
     "stats": {
-      "installs": 402563,
+      "installs": 12,
       "stars": 77,
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-28"
     },
     "source": "prime-skills/runcomfy-agent-skills",
     "external": true,
@@ -5700,13 +5695,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-12-12",
     "stats": {
-      "installs": 292810,
-      "stars": 341883,
-      "fetchedAt": "2026-12-22"
+      "installs": 296489,
+      "stars": 344912,
+      "fetchedAt": "2026-12-28"
     },
     "source": "obra/superpowers",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "agentspace-so-runcomfy-agent-skills-elevenlabs-music-generation",
@@ -5743,9 +5738,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-05-14",
     "updatedAt": "2026-05-14",
     "stats": {
-      "installs": 399547,
+      "installs": 12,
       "stars": 77,
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-28"
     },
     "source": "prime-skills/runcomfy-agent-skills",
     "external": true,
@@ -5786,13 +5781,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-07-24",
     "stats": {
-      "installs": 324451,
-      "stars": 341883,
-      "fetchedAt": "2026-12-22"
+      "installs": 330451,
+      "stars": 344912,
+      "fetchedAt": "2026-12-28"
     },
     "source": "obra/superpowers",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "leonxlnx-taste-skill-design-taste-frontend",
@@ -5827,13 +5822,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-21",
     "updatedAt": "2026-12-17",
     "stats": {
-      "installs": 925182,
-      "stars": 132103,
-      "fetchedAt": "2026-12-22"
+      "installs": 938980,
+      "stars": 134511,
+      "fetchedAt": "2026-12-28"
     },
     "source": "leonxlnx/taste-skill",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "pbakaus-impeccable-polish",
@@ -5866,9 +5861,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-04",
     "updatedAt": "2026-04-11",
     "stats": {
-      "installs": 85200,
-      "stars": 129318,
-      "fetchedAt": "2026-12-22"
+      "installs": 85174,
+      "stars": 132083,
+      "fetchedAt": "2026-12-28"
     },
     "source": "pbakaus/impeccable",
     "external": true,
@@ -5909,13 +5904,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-07-24",
     "stats": {
-      "installs": 276262,
-      "stars": 341883,
-      "fetchedAt": "2026-12-22"
+      "installs": 280108,
+      "stars": 344912,
+      "fetchedAt": "2026-12-28"
     },
     "source": "obra/superpowers",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "pbakaus-impeccable-critique",
@@ -5948,9 +5943,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-04",
     "updatedAt": "2026-04-11",
     "stats": {
-      "installs": 82600,
-      "stars": 129318,
-      "fetchedAt": "2026-12-22"
+      "installs": 82640,
+      "stars": 132083,
+      "fetchedAt": "2026-12-28"
     },
     "source": "pbakaus/impeccable",
     "external": true,
@@ -5989,9 +5984,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-13",
     "updatedAt": "2026-06-07",
     "stats": {
-      "installs": 245017,
-      "stars": 78,
-      "fetchedAt": "2026-12-22"
+      "installs": 12,
+      "stars": 79,
+      "fetchedAt": "2026-12-28"
     },
     "source": "scrapegraphai/just-scrape",
     "external": true,
@@ -6028,13 +6023,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-12-12",
     "stats": {
-      "installs": 270629,
-      "stars": 341883,
-      "fetchedAt": "2026-12-22"
+      "installs": 274300,
+      "stars": 344912,
+      "fetchedAt": "2026-12-28"
     },
     "source": "obra/superpowers",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "anthropics-skills-webapp-testing",
@@ -6071,13 +6066,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-04-20",
     "stats": {
-      "installs": 239978,
-      "stars": 210605,
-      "fetchedAt": "2026-12-22"
+      "installs": 245173,
+      "stars": 213063,
+      "fetchedAt": "2026-12-28"
     },
     "source": "anthropics/skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "coreyhaines31-marketingskills-marketing-psychology",
@@ -6112,9 +6107,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-11-09",
     "stats": {
-      "installs": 206852,
-      "stars": 67647,
-      "fetchedAt": "2026-12-22"
+      "installs": 210411,
+      "stars": 68995,
+      "fetchedAt": "2026-12-28"
     },
     "source": "coreyhaines31/marketingskills",
     "external": true,
@@ -6151,9 +6146,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-04",
     "updatedAt": "2026-09-04",
     "stats": {
-      "installs": 81900,
-      "stars": 129318,
-      "fetchedAt": "2026-12-22"
+      "installs": 81861,
+      "stars": 132083,
+      "fetchedAt": "2026-12-28"
     },
     "source": "pbakaus/impeccable",
     "external": true,
@@ -6190,13 +6185,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-07-24",
     "stats": {
-      "installs": 271199,
-      "stars": 341883,
-      "fetchedAt": "2026-12-22"
+      "installs": 274846,
+      "stars": 344912,
+      "fetchedAt": "2026-12-28"
     },
     "source": "obra/superpowers",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "obra-superpowers-using-git-worktrees",
@@ -6229,13 +6224,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-12-12",
     "stats": {
-      "installs": 270277,
-      "stars": 341883,
-      "fetchedAt": "2026-12-22"
+      "installs": 273960,
+      "stars": 344912,
+      "fetchedAt": "2026-12-28"
     },
     "source": "obra/superpowers",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "agentspace-so-runcomfy-agent-skills-ace-step",
@@ -6272,9 +6267,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-05-15",
     "updatedAt": "2026-05-15",
     "stats": {
-      "installs": 390966,
+      "installs": 12,
       "stars": 77,
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-28"
     },
     "source": "prime-skills/runcomfy-agent-skills",
     "external": true,
@@ -6311,9 +6306,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-04",
     "updatedAt": "2026-04-11",
     "stats": {
-      "installs": 80000,
-      "stars": 129318,
-      "fetchedAt": "2026-12-22"
+      "installs": 80009,
+      "stars": 132083,
+      "fetchedAt": "2026-12-28"
     },
     "source": "pbakaus/impeccable",
     "external": true,
@@ -6354,9 +6349,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-05-15",
     "updatedAt": "2026-05-15",
     "stats": {
-      "installs": 391644,
+      "installs": 12,
       "stars": 77,
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-28"
     },
     "source": "prime-skills/runcomfy-agent-skills",
     "external": true,
@@ -6393,9 +6388,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-04",
     "updatedAt": "2026-04-11",
     "stats": {
-      "installs": 79800,
-      "stars": 129318,
-      "fetchedAt": "2026-12-22"
+      "installs": 79847,
+      "stars": 132083,
+      "fetchedAt": "2026-12-28"
     },
     "source": "pbakaus/impeccable",
     "external": true,
@@ -6432,9 +6427,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-04",
     "updatedAt": "2026-04-11",
     "stats": {
-      "installs": 79500,
-      "stars": 129318,
-      "fetchedAt": "2026-12-22"
+      "installs": 79458,
+      "stars": 132083,
+      "fetchedAt": "2026-12-28"
     },
     "source": "pbakaus/impeccable",
     "external": true,
@@ -6477,13 +6472,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-21",
     "updatedAt": "2026-12-09",
     "stats": {
-      "installs": 725715,
-      "stars": 1726,
-      "fetchedAt": "2026-12-22"
+      "installs": 737388,
+      "stars": 1732,
+      "fetchedAt": "2026-12-28"
     },
     "source": "microsoft/azure-skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "pbakaus-impeccable-quieter",
@@ -6516,9 +6511,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-04",
     "updatedAt": "2026-04-11",
     "stats": {
-      "installs": 78700,
-      "stars": 129318,
-      "fetchedAt": "2026-12-22"
+      "installs": 78655,
+      "stars": 132083,
+      "fetchedAt": "2026-12-28"
     },
     "source": "pbakaus/impeccable",
     "external": true,
@@ -6555,13 +6550,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-12-12",
     "stats": {
-      "installs": 267435,
-      "stars": 341883,
-      "fetchedAt": "2026-12-22"
+      "installs": 271171,
+      "stars": 344912,
+      "fetchedAt": "2026-12-28"
     },
     "source": "obra/superpowers",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "open-feishu-cn-lark-vc-agent",
@@ -6596,7 +6591,7 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-05-12",
     "stats": {
       "installs": 914600,
-      "fetchedAt": "2026-12-22"
+      "fetchedAt": "2026-12-28"
     },
     "source": "open.feishu.cn",
     "external": true,
@@ -6635,9 +6630,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-26",
     "updatedAt": "2026-12-11",
     "stats": {
-      "installs": 208270,
-      "stars": 67647,
-      "fetchedAt": "2026-12-22"
+      "installs": 212230,
+      "stars": 68995,
+      "fetchedAt": "2026-12-28"
     },
     "source": "coreyhaines31/marketingskills",
     "external": true,
@@ -6676,9 +6671,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-22",
     "updatedAt": "2026-12-09",
     "stats": {
-      "installs": 101758,
-      "stars": 124072,
-      "fetchedAt": "2026-12-22"
+      "installs": 102121,
+      "stars": 124574,
+      "fetchedAt": "2026-12-28"
     },
     "source": "browser-use/browser-use",
     "external": true,
@@ -6717,9 +6712,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-11-09",
     "stats": {
-      "installs": 186031,
-      "stars": 67647,
-      "fetchedAt": "2026-12-22"
+      "installs": 189059,
+      "stars": 68995,
+      "fetchedAt": "2026-12-28"
     },
     "source": "coreyhaines31/marketingskills",
     "external": true,
@@ -6758,13 +6753,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-15",
     "updatedAt": "2026-10-19",
     "stats": {
-      "installs": 458985,
-      "stars": 132103,
-      "fetchedAt": "2026-12-22"
+      "installs": 459008,
+      "stars": 134511,
+      "fetchedAt": "2026-12-28"
     },
     "source": "leonxlnx/taste-skill",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "heygen-com-hyperframes-hyperframes",
@@ -6797,11 +6792,11 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-04-06",
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-28",
     "stats": {
-      "installs": 1985155,
-      "stars": 111612,
-      "fetchedAt": "2026-12-22"
+      "installs": 2050246,
+      "stars": 115516,
+      "fetchedAt": "2026-12-28"
     },
     "source": "heygen-com/hyperframes",
     "external": true,
@@ -6840,9 +6835,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-11-09",
     "stats": {
-      "installs": 181553,
-      "stars": 67647,
-      "fetchedAt": "2026-12-22"
+      "installs": 184425,
+      "stars": 68995,
+      "fetchedAt": "2026-12-28"
     },
     "source": "coreyhaines31/marketingskills",
     "external": true,
@@ -6881,13 +6876,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-01",
     "updatedAt": "2026-10-19",
     "stats": {
-      "installs": 458878,
-      "stars": 132103,
-      "fetchedAt": "2026-12-22"
+      "installs": 458901,
+      "stars": 134511,
+      "fetchedAt": "2026-12-28"
     },
     "source": "leonxlnx/taste-skill",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "emilkowalski-skill-emil-design-eng",
@@ -6920,15 +6915,15 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-03-16",
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-26",
     "stats": {
-      "installs": 555226,
-      "stars": 67227,
-      "fetchedAt": "2026-12-22"
+      "installs": 567518,
+      "stars": 68933,
+      "fetchedAt": "2026-12-28"
     },
     "source": "emilkowalski/skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "heygen-com-hyperframes-hyperframes-cli",
@@ -6961,15 +6956,15 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-03-31",
-    "updatedAt": "2026-12-21",
+    "updatedAt": "2026-12-28",
     "stats": {
-      "installs": 2009471,
-      "stars": 111612,
-      "fetchedAt": "2026-12-22"
+      "installs": 2073093,
+      "stars": 115516,
+      "fetchedAt": "2026-12-28"
     },
     "source": "heygen-com/hyperframes",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "heygen-com-hyperframes-gsap",
@@ -7004,9 +6999,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-06",
     "updatedAt": "2026-06-14",
     "stats": {
-      "installs": 92071,
-      "stars": 111612,
-      "fetchedAt": "2026-12-22"
+      "installs": 92073,
+      "stars": 115516,
+      "fetchedAt": "2026-12-28"
     },
     "source": "heygen-com/hyperframes",
     "external": true,
@@ -7045,9 +7040,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-12-13",
     "stats": {
-      "installs": 189587,
-      "stars": 67647,
-      "fetchedAt": "2026-12-22"
+      "installs": 192994,
+      "stars": 68995,
+      "fetchedAt": "2026-12-28"
     },
     "source": "coreyhaines31/marketingskills",
     "external": true,
@@ -7086,13 +7081,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-17",
     "updatedAt": "2026-10-19",
     "stats": {
-      "installs": 425245,
-      "stars": 132103,
-      "fetchedAt": "2026-12-22"
+      "installs": 425268,
+      "stars": 134511,
+      "fetchedAt": "2026-12-28"
     },
     "source": "leonxlnx/taste-skill",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "heygen-com-hyperframes-website-to-hyperframes",
@@ -7128,8 +7123,8 @@ export const skillsSh: Skill[] = [
     "updatedAt": "2026-06-14",
     "stats": {
       "installs": 89315,
-      "stars": 111612,
-      "fetchedAt": "2026-12-22"
+      "stars": 115516,
+      "fetchedAt": "2026-12-28"
     },
     "source": "heygen-com/hyperframes",
     "external": true,
@@ -7168,13 +7163,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-15",
     "updatedAt": "2026-12-21",
     "stats": {
-      "installs": 1745189,
-      "stars": 111612,
-      "fetchedAt": "2026-12-22"
+      "installs": 1806184,
+      "stars": 115516,
+      "fetchedAt": "2026-12-28"
     },
     "source": "heygen-com/hyperframes",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "firebase-agent-skills-firebase-basics",
@@ -7211,9 +7206,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-11",
     "updatedAt": "2026-12-02",
     "stats": {
-      "installs": 202162,
-      "stars": 553,
-      "fetchedAt": "2026-12-22"
+      "installs": 204484,
+      "stars": 568,
+      "fetchedAt": "2026-12-28"
     },
     "source": "firebase/agent-skills",
     "external": true,
@@ -7252,9 +7247,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-12-11",
     "stats": {
-      "installs": 67000,
-      "stars": 67647,
-      "fetchedAt": "2026-12-22"
+      "installs": 67019,
+      "stars": 68995,
+      "fetchedAt": "2026-12-28"
     },
     "source": "coreyhaines31/marketingskills",
     "external": true,
@@ -7295,9 +7290,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-11",
     "updatedAt": "2026-12-02",
     "stats": {
-      "installs": 201047,
-      "stars": 553,
-      "fetchedAt": "2026-12-22"
+      "installs": 203412,
+      "stars": 568,
+      "fetchedAt": "2026-12-28"
     },
     "source": "firebase/agent-skills",
     "external": true,
@@ -7338,13 +7333,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-05-11",
     "updatedAt": "2026-11-09",
     "stats": {
-      "installs": 366983,
-      "stars": 18458,
-      "fetchedAt": "2026-12-22"
+      "installs": 367007,
+      "stars": 18513,
+      "fetchedAt": "2026-12-28"
     },
     "source": "larksuite/cli",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "leonxlnx-taste-skill-full-output-enforcement",
@@ -7379,13 +7374,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-01",
     "updatedAt": "2026-10-18",
     "stats": {
-      "installs": 401165,
-      "stars": 132103,
-      "fetchedAt": "2026-12-22"
+      "installs": 401180,
+      "stars": 134511,
+      "fetchedAt": "2026-12-28"
     },
     "source": "leonxlnx/taste-skill",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "firebase-agent-skills-firebase-hosting-basics",
@@ -7422,9 +7417,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-11",
     "updatedAt": "2026-12-02",
     "stats": {
-      "installs": 195980,
-      "stars": 553,
-      "fetchedAt": "2026-12-22"
+      "installs": 198272,
+      "stars": 568,
+      "fetchedAt": "2026-12-28"
     },
     "source": "firebase/agent-skills",
     "external": true,
@@ -7461,9 +7456,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-16",
     "updatedAt": "2026-04-11",
     "stats": {
-      "installs": 64700,
-      "stars": 129318,
-      "fetchedAt": "2026-12-22"
+      "installs": 64671,
+      "stars": 132083,
+      "fetchedAt": "2026-12-28"
     },
     "source": "pbakaus/impeccable",
     "external": true,
@@ -7504,9 +7499,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-11",
     "updatedAt": "2026-12-02",
     "stats": {
-      "installs": 195080,
-      "stars": 553,
-      "fetchedAt": "2026-12-22"
+      "installs": 197314,
+      "stars": 568,
+      "fetchedAt": "2026-12-28"
     },
     "source": "firebase/agent-skills",
     "external": true,
@@ -7547,9 +7542,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-17",
     "updatedAt": "2026-12-02",
     "stats": {
-      "installs": 194052,
-      "stars": 553,
-      "fetchedAt": "2026-12-22"
+      "installs": 196271,
+      "stars": 568,
+      "fetchedAt": "2026-12-28"
     },
     "source": "firebase/agent-skills",
     "external": true,
@@ -7593,9 +7588,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-10-28",
     "stats": {
-      "installs": 161288,
-      "stars": 210605,
-      "fetchedAt": "2026-12-22"
+      "installs": 163989,
+      "stars": 213063,
+      "fetchedAt": "2026-12-28"
     },
     "source": "anthropics/skills",
     "external": true,
@@ -7634,9 +7629,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-19",
     "updatedAt": "2026-04-20",
     "stats": {
-      "installs": 158427,
-      "stars": 210605,
-      "fetchedAt": "2026-12-22"
+      "installs": 162374,
+      "stars": 213063,
+      "fetchedAt": "2026-12-28"
     },
     "source": "anthropics/skills",
     "external": true,
@@ -7675,13 +7670,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-19",
     "updatedAt": "2026-10-19",
     "stats": {
-      "installs": 397022,
-      "stars": 132103,
-      "fetchedAt": "2026-12-22"
+      "installs": 397039,
+      "stars": 134511,
+      "fetchedAt": "2026-12-28"
     },
     "source": "leonxlnx/taste-skill",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "pbakaus-impeccable-overdrive",
@@ -7714,9 +7709,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-16",
     "updatedAt": "2026-04-11",
     "stats": {
-      "installs": 62800,
-      "stars": 129318,
-      "fetchedAt": "2026-12-22"
+      "installs": 62766,
+      "stars": 132083,
+      "fetchedAt": "2026-12-28"
     },
     "source": "pbakaus/impeccable",
     "external": true,
@@ -7755,13 +7750,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-20",
     "updatedAt": "2026-10-19",
     "stats": {
-      "installs": 394975,
-      "stars": 132103,
-      "fetchedAt": "2026-12-22"
+      "installs": 394994,
+      "stars": 134511,
+      "fetchedAt": "2026-12-28"
     },
     "source": "leonxlnx/taste-skill",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "juliusbrussee-caveman-cavecrew",
@@ -7794,13 +7789,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-05-01",
     "updatedAt": "2026-11-23",
     "stats": {
-      "installs": 413696,
-      "stars": 128087,
-      "fetchedAt": "2026-12-22"
+      "installs": 417563,
+      "stars": 129181,
+      "fetchedAt": "2026-12-28"
     },
     "source": "juliusbrussee/caveman",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "firecrawl-cli-firecrawl",
@@ -7839,9 +7834,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-21",
     "updatedAt": "2026-12-18",
     "stats": {
-      "installs": 106486,
-      "stars": 713,
-      "fetchedAt": "2026-12-22"
+      "installs": 106678,
+      "stars": 727,
+      "fetchedAt": "2026-12-28"
     },
     "source": "firecrawl/cli",
     "external": true,
@@ -7878,13 +7873,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-04-30",
     "updatedAt": "2026-11-23",
     "stats": {
-      "installs": 419904,
-      "stars": 128087,
-      "fetchedAt": "2026-12-22"
+      "installs": 423815,
+      "stars": 129181,
+      "fetchedAt": "2026-12-28"
     },
     "source": "juliusbrussee/caveman",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "coreyhaines31-marketingskills-ai-seo",
@@ -7919,9 +7914,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-02-19",
     "updatedAt": "2026-12-13",
     "stats": {
-      "installs": 196261,
-      "stars": 67647,
-      "fetchedAt": "2026-12-22"
+      "installs": 200278,
+      "stars": 68995,
+      "fetchedAt": "2026-12-28"
     },
     "source": "coreyhaines31/marketingskills",
     "external": true,
@@ -7962,9 +7957,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-11",
     "updatedAt": "2026-05-27",
     "stats": {
-      "installs": 62500,
-      "stars": 553,
-      "fetchedAt": "2026-12-22"
+      "installs": 62497,
+      "stars": 568,
+      "fetchedAt": "2026-12-28"
     },
     "source": "firebase/agent-skills",
     "external": true,
@@ -8005,9 +8000,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-03-11",
     "updatedAt": "2026-05-27",
     "stats": {
-      "installs": 62200,
-      "stars": 553,
-      "fetchedAt": "2026-12-22"
+      "installs": 62197,
+      "stars": 568,
+      "fetchedAt": "2026-12-28"
     },
     "source": "firebase/agent-skills",
     "external": true,
@@ -8046,9 +8041,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-01-27",
     "updatedAt": "2026-12-11",
     "stats": {
-      "installs": 61200,
-      "stars": 67647,
-      "fetchedAt": "2026-12-22"
+      "installs": 61198,
+      "stars": 68995,
+      "fetchedAt": "2026-12-28"
     },
     "source": "coreyhaines31/marketingskills",
     "external": true,
@@ -8085,13 +8080,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-06-17",
     "updatedAt": "2026-12-10",
     "stats": {
-      "installs": 969058,
-      "stars": 354722,
-      "fetchedAt": "2026-12-22"
+      "installs": 982798,
+      "stars": 359205,
+      "fetchedAt": "2026-12-28"
     },
     "source": "mattpocock/skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "mattpocock-skills-to-spec",
@@ -8124,13 +8119,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-07-02",
     "updatedAt": "2026-08-19",
     "stats": {
-      "installs": 947187,
-      "stars": 354722,
-      "fetchedAt": "2026-12-22"
+      "installs": 963508,
+      "stars": 359205,
+      "fetchedAt": "2026-12-28"
     },
     "source": "mattpocock/skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "mattpocock-skills-to-tickets",
@@ -8163,13 +8158,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-07-02",
     "updatedAt": "2026-11-29",
     "stats": {
-      "installs": 941213,
-      "stars": 354722,
-      "fetchedAt": "2026-12-22"
+      "installs": 957163,
+      "stars": 359205,
+      "fetchedAt": "2026-12-28"
     },
     "source": "mattpocock/skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "mattpocock-skills-implement",
@@ -8200,15 +8195,15 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-06-17",
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-27",
     "stats": {
-      "installs": 996793,
-      "stars": 354722,
-      "fetchedAt": "2026-12-22"
+      "installs": 1011678,
+      "stars": 359205,
+      "fetchedAt": "2026-12-28"
     },
     "source": "mattpocock/skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "mattpocock-skills-code-review",
@@ -8241,9 +8236,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-07-01",
     "updatedAt": "2026-12-14",
     "stats": {
-      "installs": 1037115,
-      "stars": 354722,
-      "fetchedAt": "2026-12-22"
+      "installs": 1053364,
+      "stars": 359205,
+      "fetchedAt": "2026-12-28"
     },
     "source": "mattpocock/skills",
     "external": true,
@@ -8280,13 +8275,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-08-24",
     "updatedAt": "2026-12-04",
     "stats": {
-      "installs": 483274,
-      "stars": 354722,
-      "fetchedAt": "2026-12-22"
+      "installs": 497241,
+      "stars": 359205,
+      "fetchedAt": "2026-12-28"
     },
     "source": "mattpocock/skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "mattpocock-skills-wayfinder",
@@ -8319,13 +8314,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-07-01",
     "updatedAt": "2026-12-17",
     "stats": {
-      "installs": 937121,
-      "stars": 354722,
-      "fetchedAt": "2026-12-22"
+      "installs": 952325,
+      "stars": 359205,
+      "fetchedAt": "2026-12-28"
     },
     "source": "mattpocock/skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "mattpocock-skills-research",
@@ -8358,13 +8353,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-07-02",
     "updatedAt": "2026-10-29",
     "stats": {
-      "installs": 935306,
-      "stars": 354722,
-      "fetchedAt": "2026-12-22"
+      "installs": 950762,
+      "stars": 359205,
+      "fetchedAt": "2026-12-28"
     },
     "source": "mattpocock/skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "mattpocock-skills-diagnosing-bugs",
@@ -8397,9 +8392,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-06-04",
     "updatedAt": "2026-10-07",
     "stats": {
-      "installs": 1069537,
-      "stars": 354722,
-      "fetchedAt": "2026-12-22"
+      "installs": 1085135,
+      "stars": 359205,
+      "fetchedAt": "2026-12-28"
     },
     "source": "mattpocock/skills",
     "external": true,
@@ -8436,13 +8431,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-06-29",
     "updatedAt": "2026-12-18",
     "stats": {
-      "installs": 747613,
-      "stars": 354722,
-      "fetchedAt": "2026-12-22"
+      "installs": 760915,
+      "stars": 359205,
+      "fetchedAt": "2026-12-28"
     },
     "source": "mattpocock/skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "mattpocock-skills-implement-spec",
@@ -8475,13 +8470,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-08-21",
     "updatedAt": "2026-12-05",
     "stats": {
-      "installs": 480223,
-      "stars": 354722,
-      "fetchedAt": "2026-12-22"
+      "installs": 493703,
+      "stars": 359205,
+      "fetchedAt": "2026-12-28"
     },
     "source": "mattpocock/skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "mattpocock-skills-handoff",
@@ -8514,9 +8509,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-05-06",
     "updatedAt": "2026-12-05",
     "stats": {
-      "installs": 1276084,
-      "stars": 354722,
-      "fetchedAt": "2026-12-22"
+      "installs": 1292425,
+      "stars": 359205,
+      "fetchedAt": "2026-12-28"
     },
     "source": "mattpocock/skills",
     "external": true,
@@ -8553,13 +8548,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-07-14",
     "updatedAt": "2026-08-19",
     "stats": {
-      "installs": 696540,
-      "stars": 354722,
-      "fetchedAt": "2026-12-22"
+      "installs": 709706,
+      "stars": 359205,
+      "fetchedAt": "2026-12-28"
     },
     "source": "mattpocock/skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "mattpocock-skills-teach",
@@ -8592,9 +8587,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-05-27",
     "updatedAt": "2026-12-14",
     "stats": {
-      "installs": 1076439,
-      "stars": 354722,
-      "fetchedAt": "2026-12-22"
+      "installs": 1091288,
+      "stars": 359205,
+      "fetchedAt": "2026-12-28"
     },
     "source": "mattpocock/skills",
     "external": true,
@@ -8631,13 +8626,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-08-05",
     "updatedAt": "2026-09-17",
     "stats": {
-      "installs": 645417,
-      "stars": 354722,
-      "fetchedAt": "2026-12-22"
+      "installs": 658886,
+      "stars": 359205,
+      "fetchedAt": "2026-12-28"
     },
     "source": "mattpocock/skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "mattpocock-skills-writing-for-agents",
@@ -8670,13 +8665,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-07-27",
     "updatedAt": "2026-08-19",
     "stats": {
-      "installs": 691541,
-      "stars": 354722,
-      "fetchedAt": "2026-12-22"
+      "installs": 707203,
+      "stars": 359205,
+      "fetchedAt": "2026-12-28"
     },
     "source": "mattpocock/skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "mattpocock-skills-pr",
@@ -8709,13 +8704,13 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-09-17",
     "updatedAt": "2026-09-24",
     "stats": {
-      "installs": 367642,
-      "stars": 354722,
-      "fetchedAt": "2026-12-22"
+      "installs": 380886,
+      "stars": 359205,
+      "fetchedAt": "2026-12-28"
     },
     "source": "mattpocock/skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "mattpocock-skills-codebase-design",
@@ -8748,9 +8743,9 @@ export const skillsSh: Skill[] = [
     "firstSeenAt": "2026-06-04",
     "updatedAt": "2026-10-29",
     "stats": {
-      "installs": 1099010,
-      "stars": 354722,
-      "fetchedAt": "2026-12-22"
+      "installs": 1115690,
+      "stars": 359205,
+      "fetchedAt": "2026-12-28"
     },
     "source": "mattpocock/skills",
     "external": true,
@@ -8785,15 +8780,15 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-06-04",
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-23",
     "stats": {
-      "installs": 1141184,
-      "stars": 354722,
-      "fetchedAt": "2026-12-22"
+      "installs": 1160069,
+      "stars": 359205,
+      "fetchedAt": "2026-12-28"
     },
     "source": "mattpocock/skills",
     "external": true,
-    "trending": false
+    "trending": true
   },
   {
     "id": "mattpocock-skills-grilling",
@@ -8824,11 +8819,11 @@ export const skillsSh: Skill[] = [
     ],
     "createdAt": "2025-01-01",
     "firstSeenAt": "2026-06-04",
-    "updatedAt": "2026-12-09",
+    "updatedAt": "2026-12-27",
     "stats": {
-      "installs": 1317481,
-      "stars": 354722,
-      "fetchedAt": "2026-12-22"
+      "installs": 1343516,
+      "stars": 359205,
+      "fetchedAt": "2026-12-28"
     },
     "source": "mattpocock/skills",
     "external": true,

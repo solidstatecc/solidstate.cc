@@ -1,7 +1,7 @@
 // AUTO-GENERATED, security audit verdicts mirrored from skills.sh partners.
 // Verdicts are theirs, not ours. We surface them with attribution.
 // Skills not listed are not yet audited.
-// Regenerated 2026-12-22 by scripts/refresh-audits.mjs.
+// Regenerated 2026-12-28 by scripts/refresh-audits.mjs.
 
 export type AuditStatus = "pass" | "warn" | "fail"
 
@@ -43,20 +43,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T12:08:25.598Z"
+        "auditedAt": "2026-12-22T12:09:29.848Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T12:10:22.711Z"
+        "auditedAt": "2026-12-22T12:08:42.730Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-21T12:08:35.162129+00:00"
+        "auditedAt": "2026-12-22T12:08:46.031802+00:00"
       }
     ]
   },
@@ -82,7 +82,7 @@ export const audits: AuditRow[] = [
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T10:00:58.708Z"
+        "auditedAt": "2026-12-22T20:37:23.609Z"
       },
       {
         "provider": "Snyk",
@@ -148,53 +148,6 @@ export const audits: AuditRow[] = [
     ]
   },
   {
-    "id": "inference-sh/skills/ai-avatar-video",
-    "name": "AI Avatar Video",
-    "slug": "skills-shell-skills-ai-avatar-video",
-    "source": "inference-sh/skills",
-    "gen": "Safe",
-    "socket": "Pass",
-    "snyk": "Med Risk",
-    "snykRisk": "medium",
-    "url": "https://www.skills.sh/inference-sh/skills/ai-avatar-video",
-    "partners": [
-      {
-        "provider": "Gen Agent Trust Hub",
-        "slug": "agent-trust-hub",
-        "status": "pass",
-        "riskLevel": "SAFE",
-        "auditedAt": "2026-11-18T13:24:47.716Z"
-      },
-      {
-        "provider": "Socket",
-        "slug": "socket",
-        "status": "pass",
-        "auditedAt": "2026-11-19T12:44:12.479Z"
-      },
-      {
-        "provider": "Snyk",
-        "slug": "snyk",
-        "status": "warn",
-        "riskLevel": "MEDIUM",
-        "auditedAt": "2026-11-18T13:24:23.711489+00:00"
-      },
-      {
-        "provider": "Runlayer",
-        "slug": "runlayer",
-        "status": "pass",
-        "riskLevel": "LOW",
-        "auditedAt": "2026-03-11T13:54:44.573Z"
-      },
-      {
-        "provider": "ZeroLeaks",
-        "slug": "zeroleaks",
-        "status": "pass",
-        "riskLevel": "NONE",
-        "auditedAt": "2026-04-16T12:04:38.298Z"
-      }
-    ]
-  },
-  {
     "id": "prime-skills/runcomfy-agent-skills/ai-avatar-video",
     "name": "AI Avatar Video",
     "slug": "agentspace-so-runcomfy-agent-skills-ai-avatar-video",
@@ -216,7 +169,7 @@ export const audits: AuditRow[] = [
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T12:08:24.617Z"
+        "auditedAt": "2026-12-22T12:08:43.329Z"
       },
       {
         "provider": "Snyk",
@@ -224,53 +177,6 @@ export const audits: AuditRow[] = [
         "status": "fail",
         "riskLevel": "HIGH",
         "auditedAt": "2026-12-21T12:04:27.104130+00:00"
-      }
-    ]
-  },
-  {
-    "id": "inference-sh/skills/ai-image-generation",
-    "name": "AI Image Generation",
-    "slug": "skills-shell-skills-ai-image-generation",
-    "source": "inference-sh/skills",
-    "gen": "Safe",
-    "socket": "Pass",
-    "snyk": "Med Risk",
-    "snykRisk": "medium",
-    "url": "https://www.skills.sh/inference-sh/skills/ai-image-generation",
-    "partners": [
-      {
-        "provider": "Gen Agent Trust Hub",
-        "slug": "agent-trust-hub",
-        "status": "pass",
-        "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T14:10:20.370Z"
-      },
-      {
-        "provider": "Socket",
-        "slug": "socket",
-        "status": "pass",
-        "auditedAt": "2026-11-19T00:47:10.716Z"
-      },
-      {
-        "provider": "Snyk",
-        "slug": "snyk",
-        "status": "warn",
-        "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-21T14:10:00.252284+00:00"
-      },
-      {
-        "provider": "Runlayer",
-        "slug": "runlayer",
-        "status": "pass",
-        "riskLevel": "LOW",
-        "auditedAt": "2026-03-12T16:36:20.165Z"
-      },
-      {
-        "provider": "ZeroLeaks",
-        "slug": "zeroleaks",
-        "status": "pass",
-        "riskLevel": "NONE",
-        "auditedAt": "2026-04-16T05:22:40.332Z"
       }
     ]
   },
@@ -290,7 +196,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T12:08:41.970Z"
+        "auditedAt": "2026-12-22T12:09:12.000Z"
       },
       {
         "provider": "Socket",
@@ -303,7 +209,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-21T12:08:36.226086+00:00"
+        "auditedAt": "2026-12-22T12:08:49.382272+00:00"
       }
     ]
   },
@@ -323,13 +229,13 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T12:01:01.504Z"
+        "auditedAt": "2026-12-22T12:09:08.940Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T12:01:06.364Z"
+        "auditedAt": "2026-12-22T12:02:12.677Z"
       },
       {
         "provider": "Snyk",
@@ -356,7 +262,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:16:38.181Z"
+        "auditedAt": "2026-12-22T11:17:57.748Z"
       },
       {
         "provider": "Socket",
@@ -369,7 +275,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-14T22:08:11.884936+00:00"
+        "auditedAt": "2026-12-22T11:17:13.724341+00:00"
       },
       {
         "provider": "Runlayer",
@@ -388,61 +294,14 @@ export const audits: AuditRow[] = [
     ]
   },
   {
-    "id": "inference-sh/skills/ai-video-generation",
-    "name": "AI Video Generation",
-    "slug": "skills-shell-skills-ai-video-generation",
-    "source": "inference-sh/skills",
-    "gen": "Safe",
-    "socket": "Pass",
-    "snyk": "Low Risk",
-    "snykRisk": "low",
-    "url": "https://www.skills.sh/inference-sh/skills/ai-video-generation",
-    "partners": [
-      {
-        "provider": "Gen Agent Trust Hub",
-        "slug": "agent-trust-hub",
-        "status": "pass",
-        "riskLevel": "SAFE",
-        "auditedAt": "2026-11-17T13:54:33.349Z"
-      },
-      {
-        "provider": "Socket",
-        "slug": "socket",
-        "status": "pass",
-        "auditedAt": "2026-12-21T14:27:05.608Z"
-      },
-      {
-        "provider": "Snyk",
-        "slug": "snyk",
-        "status": "pass",
-        "riskLevel": "LOW",
-        "auditedAt": "2026-11-17T13:54:31.109616+00:00"
-      },
-      {
-        "provider": "Runlayer",
-        "slug": "runlayer",
-        "status": "pass",
-        "riskLevel": "LOW",
-        "auditedAt": "2026-03-13T01:10:49.654Z"
-      },
-      {
-        "provider": "ZeroLeaks",
-        "slug": "zeroleaks",
-        "status": "pass",
-        "riskLevel": "NONE",
-        "auditedAt": "2026-04-16T03:41:26.039Z"
-      }
-    ]
-  },
-  {
     "id": "prime-skills/runcomfy-agent-skills/ai-video-generation",
     "name": "AI Video Generation",
     "slug": "agentspace-so-runcomfy-agent-skills-ai-video-generation",
     "source": "prime-skills/runcomfy-agent-skills",
     "gen": "Safe",
     "socket": "Pass",
-    "snyk": "Med Risk",
-    "snykRisk": "medium",
+    "snyk": "Low Risk",
+    "snykRisk": "low",
     "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/ai-video-generation",
     "partners": [
       {
@@ -450,7 +309,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T12:08:43.887Z"
+        "auditedAt": "2026-12-22T12:09:12.386Z"
       },
       {
         "provider": "Socket",
@@ -461,9 +320,9 @@ export const audits: AuditRow[] = [
       {
         "provider": "Snyk",
         "slug": "snyk",
-        "status": "warn",
-        "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-21T12:08:34.757066+00:00"
+        "status": "pass",
+        "riskLevel": "LOW",
+        "auditedAt": "2026-12-22T12:08:41.591306+00:00"
       }
     ]
   },
@@ -483,20 +342,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:02:23.316Z"
+        "auditedAt": "2026-12-25T20:44:03.647Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T10:01:01.941Z"
+        "auditedAt": "2026-12-25T20:41:58.492Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-21T11:01:50.689974+00:00"
+        "auditedAt": "2026-12-25T20:43:29.460313+00:00"
       }
     ]
   },
@@ -516,20 +375,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T10:01:35.403Z"
+        "auditedAt": "2026-12-25T20:44:06.167Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T10:01:02.029Z"
+        "auditedAt": "2026-12-22T10:01:26.942Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-21T11:01:15.664028+00:00"
+        "auditedAt": "2026-12-25T20:43:29.801752+00:00"
       },
       {
         "provider": "ZeroLeaks",
@@ -556,7 +415,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:02:54.395Z"
+        "auditedAt": "2026-12-22T11:02:38.568Z"
       },
       {
         "provider": "Socket",
@@ -569,7 +428,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-10T20:38:06.232185+00:00"
+        "auditedAt": "2026-12-22T11:02:28.633803+00:00"
       }
     ]
   },
@@ -636,20 +495,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T10:01:44.717Z"
+        "auditedAt": "2026-12-25T20:44:12.362Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T10:01:05.431Z"
+        "auditedAt": "2026-12-22T10:01:28.713Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-21T10:01:01.747541+00:00"
+        "auditedAt": "2026-12-25T20:43:32.197522+00:00"
       },
       {
         "provider": "ZeroLeaks",
@@ -676,20 +535,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:01:38.635Z"
+        "auditedAt": "2026-12-25T20:43:52.997Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-09-15T00:06:46.906Z"
+        "auditedAt": "2026-12-25T20:41:58.750Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "fail",
         "riskLevel": "HIGH",
-        "auditedAt": "2026-12-21T11:01:04.603284+00:00"
+        "auditedAt": "2026-12-25T20:43:30.107496+00:00"
       },
       {
         "provider": "ZeroLeaks",
@@ -707,8 +566,8 @@ export const audits: AuditRow[] = [
     "source": "microsoft/azure-skills",
     "gen": "Safe",
     "socket": "Pass",
-    "snyk": "Low Risk",
-    "snykRisk": "low",
+    "snyk": "Med Risk",
+    "snykRisk": "medium",
     "url": "https://www.skills.sh/microsoft/azure-skills/azure-cloud-migrate",
     "partners": [
       {
@@ -716,20 +575,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T10:01:46.896Z"
+        "auditedAt": "2026-12-25T20:44:12.127Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T10:01:02.991Z"
+        "auditedAt": "2026-12-22T10:01:27.154Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
-        "status": "pass",
-        "riskLevel": "LOW",
-        "auditedAt": "2026-11-09T20:31:39.756855+00:00"
+        "status": "warn",
+        "riskLevel": "MEDIUM",
+        "auditedAt": "2026-12-25T20:43:31.442323+00:00"
       },
       {
         "provider": "ZeroLeaks",
@@ -747,8 +606,8 @@ export const audits: AuditRow[] = [
     "source": "microsoft/azure-skills",
     "gen": "Safe",
     "socket": "Pass",
-    "snyk": "Low Risk",
-    "snykRisk": "low",
+    "snyk": "High Risk",
+    "snykRisk": "high",
     "url": "https://www.skills.sh/microsoft/azure-skills/azure-compliance",
     "partners": [
       {
@@ -756,20 +615,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T10:01:42.035Z"
+        "auditedAt": "2026-12-25T20:44:12.472Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-10-03T00:28:16.683Z"
+        "auditedAt": "2026-12-25T20:42:00.568Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
-        "status": "pass",
-        "riskLevel": "LOW",
-        "auditedAt": "2026-10-03T00:27:44.924812+00:00"
+        "status": "fail",
+        "riskLevel": "HIGH",
+        "auditedAt": "2026-12-25T20:43:31.255667+00:00"
       },
       {
         "provider": "ZeroLeaks",
@@ -796,20 +655,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T10:01:51.470Z"
+        "auditedAt": "2026-12-25T20:44:05.167Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-09-15T00:06:47.127Z"
+        "auditedAt": "2026-12-22T10:01:26.959Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "fail",
         "riskLevel": "CRITICAL",
-        "auditedAt": "2026-12-21T11:02:04.929116+00:00"
+        "auditedAt": "2026-12-27T20:43:16.750736+00:00"
       },
       {
         "provider": "Runlayer",
@@ -916,7 +775,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:01:43.565Z"
+        "auditedAt": "2026-12-25T20:43:59.254Z"
       },
       {
         "provider": "Socket",
@@ -929,7 +788,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "fail",
         "riskLevel": "CRITICAL",
-        "auditedAt": "2026-12-21T11:02:08.530232+00:00"
+        "auditedAt": "2026-12-25T20:43:32.133897+00:00"
       },
       {
         "provider": "ZeroLeaks",
@@ -947,8 +806,8 @@ export const audits: AuditRow[] = [
     "source": "microsoft/azure-skills",
     "gen": "Safe",
     "socket": "Pass",
-    "snyk": "Med Risk",
-    "snykRisk": "medium",
+    "snyk": "High Risk",
+    "snykRisk": "high",
     "url": "https://www.skills.sh/microsoft/azure-skills/azure-diagnostics",
     "partners": [
       {
@@ -956,7 +815,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T10:01:41.727Z"
+        "auditedAt": "2026-12-25T20:44:41.041Z"
       },
       {
         "provider": "Socket",
@@ -967,9 +826,9 @@ export const audits: AuditRow[] = [
       {
         "provider": "Snyk",
         "slug": "snyk",
-        "status": "warn",
-        "riskLevel": "MEDIUM",
-        "auditedAt": "2026-11-20T20:33:15.295822+00:00"
+        "status": "fail",
+        "riskLevel": "HIGH",
+        "auditedAt": "2026-12-25T20:43:32.610663+00:00"
       },
       {
         "provider": "ZeroLeaks",
@@ -987,8 +846,8 @@ export const audits: AuditRow[] = [
     "source": "microsoft/azure-skills",
     "gen": "Safe",
     "socket": "Pass",
-    "snyk": "Med Risk",
-    "snykRisk": "medium",
+    "snyk": "High Risk",
+    "snykRisk": "high",
     "url": "https://www.skills.sh/microsoft/azure-skills/azure-enterprise-infra-planner",
     "partners": [
       {
@@ -996,7 +855,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:01:29.783Z"
+        "auditedAt": "2026-12-25T20:44:13.056Z"
       },
       {
         "provider": "Socket",
@@ -1007,9 +866,9 @@ export const audits: AuditRow[] = [
       {
         "provider": "Snyk",
         "slug": "snyk",
-        "status": "warn",
-        "riskLevel": "MEDIUM",
-        "auditedAt": "2026-10-02T18:29:46.467589+00:00"
+        "status": "fail",
+        "riskLevel": "HIGH",
+        "auditedAt": "2026-12-25T20:43:33.072168+00:00"
       },
       {
         "provider": "ZeroLeaks",
@@ -1067,8 +926,8 @@ export const audits: AuditRow[] = [
     "source": "microsoft/azure-skills",
     "gen": "Safe",
     "socket": "Pass",
-    "snyk": "Low Risk",
-    "snykRisk": "low",
+    "snyk": "High Risk",
+    "snykRisk": "high",
     "url": "https://www.skills.sh/microsoft/azure-skills/azure-kubernetes",
     "partners": [
       {
@@ -1076,20 +935,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T10:01:33.051Z"
+        "auditedAt": "2026-12-25T20:44:27.715Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-10-28T20:26:54.465Z"
+        "auditedAt": "2026-12-22T10:01:26.959Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
-        "status": "pass",
-        "riskLevel": "LOW",
-        "auditedAt": "2026-10-28T20:25:52.298543+00:00"
+        "status": "fail",
+        "riskLevel": "HIGH",
+        "auditedAt": "2026-12-25T20:43:33.694705+00:00"
       },
       {
         "provider": "ZeroLeaks",
@@ -1116,20 +975,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:01:53.006Z"
+        "auditedAt": "2026-12-25T20:43:43.296Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T10:01:02.955Z"
+        "auditedAt": "2026-12-22T10:01:26.987Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-10-10T00:37:08.728690+00:00"
+        "auditedAt": "2026-12-25T20:43:32.567044+00:00"
       },
       {
         "provider": "Runlayer",
@@ -1154,8 +1013,8 @@ export const audits: AuditRow[] = [
     "source": "microsoft/azure-skills",
     "gen": "Safe",
     "socket": "Pass",
-    "snyk": "Low Risk",
-    "snykRisk": "low",
+    "snyk": "Med Risk",
+    "snykRisk": "medium",
     "url": "https://www.skills.sh/microsoft/azure-skills/azure-messaging",
     "partners": [
       {
@@ -1163,7 +1022,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:01:36.103Z"
+        "auditedAt": "2026-12-25T20:43:59.003Z"
       },
       {
         "provider": "Socket",
@@ -1174,9 +1033,9 @@ export const audits: AuditRow[] = [
       {
         "provider": "Snyk",
         "slug": "snyk",
-        "status": "pass",
-        "riskLevel": "LOW",
-        "auditedAt": "2026-09-15T00:05:43.859544+00:00"
+        "status": "warn",
+        "riskLevel": "MEDIUM",
+        "auditedAt": "2026-12-25T20:43:32.916428+00:00"
       },
       {
         "provider": "ZeroLeaks",
@@ -1236,20 +1095,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T10:01:26.872Z"
+        "auditedAt": "2026-12-25T20:44:36.627Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "warn",
-        "auditedAt": "2026-12-21T10:01:04.538Z"
+        "auditedAt": "2026-12-27T20:42:53.661Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "fail",
         "riskLevel": "HIGH",
-        "auditedAt": "2026-12-21T10:01:06.513848+00:00"
+        "auditedAt": "2026-12-25T20:43:34.396717+00:00"
       },
       {
         "provider": "ZeroLeaks",
@@ -1276,20 +1135,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T10:01:26.238Z"
+        "auditedAt": "2026-12-25T20:44:05.401Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "warn",
-        "auditedAt": "2026-10-14T16:55:49.391Z"
+        "auditedAt": "2026-12-22T10:01:27.033Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-21T10:01:01.680396+00:00"
+        "auditedAt": "2026-12-25T20:43:33.675198+00:00"
       },
       {
         "provider": "Runlayer",
@@ -1363,20 +1222,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T10:01:27.342Z"
+        "auditedAt": "2026-12-25T20:44:25.093Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T10:01:03.364Z"
+        "auditedAt": "2026-12-22T10:01:26.814Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "pass",
         "riskLevel": "LOW",
-        "auditedAt": "2026-12-21T10:01:01.263296+00:00"
+        "auditedAt": "2026-12-25T20:43:34.025999+00:00"
       },
       {
         "provider": "ZeroLeaks",
@@ -1403,20 +1262,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T10:01:40.044Z"
+        "auditedAt": "2026-12-25T20:44:35.697Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T10:01:04.396Z"
+        "auditedAt": "2026-12-22T10:01:26.953Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "fail",
         "riskLevel": "HIGH",
-        "auditedAt": "2026-12-21T10:01:01.861780+00:00"
+        "auditedAt": "2026-12-27T20:43:10.286406+00:00"
       },
       {
         "provider": "ZeroLeaks",
@@ -1443,20 +1302,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T10:01:17.165Z"
+        "auditedAt": "2026-12-25T20:43:54.056Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-11T20:38:42.089Z"
+        "auditedAt": "2026-12-22T10:01:26.883Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "fail",
         "riskLevel": "HIGH",
-        "auditedAt": "2026-12-21T10:01:02.629631+00:00"
+        "auditedAt": "2026-12-25T20:43:34.415243+00:00"
       },
       {
         "provider": "ZeroLeaks",
@@ -1483,7 +1342,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T10:01:37.565Z"
+        "auditedAt": "2026-12-25T20:44:15.034Z"
       },
       {
         "provider": "Socket",
@@ -1496,7 +1355,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "fail",
         "riskLevel": "CRITICAL",
-        "auditedAt": "2026-12-21T10:01:03.189197+00:00"
+        "auditedAt": "2026-12-27T20:43:10.788763+00:00"
       },
       {
         "provider": "Runlayer",
@@ -1521,8 +1380,8 @@ export const audits: AuditRow[] = [
     "source": "microsoft/azure-skills",
     "gen": "Safe",
     "socket": "Pass",
-    "snyk": "Low Risk",
-    "snykRisk": "low",
+    "snyk": "Med Risk",
+    "snykRisk": "medium",
     "url": "https://www.skills.sh/microsoft/azure-skills/azure-validate",
     "partners": [
       {
@@ -1530,7 +1389,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:02:18.566Z"
+        "auditedAt": "2026-12-25T20:44:05.646Z"
       },
       {
         "provider": "Socket",
@@ -1541,9 +1400,9 @@ export const audits: AuditRow[] = [
       {
         "provider": "Snyk",
         "slug": "snyk",
-        "status": "pass",
-        "riskLevel": "LOW",
-        "auditedAt": "2026-11-09T20:31:39.180954+00:00"
+        "status": "warn",
+        "riskLevel": "MEDIUM",
+        "auditedAt": "2026-12-27T20:43:10.370504+00:00"
       },
       {
         "provider": "ZeroLeaks",
@@ -1617,7 +1476,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:02:42.483Z"
+        "auditedAt": "2026-12-22T11:16:07.010Z"
       },
       {
         "provider": "Socket",
@@ -1664,7 +1523,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-09T14:55:06.605Z"
+        "auditedAt": "2026-12-22T03:39:34.992Z"
       },
       {
         "provider": "Socket",
@@ -1677,7 +1536,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "fail",
         "riskLevel": "CRITICAL",
-        "auditedAt": "2026-12-09T14:54:55.802918+00:00"
+        "auditedAt": "2026-12-22T03:39:08.320484+00:00"
       },
       {
         "provider": "Runlayer",
@@ -1711,20 +1570,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T12:01:42.302Z"
+        "auditedAt": "2026-12-22T12:29:11.510Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T12:00:23.091Z"
+        "auditedAt": "2026-12-22T12:01:28.944Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "pass",
         "riskLevel": "LOW",
-        "auditedAt": "2026-12-21T12:12:51.541460+00:00"
+        "auditedAt": "2026-12-22T12:26:26.516630+00:00"
       },
       {
         "provider": "Runlayer",
@@ -1758,7 +1617,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T12:01:22.796Z"
+        "auditedAt": "2026-12-22T12:05:57.176Z"
       },
       {
         "provider": "Socket",
@@ -1771,7 +1630,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-11-23T20:57:58.636771+00:00"
+        "auditedAt": "2026-12-22T12:05:08.223219+00:00"
       }
     ]
   },
@@ -1791,7 +1650,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:02:37.333Z"
+        "auditedAt": "2026-12-22T11:19:52.922Z"
       },
       {
         "provider": "Socket",
@@ -1804,7 +1663,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "pass",
         "riskLevel": "LOW",
-        "auditedAt": "2026-10-08T15:25:33.982992+00:00"
+        "auditedAt": "2026-12-22T11:14:33.041355+00:00"
       },
       {
         "provider": "ZeroLeaks",
@@ -1831,7 +1690,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T12:00:08.133Z"
+        "auditedAt": "2026-12-22T12:09:53.218Z"
       },
       {
         "provider": "Socket",
@@ -1844,7 +1703,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "pass",
         "riskLevel": "LOW",
-        "auditedAt": "2026-09-15T02:02:04.143364+00:00"
+        "auditedAt": "2026-12-22T11:14:33.487432+00:00"
       },
       {
         "provider": "ZeroLeaks",
@@ -1862,8 +1721,8 @@ export const audits: AuditRow[] = [
     "source": "juliusbrussee/caveman",
     "gen": "Safe",
     "socket": "Pass",
-    "snyk": "Med Risk",
-    "snykRisk": "medium",
+    "snyk": "High Risk",
+    "snykRisk": "high",
     "url": "https://www.skills.sh/juliusbrussee/caveman/caveman-compress",
     "partners": [
       {
@@ -1871,7 +1730,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T12:01:38.418Z"
+        "auditedAt": "2026-12-22T12:05:53.506Z"
       },
       {
         "provider": "Socket",
@@ -1882,9 +1741,9 @@ export const audits: AuditRow[] = [
       {
         "provider": "Snyk",
         "slug": "snyk",
-        "status": "warn",
-        "riskLevel": "MEDIUM",
-        "auditedAt": "2026-11-23T20:58:02.977203+00:00"
+        "status": "fail",
+        "riskLevel": "HIGH",
+        "auditedAt": "2026-12-22T12:05:08.474580+00:00"
       },
       {
         "provider": "ZeroLeaks",
@@ -1911,7 +1770,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:07:22.697Z"
+        "auditedAt": "2026-12-22T11:19:31.883Z"
       },
       {
         "provider": "Socket",
@@ -1924,7 +1783,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "pass",
         "riskLevel": "LOW",
-        "auditedAt": "2026-10-08T17:35:59.694209+00:00"
+        "auditedAt": "2026-12-22T11:14:32.900666+00:00"
       },
       {
         "provider": "ZeroLeaks",
@@ -1951,7 +1810,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T12:00:04.495Z"
+        "auditedAt": "2026-12-22T12:01:09.550Z"
       },
       {
         "provider": "Socket",
@@ -1964,7 +1823,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-09-15T02:12:00.577917+00:00"
+        "auditedAt": "2026-12-22T12:00:57.014000+00:00"
       },
       {
         "provider": "ZeroLeaks",
@@ -1991,7 +1850,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:16:04.415Z"
+        "auditedAt": "2026-12-22T11:19:58.896Z"
       },
       {
         "provider": "Socket",
@@ -2004,7 +1863,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "fail",
         "riskLevel": "CRITICAL",
-        "auditedAt": "2026-12-21T11:15:55.887097+00:00"
+        "auditedAt": "2026-12-22T11:19:26.345048+00:00"
       }
     ]
   },
@@ -2024,7 +1883,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:02:54.901Z"
+        "auditedAt": "2026-12-22T11:02:59.179Z"
       },
       {
         "provider": "Socket",
@@ -2037,7 +1896,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-21T11:03:12.503086+00:00"
+        "auditedAt": "2026-12-22T11:02:28.447199+00:00"
       }
     ]
   },
@@ -2057,7 +1916,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:01:55.280Z"
+        "auditedAt": "2026-12-22T11:02:44.602Z"
       },
       {
         "provider": "Socket",
@@ -2070,7 +1929,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "pass",
         "riskLevel": "LOW",
-        "auditedAt": "2026-10-29T20:22:26.747591+00:00"
+        "auditedAt": "2026-12-22T11:02:04.539141+00:00"
       }
     ]
   },
@@ -2123,7 +1982,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:16:21.841Z"
+        "auditedAt": "2026-12-22T11:18:02.782Z"
       },
       {
         "provider": "Socket",
@@ -2136,7 +1995,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-11T21:49:04.386439+00:00"
+        "auditedAt": "2026-12-22T11:17:08.473542+00:00"
       },
       {
         "provider": "Runlayer",
@@ -2170,20 +2029,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:16:17.933Z"
+        "auditedAt": "2026-12-22T11:17:32.421Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T11:16:12.441Z"
+        "auditedAt": "2026-12-22T11:17:09.749Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-14T22:18:10.732438+00:00"
+        "auditedAt": "2026-12-22T11:17:08.530748+00:00"
       },
       {
         "provider": "Runlayer",
@@ -2217,7 +2076,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:16:35.053Z"
+        "auditedAt": "2026-12-22T11:17:55.409Z"
       },
       {
         "provider": "Socket",
@@ -2230,7 +2089,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "pass",
         "riskLevel": "LOW",
-        "auditedAt": "2026-12-09T21:20:49.142924+00:00"
+        "auditedAt": "2026-12-22T11:17:09.343879+00:00"
       },
       {
         "provider": "Runlayer",
@@ -2539,7 +2398,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:01:16.250Z"
+        "auditedAt": "2026-12-22T11:02:42.380Z"
       },
       {
         "provider": "Socket",
@@ -2552,7 +2411,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "fail",
         "riskLevel": "HIGH",
-        "auditedAt": "2026-12-21T11:00:47.227872+00:00"
+        "auditedAt": "2026-12-22T11:02:04.417272+00:00"
       }
     ]
   },
@@ -2572,7 +2431,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:02:30.964Z"
+        "auditedAt": "2026-12-22T11:15:31.407Z"
       },
       {
         "provider": "Socket",
@@ -2666,7 +2525,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T12:48:56.493Z"
+        "auditedAt": "2026-12-22T13:31:27.540Z"
       },
       {
         "provider": "Socket",
@@ -2679,7 +2538,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "fail",
         "riskLevel": "CRITICAL",
-        "auditedAt": "2026-12-21T12:49:09.132663+00:00"
+        "auditedAt": "2026-12-22T13:38:16.096152+00:00"
       },
       {
         "provider": "Runlayer",
@@ -2704,8 +2563,8 @@ export const audits: AuditRow[] = [
     "source": "mattpocock/skills",
     "gen": "Safe",
     "socket": "Pass",
-    "snyk": "Critical Risk",
-    "snykRisk": "critical",
+    "snyk": "Low Risk",
+    "snykRisk": "low",
     "url": "https://www.skills.sh/mattpocock/skills/domain-modeling",
     "partners": [
       {
@@ -2713,20 +2572,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:02:51.579Z"
+        "auditedAt": "2026-12-23T20:41:27.978Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-05T20:34:36.686Z"
+        "auditedAt": "2026-12-24T20:40:48.418Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
-        "status": "fail",
-        "riskLevel": "CRITICAL",
-        "auditedAt": "2026-12-04T20:34:37.056979+00:00"
+        "status": "pass",
+        "riskLevel": "LOW",
+        "auditedAt": "2026-12-23T20:40:46.636146+00:00"
       }
     ]
   },
@@ -2752,7 +2611,7 @@ export const audits: AuditRow[] = [
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T12:09:21.247Z"
+        "auditedAt": "2026-12-22T12:08:41.915Z"
       },
       {
         "provider": "Snyk",
@@ -2779,7 +2638,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:01:23.940Z"
+        "auditedAt": "2026-12-27T20:48:23.555Z"
       },
       {
         "provider": "Socket",
@@ -2792,7 +2651,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-21T11:01:26.713138+00:00"
+        "auditedAt": "2026-12-27T20:47:51.976380+00:00"
       }
     ]
   },
@@ -2803,8 +2662,8 @@ export const audits: AuditRow[] = [
     "source": "microsoft/azure-skills",
     "gen": "Safe",
     "socket": "Pass",
-    "snyk": "Low Risk",
-    "snykRisk": "low",
+    "snyk": "Critical Risk",
+    "snykRisk": "critical",
     "url": "https://www.skills.sh/microsoft/azure-skills/entra-app-registration",
     "partners": [
       {
@@ -2812,7 +2671,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T10:01:34.206Z"
+        "auditedAt": "2026-12-25T20:44:18.379Z"
       },
       {
         "provider": "Socket",
@@ -2823,9 +2682,9 @@ export const audits: AuditRow[] = [
       {
         "provider": "Snyk",
         "slug": "snyk",
-        "status": "pass",
-        "riskLevel": "LOW",
-        "auditedAt": "2026-09-15T00:05:45.696927+00:00"
+        "status": "fail",
+        "riskLevel": "CRITICAL",
+        "auditedAt": "2026-12-27T20:43:10.560446+00:00"
       },
       {
         "provider": "ZeroLeaks",
@@ -2883,8 +2742,8 @@ export const audits: AuditRow[] = [
     "source": "vercel-labs/skills",
     "gen": "Safe",
     "socket": "Pass",
-    "snyk": "Med Risk",
-    "snykRisk": "medium",
+    "snyk": "Critical Risk",
+    "snykRisk": "critical",
     "url": "https://www.skills.sh/vercel-labs/skills/find-skills",
     "partners": [
       {
@@ -2892,20 +2751,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T20:26:42.752Z"
+        "auditedAt": "2026-12-22T20:26:07.906Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-16T20:25:53.476Z"
+        "auditedAt": "2026-12-23T20:26:23.778Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
-        "status": "warn",
-        "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-21T20:26:26.659823+00:00"
+        "status": "fail",
+        "riskLevel": "CRITICAL",
+        "auditedAt": "2026-12-22T20:25:47.448905+00:00"
       },
       {
         "provider": "Runlayer",
@@ -2939,7 +2798,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:02:40.607Z"
+        "auditedAt": "2026-12-22T11:15:59.626Z"
       },
       {
         "provider": "Socket",
@@ -2986,20 +2845,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T12:14:12.206Z"
+        "auditedAt": "2026-12-22T12:17:43.740Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T11:57:55.639Z"
+        "auditedAt": "2026-12-22T11:58:37.741Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "fail",
         "riskLevel": "HIGH",
-        "auditedAt": "2026-12-21T12:13:23.096540+00:00"
+        "auditedAt": "2026-12-22T12:17:25.261491+00:00"
       },
       {
         "provider": "Runlayer",
@@ -3033,20 +2892,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:57:54.463Z"
+        "auditedAt": "2026-12-22T13:01:15.368Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T11:58:05.457Z"
+        "auditedAt": "2026-12-22T11:58:37.861Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-21T11:57:16.320814+00:00"
+        "auditedAt": "2026-12-22T13:00:50.567674+00:00"
       },
       {
         "provider": "Runlayer",
@@ -3086,14 +2945,14 @@ export const audits: AuditRow[] = [
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T11:57:59.349Z"
+        "auditedAt": "2026-12-22T11:58:37.987Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "fail",
         "riskLevel": "CRITICAL",
-        "auditedAt": "2026-12-02T22:55:05.837907+00:00"
+        "auditedAt": "2026-12-22T12:20:54.557817+00:00"
       },
       {
         "provider": "Runlayer",
@@ -3127,20 +2986,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T12:20:47.997Z"
+        "auditedAt": "2026-12-22T13:01:06.816Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "warn",
-        "auditedAt": "2026-12-21T11:58:03.487Z"
+        "auditedAt": "2026-12-22T11:58:37.877Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-02T22:55:07.824159+00:00"
+        "auditedAt": "2026-12-22T13:00:50.714840+00:00"
       },
       {
         "provider": "Runlayer",
@@ -3174,7 +3033,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T12:12:53.080Z"
+        "auditedAt": "2026-12-22T13:29:46.345Z"
       },
       {
         "provider": "Socket",
@@ -3187,7 +3046,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-21T12:12:26.136207+00:00"
+        "auditedAt": "2026-12-22T13:29:29.207089+00:00"
       },
       {
         "provider": "Runlayer",
@@ -3227,7 +3086,7 @@ export const audits: AuditRow[] = [
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-19T19:47:35.119Z"
+        "auditedAt": "2026-12-22T13:27:47.833Z"
       },
       {
         "provider": "Snyk",
@@ -3268,20 +3127,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:01:50.376Z"
+        "auditedAt": "2026-12-22T11:05:12.131Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-09-15T09:04:21.210Z"
+        "auditedAt": "2026-12-22T11:01:34.770Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "pass",
         "riskLevel": "LOW",
-        "auditedAt": "2026-09-15T09:03:48.550823+00:00"
+        "auditedAt": "2026-12-22T11:05:07.038228+00:00"
       },
       {
         "provider": "Runlayer",
@@ -3435,7 +3294,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T10:01:21.607Z"
+        "auditedAt": "2026-12-22T10:08:49.184Z"
       },
       {
         "provider": "Socket",
@@ -3448,7 +3307,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "pass",
         "riskLevel": "LOW",
-        "auditedAt": "2026-09-14T18:46:31.328602+00:00"
+        "auditedAt": "2026-12-22T10:08:28.151781+00:00"
       },
       {
         "provider": "Runlayer",
@@ -3482,7 +3341,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T10:01:17.816Z"
+        "auditedAt": "2026-12-22T10:02:23.211Z"
       },
       {
         "provider": "Socket",
@@ -3495,7 +3354,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "pass",
         "riskLevel": "LOW",
-        "auditedAt": "2026-09-14T18:51:20.511073+00:00"
+        "auditedAt": "2026-12-22T10:02:07.286679+00:00"
       }
     ]
   },
@@ -3515,7 +3374,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T10:01:48.103Z"
+        "auditedAt": "2026-12-22T10:19:31.637Z"
       },
       {
         "provider": "Socket",
@@ -3528,7 +3387,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-21T10:01:07.176556+00:00"
+        "auditedAt": "2026-12-22T10:12:45.467576+00:00"
       }
     ]
   },
@@ -3588,7 +3447,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T10:01:25.285Z"
+        "auditedAt": "2026-12-22T10:08:48.874Z"
       },
       {
         "provider": "Socket",
@@ -3601,7 +3460,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "pass",
         "riskLevel": "LOW",
-        "auditedAt": "2026-12-21T10:01:07.281057+00:00"
+        "auditedAt": "2026-12-22T10:08:28.242100+00:00"
       }
     ]
   },
@@ -3668,20 +3527,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:02:07.284Z"
+        "auditedAt": "2026-12-26T20:29:38.631Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-20T20:28:33.766Z"
+        "auditedAt": "2026-12-26T20:29:39.314Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-21T11:02:13.090467+00:00"
+        "auditedAt": "2026-12-26T20:29:12.001765+00:00"
       },
       {
         "provider": "ZeroLeaks",
@@ -3699,8 +3558,8 @@ export const audits: AuditRow[] = [
     "source": "heygen-com/hyperframes",
     "gen": "Safe",
     "socket": "Pass",
-    "snyk": "Critical Risk",
-    "snykRisk": "critical",
+    "snyk": "Med Risk",
+    "snykRisk": "medium",
     "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-cli",
     "partners": [
       {
@@ -3708,20 +3567,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T20:27:49.474Z"
+        "auditedAt": "2026-12-27T20:33:48.388Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-18T20:26:41.122Z"
+        "auditedAt": "2026-12-25T20:28:07.477Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
-        "status": "fail",
-        "riskLevel": "CRITICAL",
-        "auditedAt": "2026-12-21T20:27:27.739948+00:00"
+        "status": "warn",
+        "riskLevel": "MEDIUM",
+        "auditedAt": "2026-12-27T20:33:28.759172+00:00"
       },
       {
         "provider": "ZeroLeaks",
@@ -3748,20 +3607,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T20:28:24.083Z"
+        "auditedAt": "2026-12-24T20:28:12.706Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T10:01:07.692Z"
+        "auditedAt": "2026-12-25T20:28:07.719Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-21T20:27:51.195993+00:00"
+        "auditedAt": "2026-12-24T20:27:40.462317+00:00"
       },
       {
         "provider": "ZeroLeaks",
@@ -3788,7 +3647,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T12:04:48.673Z"
+        "auditedAt": "2026-12-22T12:09:01.384Z"
       },
       {
         "provider": "Socket",
@@ -3801,7 +3660,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-21T12:04:28.577142+00:00"
+        "auditedAt": "2026-12-22T12:08:46.905181+00:00"
       }
     ]
   },
@@ -3812,8 +3671,8 @@ export const audits: AuditRow[] = [
     "source": "pbakaus/impeccable",
     "gen": "Safe",
     "socket": "Warn",
-    "snyk": "Critical Risk",
-    "snykRisk": "critical",
+    "snyk": "Med Risk",
+    "snykRisk": "medium",
     "url": "https://www.skills.sh/pbakaus/impeccable/impeccable",
     "partners": [
       {
@@ -3821,20 +3680,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T12:10:38.764Z"
+        "auditedAt": "2026-12-25T22:04:49.714Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "warn",
-        "auditedAt": "2026-12-15T21:55:26.017Z"
+        "auditedAt": "2026-12-25T22:04:42.089Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
-        "status": "fail",
-        "riskLevel": "CRITICAL",
-        "auditedAt": "2026-12-21T11:01:31.284507+00:00"
+        "status": "warn",
+        "riskLevel": "MEDIUM",
+        "auditedAt": "2026-12-25T22:04:17.964659+00:00"
       },
       {
         "provider": "ZeroLeaks",
@@ -3861,7 +3720,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T10:01:29.158Z"
+        "auditedAt": "2026-12-22T10:02:31.467Z"
       },
       {
         "provider": "Socket",
@@ -3874,7 +3733,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-21T10:01:05.296721+00:00"
+        "auditedAt": "2026-12-22T10:02:07.956144+00:00"
       }
     ]
   },
@@ -3894,7 +3753,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T10:01:33.347Z"
+        "auditedAt": "2026-12-22T10:02:42.127Z"
       },
       {
         "provider": "Socket",
@@ -3907,7 +3766,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-21T10:01:06.326092+00:00"
+        "auditedAt": "2026-12-22T10:02:07.530857+00:00"
       }
     ]
   },
@@ -3927,20 +3786,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:02:42.808Z"
+        "auditedAt": "2026-12-22T11:03:24.185Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-15T20:39:32.509Z"
+        "auditedAt": "2026-12-22T10:01:16.186Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "fail",
         "riskLevel": "CRITICAL",
-        "auditedAt": "2026-12-14T20:38:51.264839+00:00"
+        "auditedAt": "2026-12-22T11:02:04.483246+00:00"
       },
       {
         "provider": "Runlayer",
@@ -4087,13 +3946,13 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:06:52.446Z"
+        "auditedAt": "2026-12-22T11:16:16.073Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T11:06:35.941Z"
+        "auditedAt": "2026-12-22T11:07:13.770Z"
       },
       {
         "provider": "Snyk",
@@ -4127,7 +3986,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:07:03.735Z"
+        "auditedAt": "2026-12-22T11:16:08.281Z"
       },
       {
         "provider": "Socket",
@@ -4167,13 +4026,13 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:07:01.920Z"
+        "auditedAt": "2026-12-22T11:16:21.136Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T11:06:38.216Z"
+        "auditedAt": "2026-12-22T11:07:13.871Z"
       },
       {
         "provider": "Snyk",
@@ -4207,7 +4066,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:06:52.686Z"
+        "auditedAt": "2026-12-22T11:26:37.881Z"
       },
       {
         "provider": "Socket",
@@ -4247,7 +4106,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:06:54.155Z"
+        "auditedAt": "2026-12-22T11:47:43.400Z"
       },
       {
         "provider": "Socket",
@@ -4260,7 +4119,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-21T11:06:33.423549+00:00"
+        "auditedAt": "2026-12-22T11:47:09.268299+00:00"
       },
       {
         "provider": "ZeroLeaks",
@@ -4287,7 +4146,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:01:50.563Z"
+        "auditedAt": "2026-12-22T11:16:17.659Z"
       },
       {
         "provider": "Socket",
@@ -4327,7 +4186,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:07:09.630Z"
+        "auditedAt": "2026-12-22T11:47:34.055Z"
       },
       {
         "provider": "Socket",
@@ -4367,7 +4226,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:06:43.393Z"
+        "auditedAt": "2026-12-22T11:07:44.437Z"
       },
       {
         "provider": "Socket",
@@ -4380,7 +4239,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-21T11:06:42.394855+00:00"
+        "auditedAt": "2026-12-22T11:07:13.467190+00:00"
       },
       {
         "provider": "ZeroLeaks",
@@ -4407,20 +4266,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T12:10:33.275Z"
+        "auditedAt": "2026-12-23T00:47:33.711Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-09-22T04:39:21.943Z"
+        "auditedAt": "2026-12-24T00:52:05.304Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "fail",
         "riskLevel": "HIGH",
-        "auditedAt": "2026-12-21T12:10:52.288861+00:00"
+        "auditedAt": "2026-12-23T00:47:21.581981+00:00"
       },
       {
         "provider": "ZeroLeaks",
@@ -4447,20 +4306,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:07:03.083Z"
+        "auditedAt": "2026-12-22T11:07:57.071Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T11:01:57.997Z"
+        "auditedAt": "2026-12-22T11:05:58.816Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-21T11:06:38.142734+00:00"
+        "auditedAt": "2026-12-22T11:07:13.494041+00:00"
       },
       {
         "provider": "ZeroLeaks",
@@ -4487,7 +4346,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:06:55.150Z"
+        "auditedAt": "2026-12-22T11:15:55.338Z"
       },
       {
         "provider": "Socket",
@@ -4560,20 +4419,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T12:10:23.270Z"
+        "auditedAt": "2026-12-22T12:18:24.886Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T11:02:49.854Z"
+        "auditedAt": "2026-12-22T11:05:58.926Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "pass",
         "riskLevel": "LOW",
-        "auditedAt": "2026-11-13T21:48:23.022249+00:00"
+        "auditedAt": "2026-12-22T12:23:56.320265+00:00"
       }
     ]
   },
@@ -4593,13 +4452,13 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:07:25.894Z"
+        "auditedAt": "2026-12-22T11:16:01.747Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T11:02:59.870Z"
+        "auditedAt": "2026-12-22T11:05:59.009Z"
       },
       {
         "provider": "Snyk",
@@ -4633,7 +4492,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:07:00.644Z"
+        "auditedAt": "2026-12-22T11:16:09.609Z"
       },
       {
         "provider": "Socket",
@@ -4673,20 +4532,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:02:13.294Z"
+        "auditedAt": "2026-12-22T11:06:32.737Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T11:03:03.265Z"
+        "auditedAt": "2026-12-22T11:06:00.080Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "pass",
         "riskLevel": "LOW",
-        "auditedAt": "2026-12-21T11:06:43.181989+00:00"
+        "auditedAt": "2026-12-22T11:07:13.579875+00:00"
       },
       {
         "provider": "ZeroLeaks",
@@ -4713,7 +4572,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:01:48.479Z"
+        "auditedAt": "2026-12-22T11:15:52.819Z"
       },
       {
         "provider": "Socket",
@@ -4753,7 +4612,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:07:15.877Z"
+        "auditedAt": "2026-12-22T11:08:13.769Z"
       },
       {
         "provider": "Socket",
@@ -4766,7 +4625,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "pass",
         "riskLevel": "LOW",
-        "auditedAt": "2026-11-02T21:33:21.104350+00:00"
+        "auditedAt": "2026-12-22T11:07:14.569076+00:00"
       },
       {
         "provider": "ZeroLeaks",
@@ -4793,7 +4652,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:01:50.320Z"
+        "auditedAt": "2026-12-22T11:08:03.592Z"
       },
       {
         "provider": "Socket",
@@ -4806,7 +4665,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-21T11:02:14.049082+00:00"
+        "auditedAt": "2026-12-22T11:07:18.323813+00:00"
       },
       {
         "provider": "ZeroLeaks",
@@ -4906,20 +4765,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T12:10:50.941Z"
+        "auditedAt": "2026-12-22T12:18:19.527Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T11:03:05.879Z"
+        "auditedAt": "2026-12-22T11:05:59.085Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-21T12:10:58.054840+00:00"
+        "auditedAt": "2026-12-22T12:17:54.525552+00:00"
       },
       {
         "provider": "ZeroLeaks",
@@ -4946,20 +4805,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:07:09.564Z"
+        "auditedAt": "2026-12-22T11:19:42.686Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T11:02:50.313Z"
+        "auditedAt": "2026-12-22T11:05:59.084Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "fail",
         "riskLevel": "CRITICAL",
-        "auditedAt": "2026-12-21T11:06:39.775205+00:00"
+        "auditedAt": "2026-12-22T11:19:20.209284+00:00"
       },
       {
         "provider": "ZeroLeaks",
@@ -4986,7 +4845,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:06:41.358Z"
+        "auditedAt": "2026-12-22T11:19:48.657Z"
       },
       {
         "provider": "Socket",
@@ -5017,8 +4876,8 @@ export const audits: AuditRow[] = [
     "source": "larksuite/cli",
     "gen": "Safe",
     "socket": "Pass",
-    "snyk": "Low Risk",
-    "snykRisk": "low",
+    "snyk": "Med Risk",
+    "snykRisk": "medium",
     "url": "https://www.skills.sh/larksuite/cli/lark-workflow-standup-report",
     "partners": [
       {
@@ -5026,20 +4885,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:11:09.062Z"
+        "auditedAt": "2026-12-22T11:19:40.168Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-09-15T04:31:31.313Z"
+        "auditedAt": "2026-12-22T11:07:13.795Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
-        "status": "pass",
-        "riskLevel": "LOW",
-        "auditedAt": "2026-09-15T04:30:28.123293+00:00"
+        "status": "warn",
+        "riskLevel": "MEDIUM",
+        "auditedAt": "2026-12-22T11:19:20.265805+00:00"
       },
       {
         "provider": "ZeroLeaks",
@@ -5066,20 +4925,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:16:17.372Z"
+        "auditedAt": "2026-12-22T11:54:43.186Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T11:15:57.837Z"
+        "auditedAt": "2026-12-22T11:17:07.925Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "pass",
         "riskLevel": "LOW",
-        "auditedAt": "2026-12-21T11:16:04.128465+00:00"
+        "auditedAt": "2026-12-22T11:54:25.515059+00:00"
       },
       {
         "provider": "Runlayer",
@@ -5113,7 +4972,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:16:38.665Z"
+        "auditedAt": "2026-12-22T11:37:38.516Z"
       },
       {
         "provider": "Socket",
@@ -5126,7 +4985,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "pass",
         "riskLevel": "LOW",
-        "auditedAt": "2026-11-10T21:04:35.945846+00:00"
+        "auditedAt": "2026-12-22T11:37:32.210632+00:00"
       },
       {
         "provider": "Runlayer",
@@ -5151,8 +5010,8 @@ export const audits: AuditRow[] = [
     "source": "anthropics/skills",
     "gen": "Safe",
     "socket": "Pass",
-    "snyk": "Med Risk",
-    "snykRisk": "medium",
+    "snyk": "High Risk",
+    "snykRisk": "high",
     "url": "https://www.skills.sh/anthropics/skills/mcp-builder",
     "partners": [
       {
@@ -5160,7 +5019,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:58:17.643Z"
+        "auditedAt": "2026-12-22T12:26:46.819Z"
       },
       {
         "provider": "Socket",
@@ -5171,9 +5030,9 @@ export const audits: AuditRow[] = [
       {
         "provider": "Snyk",
         "slug": "snyk",
-        "status": "warn",
-        "riskLevel": "MEDIUM",
-        "auditedAt": "2026-10-28T21:11:13.048812+00:00"
+        "status": "fail",
+        "riskLevel": "HIGH",
+        "auditedAt": "2026-12-22T12:26:24.666216+00:00"
       },
       {
         "provider": "Runlayer",
@@ -5207,7 +5066,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T10:01:59.427Z"
+        "auditedAt": "2026-12-22T10:04:36.521Z"
       },
       {
         "provider": "Socket",
@@ -5220,7 +5079,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "fail",
         "riskLevel": "HIGH",
-        "auditedAt": "2026-12-18T21:37:39.968129+00:00"
+        "auditedAt": "2026-12-22T10:04:06.906885+00:00"
       },
       {
         "provider": "ZeroLeaks",
@@ -5390,8 +5249,8 @@ export const audits: AuditRow[] = [
     "source": "anthropics/skills",
     "gen": "Safe",
     "socket": "Pass",
-    "snyk": "Low Risk",
-    "snykRisk": "low",
+    "snyk": "High Risk",
+    "snykRisk": "high",
     "url": "https://www.skills.sh/anthropics/skills/pdf",
     "partners": [
       {
@@ -5399,7 +5258,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T12:00:12.300Z"
+        "auditedAt": "2026-12-22T12:01:42.218Z"
       },
       {
         "provider": "Socket",
@@ -5410,9 +5269,9 @@ export const audits: AuditRow[] = [
       {
         "provider": "Snyk",
         "slug": "snyk",
-        "status": "pass",
-        "riskLevel": "LOW",
-        "auditedAt": "2026-11-14T21:43:20.477715+00:00"
+        "status": "fail",
+        "riskLevel": "HIGH",
+        "auditedAt": "2026-12-22T12:01:17.097263+00:00"
       },
       {
         "provider": "Runlayer",
@@ -5493,20 +5352,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T12:48:43.141Z"
+        "auditedAt": "2026-12-22T13:28:05.277Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-11-16T21:36:14.314Z"
+        "auditedAt": "2026-12-22T12:01:17.395Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "fail",
         "riskLevel": "CRITICAL",
-        "auditedAt": "2026-12-21T12:49:06.964329+00:00"
+        "auditedAt": "2026-12-22T13:27:22.451961+00:00"
       },
       {
         "provider": "Runlayer",
@@ -5540,7 +5399,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T10:01:34.294Z"
+        "auditedAt": "2026-12-22T10:02:19.065Z"
       },
       {
         "provider": "Socket",
@@ -5553,7 +5412,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "pass",
         "riskLevel": "LOW",
-        "auditedAt": "2026-12-21T10:01:06.472121+00:00"
+        "auditedAt": "2026-12-22T10:02:07.833198+00:00"
       }
     ]
   },
@@ -5620,7 +5479,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:17:00.557Z"
+        "auditedAt": "2026-12-22T11:37:56.552Z"
       },
       {
         "provider": "Socket",
@@ -5633,7 +5492,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "fail",
         "riskLevel": "CRITICAL",
-        "auditedAt": "2026-12-21T11:16:43.042238+00:00"
+        "auditedAt": "2026-12-22T11:37:32.585734+00:00"
       },
       {
         "provider": "Runlayer",
@@ -5667,7 +5526,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T10:01:38.004Z"
+        "auditedAt": "2026-12-22T10:02:57.671Z"
       },
       {
         "provider": "Socket",
@@ -5680,7 +5539,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "pass",
         "riskLevel": "LOW",
-        "auditedAt": "2026-12-21T10:01:05.700726+00:00"
+        "auditedAt": "2026-12-22T10:02:07.353553+00:00"
       }
     ]
   },
@@ -5747,7 +5606,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:02:42.841Z"
+        "auditedAt": "2026-12-22T11:04:13.369Z"
       },
       {
         "provider": "Socket",
@@ -5760,7 +5619,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-21T11:03:10.088588+00:00"
+        "auditedAt": "2026-12-22T11:03:38.421694+00:00"
       },
       {
         "provider": "Runlayer",
@@ -5841,20 +5700,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T20:32:56.866Z"
+        "auditedAt": "2026-12-22T20:33:39.938Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T10:00:55.977Z"
+        "auditedAt": "2026-12-23T20:33:11.757Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "fail",
         "riskLevel": "HIGH",
-        "auditedAt": "2026-12-21T20:32:51.126118+00:00"
+        "auditedAt": "2026-12-22T20:34:01.282408+00:00"
       },
       {
         "provider": "Runlayer",
@@ -5869,53 +5728,6 @@ export const audits: AuditRow[] = [
         "status": "pass",
         "riskLevel": "NONE",
         "auditedAt": "2026-04-16T17:17:55.501Z"
-      }
-    ]
-  },
-  {
-    "id": "inference-sh/skills/remotion-render",
-    "name": "Remotion Render",
-    "slug": "skills-shell-skills-remotion-render",
-    "source": "inference-sh/skills",
-    "gen": "Safe",
-    "socket": "Warn",
-    "snyk": "Low Risk",
-    "snykRisk": "low",
-    "url": "https://www.skills.sh/inference-sh/skills/remotion-render",
-    "partners": [
-      {
-        "provider": "Gen Agent Trust Hub",
-        "slug": "agent-trust-hub",
-        "status": "pass",
-        "riskLevel": "SAFE",
-        "auditedAt": "2026-09-14T18:21:21.792Z"
-      },
-      {
-        "provider": "Socket",
-        "slug": "socket",
-        "status": "warn",
-        "auditedAt": "2026-09-14T18:20:19.754Z"
-      },
-      {
-        "provider": "Snyk",
-        "slug": "snyk",
-        "status": "pass",
-        "riskLevel": "LOW",
-        "auditedAt": "2026-09-14T18:20:18.064934+00:00"
-      },
-      {
-        "provider": "Runlayer",
-        "slug": "runlayer",
-        "status": "pass",
-        "riskLevel": "LOW",
-        "auditedAt": "2026-03-11T17:19:33.429Z"
-      },
-      {
-        "provider": "ZeroLeaks",
-        "slug": "zeroleaks",
-        "status": "pass",
-        "riskLevel": "NONE",
-        "auditedAt": "2026-04-16T12:04:38.189Z"
       }
     ]
   },
@@ -5935,7 +5747,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:02:22.413Z"
+        "auditedAt": "2026-12-22T11:16:16.394Z"
       },
       {
         "provider": "Socket",
@@ -5973,8 +5785,8 @@ export const audits: AuditRow[] = [
     "source": "mattpocock/skills",
     "gen": "Safe",
     "socket": "Pass",
-    "snyk": "Low Risk",
-    "snykRisk": "low",
+    "snyk": "Med Risk",
+    "snykRisk": "medium",
     "url": "https://www.skills.sh/mattpocock/skills/research",
     "partners": [
       {
@@ -5982,7 +5794,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:02:54.856Z"
+        "auditedAt": "2026-12-22T11:03:18.557Z"
       },
       {
         "provider": "Socket",
@@ -5993,9 +5805,9 @@ export const audits: AuditRow[] = [
       {
         "provider": "Snyk",
         "slug": "snyk",
-        "status": "pass",
-        "riskLevel": "LOW",
-        "auditedAt": "2026-10-29T20:24:48.924566+00:00"
+        "status": "warn",
+        "riskLevel": "MEDIUM",
+        "auditedAt": "2026-12-22T11:02:28.383516+00:00"
       }
     ]
   },
@@ -6015,7 +5827,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T10:01:20.594Z"
+        "auditedAt": "2026-12-22T10:02:47.253Z"
       },
       {
         "provider": "Socket",
@@ -6028,7 +5840,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-21T10:01:04.176595+00:00"
+        "auditedAt": "2026-12-22T10:02:07.468595+00:00"
       }
     ]
   },
@@ -6039,8 +5851,8 @@ export const audits: AuditRow[] = [
     "source": "prime-skills/runcomfy-agent-skills",
     "gen": "Safe",
     "socket": "Pass",
-    "snyk": "Med Risk",
-    "snykRisk": "medium",
+    "snyk": "Low Risk",
+    "snykRisk": "low",
     "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/runcomfy-cli",
     "partners": [
       {
@@ -6048,7 +5860,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T12:04:37.623Z"
+        "auditedAt": "2026-12-22T12:09:13.772Z"
       },
       {
         "provider": "Socket",
@@ -6059,9 +5871,9 @@ export const audits: AuditRow[] = [
       {
         "provider": "Snyk",
         "slug": "snyk",
-        "status": "warn",
-        "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-21T12:04:36.943245+00:00"
+        "status": "pass",
+        "riskLevel": "LOW",
+        "auditedAt": "2026-12-22T12:08:41.863343+00:00"
       }
     ]
   },
@@ -6081,20 +5893,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:16:57.662Z"
+        "auditedAt": "2026-12-22T11:46:19.264Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T11:16:11.258Z"
+        "auditedAt": "2026-12-22T11:16:55.655Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-21T11:16:59.499112+00:00"
+        "auditedAt": "2026-12-22T11:45:46.882232+00:00"
       },
       {
         "provider": "Runlayer",
@@ -6128,7 +5940,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T10:01:20.539Z"
+        "auditedAt": "2026-12-22T10:02:29.144Z"
       },
       {
         "provider": "Socket",
@@ -6141,7 +5953,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-21T10:00:49.480135+00:00"
+        "auditedAt": "2026-12-22T10:02:07.663070+00:00"
       }
     ]
   },
@@ -6161,7 +5973,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T12:00:48.625Z"
+        "auditedAt": "2026-12-22T12:03:36.162Z"
       },
       {
         "provider": "Socket",
@@ -6174,7 +5986,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-21T11:56:40.562023+00:00"
+        "auditedAt": "2026-12-22T12:02:52.382342+00:00"
       },
       {
         "provider": "Runlayer",
@@ -6208,13 +6020,13 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:02:18.303Z"
+        "auditedAt": "2026-12-22T11:15:50.235Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "warn",
-        "auditedAt": "2026-09-15T09:55:46.138Z"
+        "auditedAt": "2026-12-22T10:01:27.815Z"
       },
       {
         "provider": "Snyk",
@@ -6255,7 +6067,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-01T02:25:37.407Z"
+        "auditedAt": "2026-12-22T09:41:17.889Z"
       },
       {
         "provider": "Socket",
@@ -6268,7 +6080,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "fail",
         "riskLevel": "HIGH",
-        "auditedAt": "2026-12-01T02:12:59.422328+00:00"
+        "auditedAt": "2026-12-22T09:40:52.709335+00:00"
       },
       {
         "provider": "Runlayer",
@@ -6429,7 +6241,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:03:09.384Z"
+        "auditedAt": "2026-12-22T11:16:09.852Z"
       },
       {
         "provider": "Socket",
@@ -6476,20 +6288,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T12:52:15.821Z"
+        "auditedAt": "2026-12-22T15:29:22.584Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T12:10:21.962Z"
+        "auditedAt": "2026-12-22T12:10:34.806Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "fail",
         "riskLevel": "HIGH",
-        "auditedAt": "2026-12-21T12:51:45.646934+00:00"
+        "auditedAt": "2026-12-22T15:28:45.636531+00:00"
       },
       {
         "provider": "ZeroLeaks",
@@ -6516,20 +6328,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T12:51:59.759Z"
+        "auditedAt": "2026-12-22T13:09:18.590Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T11:58:08.666Z"
+        "auditedAt": "2026-12-22T11:58:51.906Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-21T12:51:42.504229+00:00"
+        "auditedAt": "2026-12-22T13:08:40.295714+00:00"
       },
       {
         "provider": "Runlayer",
@@ -6563,7 +6375,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:02:35.022Z"
+        "auditedAt": "2026-12-22T11:16:10.558Z"
       },
       {
         "provider": "Socket",
@@ -6610,7 +6422,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T10:01:22.148Z"
+        "auditedAt": "2026-12-22T10:02:26.624Z"
       },
       {
         "provider": "Socket",
@@ -6623,7 +6435,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "pass",
         "riskLevel": "LOW",
-        "auditedAt": "2026-12-21T10:01:05.002906+00:00"
+        "auditedAt": "2026-12-22T10:02:07.715246+00:00"
       },
       {
         "provider": "Runlayer",
@@ -6657,20 +6469,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T10:01:48.522Z"
+        "auditedAt": "2026-12-22T10:10:42.482Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T10:01:05.835Z"
+        "auditedAt": "2026-12-22T10:01:14.759Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-21T10:01:07.605954+00:00"
+        "auditedAt": "2026-12-22T10:10:09.617674+00:00"
       }
     ]
   },
@@ -6690,7 +6502,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:02:15.363Z"
+        "auditedAt": "2026-12-22T11:15:39.515Z"
       },
       {
         "provider": "Socket",
@@ -6737,20 +6549,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T10:01:31.511Z"
+        "auditedAt": "2026-12-22T10:04:07.270Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T10:01:05.957Z"
+        "auditedAt": "2026-12-22T10:01:16.042Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "pass",
         "riskLevel": "LOW",
-        "auditedAt": "2026-12-21T10:01:07.495700+00:00"
+        "auditedAt": "2026-12-22T10:03:33.268095+00:00"
       }
     ]
   },
@@ -6770,7 +6582,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T10:01:52.303Z"
+        "auditedAt": "2026-12-22T10:04:11.801Z"
       },
       {
         "provider": "Socket",
@@ -6783,7 +6595,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "pass",
         "riskLevel": "LOW",
-        "auditedAt": "2026-12-21T10:01:05.358495+00:00"
+        "auditedAt": "2026-12-22T10:02:07.893487+00:00"
       }
     ]
   },
@@ -6803,7 +6615,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:01:42.427Z"
+        "auditedAt": "2026-12-22T11:02:45.078Z"
       },
       {
         "provider": "Socket",
@@ -6816,7 +6628,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-11-29T20:33:24.257255+00:00"
+        "auditedAt": "2026-12-22T11:02:04.421726+00:00"
       }
     ]
   },
@@ -6825,78 +6637,31 @@ export const audits: AuditRow[] = [
     "name": "Triage",
     "slug": "mattpocock-skills-triage",
     "source": "mattpocock/skills",
-    "gen": "Safe",
+    "gen": "Fail",
     "socket": "Pass",
-    "snyk": "Med Risk",
-    "snykRisk": "medium",
+    "snyk": "Critical Risk",
+    "snykRisk": "critical",
     "url": "https://www.skills.sh/mattpocock/skills/triage",
     "partners": [
       {
         "provider": "Gen Agent Trust Hub",
         "slug": "agent-trust-hub",
-        "status": "pass",
-        "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T10:01:31.585Z"
+        "status": "fail",
+        "riskLevel": "HIGH",
+        "auditedAt": "2026-12-22T10:02:27.673Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T10:01:06.087Z"
+        "auditedAt": "2026-12-22T10:01:14.651Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
-        "status": "warn",
-        "riskLevel": "MEDIUM",
-        "auditedAt": "2026-09-29T18:58:16.124831+00:00"
-      }
-    ]
-  },
-  {
-    "id": "inference-sh/skills/twitter-automation",
-    "name": "Twitter Automation",
-    "slug": "skills-shell-skills-twitter-automation",
-    "source": "inference-sh/skills",
-    "gen": "Safe",
-    "socket": "Pass",
-    "snyk": "Med Risk",
-    "snykRisk": "medium",
-    "url": "https://www.skills.sh/inference-sh/skills/twitter-automation",
-    "partners": [
-      {
-        "provider": "Gen Agent Trust Hub",
-        "slug": "agent-trust-hub",
-        "status": "pass",
-        "riskLevel": "SAFE",
-        "auditedAt": "2026-11-17T14:48:54.436Z"
-      },
-      {
-        "provider": "Socket",
-        "slug": "socket",
-        "status": "pass",
-        "auditedAt": "2026-11-17T14:50:00.083Z"
-      },
-      {
-        "provider": "Snyk",
-        "slug": "snyk",
-        "status": "warn",
-        "riskLevel": "MEDIUM",
-        "auditedAt": "2026-11-17T14:48:38.089519+00:00"
-      },
-      {
-        "provider": "Runlayer",
-        "slug": "runlayer",
-        "status": "pass",
-        "riskLevel": "NONE",
-        "auditedAt": "2026-03-11T14:27:15.753Z"
-      },
-      {
-        "provider": "ZeroLeaks",
-        "slug": "zeroleaks",
-        "status": "pass",
-        "riskLevel": "NONE",
-        "auditedAt": "2026-04-16T00:37:35.472Z"
+        "status": "fail",
+        "riskLevel": "CRITICAL",
+        "auditedAt": "2026-12-22T10:12:45.419887+00:00"
       }
     ]
   },
@@ -6956,20 +6721,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T22:15:32.988Z"
+        "auditedAt": "2026-12-27T22:19:48.395Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T22:14:59.793Z"
+        "auditedAt": "2026-12-27T22:19:13.851Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "pass",
         "riskLevel": "LOW",
-        "auditedAt": "2026-12-21T22:14:30.328677+00:00"
+        "auditedAt": "2026-12-27T22:18:48.586732+00:00"
       },
       {
         "provider": "Runlayer",
@@ -7043,20 +6808,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:02:51.755Z"
+        "auditedAt": "2026-12-22T11:04:17.627Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T11:02:38.331Z"
+        "auditedAt": "2026-12-22T11:03:39.756Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "fail",
         "riskLevel": "CRITICAL",
-        "auditedAt": "2026-12-21T11:03:06.776439+00:00"
+        "auditedAt": "2026-12-22T11:03:38.362946+00:00"
       },
       {
         "provider": "Runlayer",
@@ -7090,7 +6855,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:02:55.800Z"
+        "auditedAt": "2026-12-22T11:04:20.455Z"
       },
       {
         "provider": "Socket",
@@ -7103,7 +6868,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "pass",
         "riskLevel": "LOW",
-        "auditedAt": "2026-12-21T11:02:55.083952+00:00"
+        "auditedAt": "2026-12-22T11:03:38.491589+00:00"
       },
       {
         "provider": "Runlayer",
@@ -7137,20 +6902,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T12:03:37.018Z"
+        "auditedAt": "2026-12-22T12:10:38.519Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T11:16:03.916Z"
+        "auditedAt": "2026-12-22T11:17:44.863Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "pass",
         "riskLevel": "LOW",
-        "auditedAt": "2026-12-21T12:03:25.477291+00:00"
+        "auditedAt": "2026-12-22T12:10:10.051571+00:00"
       },
       {
         "provider": "Runlayer",
@@ -7184,20 +6949,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:16:20.354Z"
+        "auditedAt": "2026-12-22T11:22:25.899Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T11:16:05.078Z"
+        "auditedAt": "2026-12-22T11:17:17.088Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "pass",
         "riskLevel": "LOW",
-        "auditedAt": "2026-12-11T20:51:43.311448+00:00"
+        "auditedAt": "2026-12-22T11:21:34.101715+00:00"
       },
       {
         "provider": "Runlayer",
@@ -7231,7 +6996,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T12:00:54.998Z"
+        "auditedAt": "2026-12-22T12:10:36.136Z"
       },
       {
         "provider": "Socket",
@@ -7244,7 +7009,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "pass",
         "riskLevel": "LOW",
-        "auditedAt": "2026-12-21T12:00:46.704807+00:00"
+        "auditedAt": "2026-12-22T12:10:09.434059+00:00"
       },
       {
         "provider": "Runlayer",
@@ -7278,7 +7043,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:02:05.898Z"
+        "auditedAt": "2026-12-22T11:15:40.495Z"
       },
       {
         "provider": "Socket",
@@ -7291,7 +7056,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "pass",
         "riskLevel": "LOW",
-        "auditedAt": "2026-09-15T13:14:32.185657+00:00"
+        "auditedAt": "2026-12-22T13:25:45.177632+00:00"
       },
       {
         "provider": "Runlayer",
@@ -7325,20 +7090,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T10:01:38.632Z"
+        "auditedAt": "2026-12-22T10:04:00.700Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T10:01:07.140Z"
+        "auditedAt": "2026-12-22T10:01:14.666Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "pass",
         "riskLevel": "LOW",
-        "auditedAt": "2026-12-21T10:01:07.428928+00:00"
+        "auditedAt": "2026-12-22T10:03:33.324166+00:00"
       }
     ]
   },
@@ -7358,7 +7123,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:07:32.162Z"
+        "auditedAt": "2026-12-22T11:09:11.465Z"
       },
       {
         "provider": "Socket",
@@ -7371,7 +7136,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-17T20:41:33.955198+00:00"
+        "auditedAt": "2026-12-22T11:02:04.360894+00:00"
       }
     ]
   },
@@ -7391,7 +7156,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:56:34.620Z"
+        "auditedAt": "2026-12-22T11:58:05.757Z"
       },
       {
         "provider": "Socket",
@@ -7404,7 +7169,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "pass",
         "riskLevel": "LOW",
-        "auditedAt": "2026-12-21T11:56:32.053493+00:00"
+        "auditedAt": "2026-12-22T11:57:21.298234+00:00"
       },
       {
         "provider": "Runlayer",
@@ -7438,7 +7203,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:10:37.832Z"
+        "auditedAt": "2026-12-22T11:20:44.616Z"
       },
       {
         "provider": "Socket",
@@ -7451,7 +7216,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-09-14T14:52:05.051485+00:00"
+        "auditedAt": "2026-12-22T11:20:13.384082+00:00"
       },
       {
         "provider": "Runlayer",
@@ -7525,7 +7290,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:56:51.380Z"
+        "auditedAt": "2026-12-22T12:05:42.625Z"
       },
       {
         "provider": "Socket",
@@ -7538,7 +7303,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "fail",
         "riskLevel": "HIGH",
-        "auditedAt": "2026-12-21T11:01:37.525853+00:00"
+        "auditedAt": "2026-12-22T11:02:04.299820+00:00"
       }
     ]
   },
@@ -7558,20 +7323,20 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T10:01:22.868Z"
+        "auditedAt": "2026-12-22T10:04:14.930Z"
       },
       {
         "provider": "Socket",
         "slug": "socket",
         "status": "pass",
-        "auditedAt": "2026-12-21T10:01:06.205Z"
+        "auditedAt": "2026-12-22T10:01:15.617Z"
       },
       {
         "provider": "Snyk",
         "slug": "snyk",
         "status": "pass",
         "riskLevel": "LOW",
-        "auditedAt": "2026-08-20T07:32:20.440388+00:00"
+        "auditedAt": "2026-12-22T10:03:33.395509+00:00"
       }
     ]
   },
@@ -7591,7 +7356,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:02:28.593Z"
+        "auditedAt": "2026-12-22T11:16:22.603Z"
       },
       {
         "provider": "Socket",
@@ -7638,7 +7403,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:02:38.327Z"
+        "auditedAt": "2026-12-22T11:04:22.801Z"
       },
       {
         "provider": "Socket",
@@ -7651,7 +7416,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "warn",
         "riskLevel": "MEDIUM",
-        "auditedAt": "2026-12-21T11:03:09.580206+00:00"
+        "auditedAt": "2026-12-22T11:03:38.613010+00:00"
       },
       {
         "provider": "Runlayer",
@@ -7685,7 +7450,7 @@ export const audits: AuditRow[] = [
         "slug": "agent-trust-hub",
         "status": "pass",
         "riskLevel": "SAFE",
-        "auditedAt": "2026-12-21T11:57:31.871Z"
+        "auditedAt": "2026-12-22T12:01:58.774Z"
       },
       {
         "provider": "Socket",
@@ -7698,7 +7463,7 @@ export const audits: AuditRow[] = [
         "slug": "snyk",
         "status": "pass",
         "riskLevel": "LOW",
-        "auditedAt": "2026-11-16T22:05:58.795376+00:00"
+        "auditedAt": "2026-12-22T12:01:17.885485+00:00"
       },
       {
         "provider": "Runlayer",

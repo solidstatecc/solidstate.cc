@@ -1,4 +1,4 @@
-// Third-party meta (stars, version, updatedAt) refreshed 2026-12-21 by scripts/refresh-third-party-meta.mjs.
+// Third-party meta (stars, version, updatedAt) refreshed 2026-12-28 by scripts/refresh-third-party-meta.mjs.
 // Solid State: Skills directory data
 //
 // Honesty rules baked in:
@@ -376,7 +376,7 @@ const listings: Skill[] = [
     tags: ["skill-authoring", "anthropic", "reference"],
     createdAt: "2026-04-26",
     updatedAt: "2026-04-20",
-    stats: { stars: 210476, fetchedAt: "2026-12-21" },
+    stats: { stars: 213067, fetchedAt: "2026-12-28" },
   },
   {
     id: "anthropic-brand-guidelines",
@@ -400,7 +400,7 @@ const listings: Skill[] = [
     tags: ["brand", "design", "anthropic"],
     createdAt: "2026-04-26",
     updatedAt: "2026-04-20",
-    stats: { stars: 210476, fetchedAt: "2026-12-21" },
+    stats: { stars: 213067, fetchedAt: "2026-12-28" },
   },
   {
     id: "anthropic-mcp-builder",
@@ -424,7 +424,7 @@ const listings: Skill[] = [
     tags: ["mcp", "tooling", "anthropic"],
     createdAt: "2026-04-26",
     updatedAt: "2026-10-28",
-    stats: { stars: 210476, fetchedAt: "2026-12-21" },
+    stats: { stars: 213067, fetchedAt: "2026-12-28" },
   },
 
   // -------- Anthropic Apache 2.0 skills (mirrorable; we index for now) --------
@@ -451,7 +451,7 @@ const listings: Skill[] = [
     tags: ["art", "generative", "p5js", "anthropic"],
     createdAt: "2026-04-27",
     updatedAt: "2026-04-20",
-    stats: { stars: 210476, fetchedAt: "2026-12-21" },
+    stats: { stars: 213067, fetchedAt: "2026-12-28" },
   },
   {
     id: "anthropic-canvas-design",
@@ -475,7 +475,7 @@ const listings: Skill[] = [
     tags: ["design", "poster", "visual", "anthropic"],
     createdAt: "2026-04-27",
     updatedAt: "2026-04-20",
-    stats: { stars: 210476, fetchedAt: "2026-12-21" },
+    stats: { stars: 213067, fetchedAt: "2026-12-28" },
   },
   {
     id: "anthropic-theme-factory",
@@ -499,7 +499,7 @@ const listings: Skill[] = [
     tags: ["theme", "design-system", "color", "typography", "anthropic"],
     createdAt: "2026-04-27",
     updatedAt: "2026-04-20",
-    stats: { stars: 210476, fetchedAt: "2026-12-21" },
+    stats: { stars: 213067, fetchedAt: "2026-12-28" },
   },
   {
     id: "anthropic-claude-api",
@@ -522,8 +522,8 @@ const listings: Skill[] = [
     featured: false,
     tags: ["claude", "api", "sdk", "anthropic"],
     createdAt: "2026-04-27",
-    updatedAt: "2026-12-04",
-    stats: { stars: 210476, fetchedAt: "2026-12-21" },
+    updatedAt: "2026-12-22",
+    stats: { stars: 213067, fetchedAt: "2026-12-28" },
   },
   {
     id: "anthropic-frontend-design",
@@ -547,7 +547,7 @@ const listings: Skill[] = [
     tags: ["frontend", "design", "ui", "anthropic"],
     createdAt: "2026-04-27",
     updatedAt: "2026-09-03",
-    stats: { stars: 210476, fetchedAt: "2026-12-21" },
+    stats: { stars: 213067, fetchedAt: "2026-12-28" },
   },
   {
     id: "anthropic-web-artifacts-builder",
@@ -571,7 +571,7 @@ const listings: Skill[] = [
     tags: ["react", "tailwind", "shadcn", "html", "anthropic"],
     createdAt: "2026-04-27",
     updatedAt: "2026-04-20",
-    stats: { stars: 210476, fetchedAt: "2026-12-21" },
+    stats: { stars: 213067, fetchedAt: "2026-12-28" },
   },
   {
     id: "anthropic-webapp-testing",
@@ -595,7 +595,7 @@ const listings: Skill[] = [
     tags: ["testing", "qa", "web", "anthropic"],
     createdAt: "2026-04-27",
     updatedAt: "2026-04-20",
-    stats: { stars: 210476, fetchedAt: "2026-12-21" },
+    stats: { stars: 213067, fetchedAt: "2026-12-28" },
   },
   {
     id: "anthropic-doc-coauthoring",
@@ -619,7 +619,7 @@ const listings: Skill[] = [
     tags: ["writing", "docs", "spec", "proposal", "anthropic"],
     createdAt: "2026-04-27",
     updatedAt: "2025-12-04",
-    stats: { stars: 210476, fetchedAt: "2026-12-21" },
+    stats: { stars: 213067, fetchedAt: "2026-12-28" },
   },
   {
     id: "anthropic-internal-comms",
@@ -643,7 +643,7 @@ const listings: Skill[] = [
     tags: ["internal", "comms", "writing", "anthropic"],
     createdAt: "2026-04-27",
     updatedAt: "2026-04-20",
-    stats: { stars: 210476, fetchedAt: "2026-12-21" },
+    stats: { stars: 213067, fetchedAt: "2026-12-28" },
   },
   {
     id: "anthropic-slack-gif-creator",
@@ -667,7 +667,7 @@ const listings: Skill[] = [
     tags: ["slack", "gif", "anthropic"],
     createdAt: "2026-04-27",
     updatedAt: "2026-04-20",
-    stats: { stars: 210476, fetchedAt: "2026-12-21" },
+    stats: { stars: 213067, fetchedAt: "2026-12-28" },
   },
 
   // -------- Anthropic source-available document skills (link only: DO NOT mirror) --------
@@ -694,7 +694,7 @@ const listings: Skill[] = [
     tags: ["docx", "word", "documents", "anthropic"],
     createdAt: "2026-04-27",
     updatedAt: "2026-11-16",
-    stats: { stars: 210476, fetchedAt: "2026-12-21" },
+    stats: { stars: 213067, fetchedAt: "2026-12-28" },
   },
   {
     id: "anthropic-pdf",
@@ -718,7 +718,7 @@ const listings: Skill[] = [
     tags: ["pdf", "forms", "documents", "anthropic"],
     createdAt: "2026-04-27",
     updatedAt: "2026-11-14",
-    stats: { stars: 210476, fetchedAt: "2026-12-21" },
+    stats: { stars: 213067, fetchedAt: "2026-12-28" },
   },
   {
     id: "anthropic-pptx",
@@ -742,7 +742,7 @@ const listings: Skill[] = [
     tags: ["pptx", "powerpoint", "decks", "anthropic"],
     createdAt: "2026-04-27",
     updatedAt: "2026-11-16",
-    stats: { stars: 210476, fetchedAt: "2026-12-21" },
+    stats: { stars: 213067, fetchedAt: "2026-12-28" },
   },
   {
     id: "anthropic-xlsx",
@@ -766,7 +766,7 @@ const listings: Skill[] = [
     tags: ["xlsx", "excel", "spreadsheets", "anthropic"],
     createdAt: "2026-04-27",
     updatedAt: "2026-11-16",
-    stats: { stars: 210476, fetchedAt: "2026-12-21" },
+    stats: { stars: 213067, fetchedAt: "2026-12-28" },
   },
 
   // -------- Partner-built skills surfaced via Anthropic's directory --------
@@ -793,7 +793,7 @@ const listings: Skill[] = [
     tags: ["notion", "partner", "productivity"],
     createdAt: "2026-04-27",
     updatedAt: "2026-12-17",
-    stats: { stars: 529, fetchedAt: "2026-12-21" },
+    stats: { stars: 534, fetchedAt: "2026-12-28" },
   },
 
   // -------- Cross-runtime curated indexes --------
@@ -819,7 +819,7 @@ const listings: Skill[] = [
     tags: ["awesome-list", "claude", "discovery"],
     createdAt: "2026-04-27",
     updatedAt: "2026-07-24",
-    stats: { stars: 82014, fetchedAt: "2026-12-21" },
+    stats: { stars: 82403, fetchedAt: "2026-12-28" },
   },
 
   // -------- MIT-licensed cookbook (the entire repo is MIT, fork-friendly) --------
@@ -845,7 +845,7 @@ const listings: Skill[] = [
     tags: ["cookbook", "agent-patterns", "agent-sdk", "managed-agents", "tool-use", "evals", "fable", "anthropic"],
     createdAt: "2026-04-27",
     updatedAt: "2026-12-15",
-    stats: { stars: 56595, fetchedAt: "2026-12-21" },
+    stats: { stars: 56933, fetchedAt: "2026-12-28" },
   },
 
   // -------- Anthropic plugin marketplaces (the major liberation layer) --------
@@ -871,7 +871,7 @@ const listings: Skill[] = [
     tags: ["marketplace", "cowork", "claude-code", "anthropic", "community"],
     createdAt: "2026-04-27",
     updatedAt: "2026-12-16",
-    stats: { stars: 5020, fetchedAt: "2026-12-21" },
+    stats: { stars: 5030, fetchedAt: "2026-12-28" },
   },
   {
     id: "anthropic-claude-plugins-official",
@@ -895,7 +895,7 @@ const listings: Skill[] = [
     tags: ["claude-code", "plugins", "lsp", "anthropic", "official"],
     createdAt: "2026-04-27",
     updatedAt: "2026-12-18",
-    stats: { stars: 50344, fetchedAt: "2026-12-21" },
+    stats: { stars: 50818, fetchedAt: "2026-12-28" },
   },
   {
     id: "anthropic-knowledge-work-plugins",
@@ -918,7 +918,7 @@ const listings: Skill[] = [
     tags: ["cowork", "knowledge-work", "role-based", "anthropic", "plugins"],
     createdAt: "2026-04-27",
     updatedAt: "2026-12-18",
-    stats: { stars: 38512, fetchedAt: "2026-12-21" },
+    stats: { stars: 38736, fetchedAt: "2026-12-28" },
   },
 
   // -------- OpenClaw (the other side of the ecosystem) --------
@@ -944,8 +944,8 @@ const listings: Skill[] = [
     featured: false,
     tags: ["openclaw", "clawhub", "registry", "live", "vector-search"],
     createdAt: "2026-04-27",
-    updatedAt: "2026-12-19",
-    stats: { stars: 9598, fetchedAt: "2026-12-21" },
+    updatedAt: "2026-12-27",
+    stats: { stars: 9606, fetchedAt: "2026-12-28" },
   },
 
   {
@@ -969,7 +969,7 @@ const listings: Skill[] = [
     tags: ["openclaw", "awesome-list", "curated"],
     createdAt: "2026-04-26",
     updatedAt: "2026-12-21",
-    stats: { stars: 54376, fetchedAt: "2026-12-21" },
+    stats: { stars: 54495, fetchedAt: "2026-12-28" },
   },
   {
     id: "sickn33-antigravity-awesome",
@@ -992,7 +992,7 @@ const listings: Skill[] = [
     tags: ["antigravity", "awesome-list", "cross-platform"],
     createdAt: "2026-04-26",
     updatedAt: "2026-12-20",
-    stats: { stars: 52881, fetchedAt: "2026-12-21" },
+    stats: { stars: 52881, fetchedAt: "2026-12-28" },
   },
   {
     id: "openclaw-clawhub",
@@ -1015,8 +1015,8 @@ const listings: Skill[] = [
     featured: false,
     tags: ["openclaw", "registry", "package-manager"],
     createdAt: "2026-04-26",
-    updatedAt: "2026-12-19",
-    stats: { stars: 9598, fetchedAt: "2026-12-21" },
+    updatedAt: "2026-12-27",
+    stats: { stars: 9606, fetchedAt: "2026-12-28" },
   },
   {
     id: "soywod-himalaya",
@@ -1038,8 +1038,8 @@ const listings: Skill[] = [
     featured: false,
     tags: ["email", "cli", "imap", "smtp"],
     createdAt: "2026-04-26",
-    updatedAt: "2026-11-28",
-    stats: { stars: 7902, fetchedAt: "2026-12-21" },
+    updatedAt: "2026-12-26",
+    stats: { stars: 7953, fetchedAt: "2026-12-28" },
   },
   // -------------------------------------------------------------------------
   // GOOGLE, github.com/google/skills (Apache 2.0). Indexed 2026-05-28.
@@ -1059,7 +1059,7 @@ const listings: Skill[] = [
     longDescription:
       "Reference for invoking Gemini models inside an agent loop, request shape, streaming, tool use, error handling. Maintained by Google as part of github.com/google/skills. Runs on Solid State alongside OpenClaw and Antigravity skills with no format conversion.",
     author: "google",
-    version: "1.0.7",
+    version: "1.0.8",
     platforms: ["generic"],
     categories: ["AI"],
     installCommand: "npx skills add google/skills --skill gemini-api",
@@ -1070,8 +1070,8 @@ const listings: Skill[] = [
     featured: false,
     tags: ["google", "gemini", "llm", "api", "agent-platform"],
     createdAt: "2026-05-28",
-    updatedAt: "2026-12-11",
-    stats: { stars: 26446, fetchedAt: "2026-12-21" },
+    updatedAt: "2026-12-21",
+    stats: { stars: 27896, fetchedAt: "2026-12-28" },
   },
   {
     id: "google-bigquery-basics",
@@ -1095,7 +1095,7 @@ const listings: Skill[] = [
     tags: ["google", "bigquery", "data", "sql", "cloud"],
     createdAt: "2026-05-28",
     updatedAt: "2026-12-10",
-    stats: { stars: 26446, fetchedAt: "2026-12-21" },
+    stats: { stars: 27896, fetchedAt: "2026-12-28" },
   },
   {
     id: "google-cloud-run-basics",
@@ -1119,7 +1119,7 @@ const listings: Skill[] = [
     tags: ["google", "cloud-run", "serverless", "deploy", "containers"],
     createdAt: "2026-05-28",
     updatedAt: "2026-12-16",
-    stats: { stars: 26446, fetchedAt: "2026-12-21" },
+    stats: { stars: 27896, fetchedAt: "2026-12-28" },
   },
   {
     id: "google-firebase-basics",
@@ -1143,7 +1143,7 @@ const listings: Skill[] = [
     tags: ["google", "firebase", "auth", "firestore", "app-dev"],
     createdAt: "2026-05-28",
     updatedAt: "2026-12-03",
-    stats: { stars: 26446, fetchedAt: "2026-12-21" },
+    stats: { stars: 27896, fetchedAt: "2026-12-28" },
   },
   {
     id: "google-waf-cost-optimization",
@@ -1167,7 +1167,7 @@ const listings: Skill[] = [
     tags: ["google", "finops", "cost", "waf", "audit"],
     createdAt: "2026-05-28",
     updatedAt: "2026-12-10",
-    stats: { stars: 26446, fetchedAt: "2026-12-21" },
+    stats: { stars: 27896, fetchedAt: "2026-12-28" },
   },
 ]
 
