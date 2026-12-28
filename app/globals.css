@@ -21,10 +21,8 @@ html[data-theme="dark"] {
   --border: #222222;
   --border-2: #333333;
   --border-3: #444444;
-  --border-active: var(--fg);
 
   /* text ramp, faint → bright */
-  --ink-1: #555555; /* decorative only, fails AA for body text */
   --ink-2: #666666;
   --ink-3: #777777;
   --ink-4: #888888;
@@ -52,7 +50,6 @@ html[data-theme="light"] {
   --border-2: #cecece;
   --border-3: #bdbdbd;
 
-  --ink-1: #a6a6a6;
   --ink-2: #949494;
   --ink-3: #828282;
   --ink-4: #6f6f6f; /* 5.1:1 on #fff */
