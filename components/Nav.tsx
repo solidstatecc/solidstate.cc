@@ -89,7 +89,6 @@ export function Nav() {
       </Link>
 
       <nav aria-label="Primary" style={{ display: "flex", alignItems: "center" }}>
-        {/* Desktop link row (hidden ≤768px via .ss-nav-desktop) */}
         <div className="ss-nav-desktop">
           {LINKS.map((l) => (
             <Link key={l.href} href={l.href} style={linkStyle}>
@@ -102,7 +101,6 @@ export function Nav() {
           <ThemeToggle />
         </div>
 
-        {/* Mobile: toggle sits beside the disclosure menu (shown ≤768px) */}
         <details className="ss-nav-mobile" ref={menuRef}>
           <summary aria-label="Open menu">Menu</summary>
           <div className="ss-nav-menu">

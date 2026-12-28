@@ -78,7 +78,6 @@ export default function FableReadyPage() {
     <div style={{ backgroundColor: "var(--bg)", minHeight: "100vh", color: "var(--fg)" }}>
       <JsonLd data={fableReadyProduct} />
       <div style={{ maxWidth: "880px", margin: "0 auto", padding: "96px 24px 64px" }}>
-        {/* Hero */}
         <div style={kicker}>Solid State Original · Write-mode audit</div>
         <h1
           style={{
@@ -101,7 +100,6 @@ export default function FableReadyPage() {
           repo, patches what you approve, and stamps a dated verdict.
         </p>
 
-        {/* The artifact, before the explanation */}
         <pre
           style={{
             fontFamily: mono,
@@ -134,7 +132,6 @@ VERDICT: FABLE-READY (2026-06-12) → FABLE-READY.md`}
         </div>
       </div>
 
-      {/* The five families */}
       <div style={{ borderTop: "1px solid var(--border)" }}>
         <div style={{ maxWidth: "880px", margin: "0 auto", padding: "64px 24px" }}>
           <div style={kicker}>01. What breaks</div>
@@ -177,7 +174,6 @@ VERDICT: FABLE-READY (2026-06-12) → FABLE-READY.md`}
         </div>
       </div>
 
-      {/* How it runs */}
       <div style={{ borderTop: "1px solid var(--border)" }}>
         <div style={{ maxWidth: "880px", margin: "0 auto", padding: "64px 24px" }}>
           <div style={kicker}>02. How it runs</div>
@@ -196,7 +192,6 @@ VERDICT: FABLE-READY (2026-06-12) → FABLE-READY.md`}
         </div>
       </div>
 
-      {/* Not for */}
       <div style={{ borderTop: "1px solid var(--border)" }}>
         <div style={{ maxWidth: "880px", margin: "0 auto", padding: "64px 24px" }}>
           <div style={kicker}>03. Not for everyone</div>
@@ -211,7 +206,6 @@ VERDICT: FABLE-READY (2026-06-12) → FABLE-READY.md`}
         </div>
       </div>
 
-      {/* Provenance + price */}
       <div style={{ borderTop: "1px solid var(--border)" }}>
         <div style={{ maxWidth: "880px", margin: "0 auto", padding: "64px 24px 96px" }}>
           <div style={kicker}>04. Provenance</div>

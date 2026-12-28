@@ -76,8 +76,7 @@ export const STRIPE_PRICES: Record<SkuId, {
     description: "forest + audit + oracle. One run. One dollar.",
   },
   "ship-kit": {
-    // Live price created 2026-06-10 (prod_UftoYcHRsKecSU). Env overrides; literal
-    // fallback so the download route verifies even before Vercel env is set.
+    // Env overrides; literal fallback so the download route can verify the price.
     priceId: process.env.STRIPE_PRICE_SHIP_KIT ?? "price_1TgY0iGoBHY0B6fVc6HZJyw2",
     name: "Solid State Ship Kit",
     amountUsd: 99,
@@ -85,9 +84,7 @@ export const STRIPE_PRICES: Record<SkuId, {
     description: "A system, not a pile of skills. Six skills + orchestrator + project memory.",
   },
   "fable-ready": {
-    // Live price created 2026-06-10 (prod_UgGQkSbzcIXR2t, tax txcd_10202003).
-    // Env overrides; literal fallback so the download route verifies even
-    // before Vercel env is set (same pattern as ship-kit).
+    // Env overrides; literal fallback so the download route can verify the price.
     priceId: process.env.STRIPE_PRICE_FABLE_READY ?? "price_1TgttqGoBHY0B6fVjhdkvCsH",
     name: "Solid State fable-ready",
     amountUsd: 49,
@@ -95,10 +92,8 @@ export const STRIPE_PRICES: Record<SkuId, {
     description: "Your setup, ready for Fable 5. The patch, not the reading list.",
   },
   "ai-seo-kit": {
-    // Live price created 2026-06-12 (prod_Ugs7t7F3iCobZ5, tax txcd_10202003).
     // tax_behavior: exclusive: AU GST adds on top, same as other paid SKUs.
-    // Env overrides; literal fallback so the download route verifies even
-    // before Vercel env is set (same pattern as ship-kit and fable-ready).
+    // Env overrides; literal fallback so the download route can verify the price.
     priceId: process.env.STRIPE_PRICE_AI_SEO_KIT ?? "price_1ThUN5GoBHY0B6fVmgqyfzKD",
     name: "Solid State AI SEO Kit",
     amountUsd: 149,
@@ -111,7 +106,7 @@ export const STRIPE_PRICES: Record<SkuId, {
 export const SHIP_KIT_PAYMENT_LINK = "https://buy.stripe.com/aFa6oH4UI7gJgkC2Vu9fW00"
 
 /** Hosted payment link for fable-ready (live, redirects to /fable-ready/thanks,
- *  invoice PDF on). plink_1Tgtv6GoBHY0B6fVJgQlCLUW, created 2026-06-10. */
+ *  invoice PDF on). */
 export const FABLE_READY_PAYMENT_LINK = "https://buy.stripe.com/fZudR91Iw6cF7O61Rq9fW01"
 
 /** Hosted payment link for ai-seo-kit. Empty until a Dashboard payment link

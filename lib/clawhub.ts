@@ -1,10 +1,9 @@
-// Solid State: ClawHub indexed listings (LIVE), generated 2026-05-29 by drafts/clawhub-candidates/generate.py
+// Solid State: ClawHub indexed listings.
 // Third-party skills indexed from ClawHub for discovery. We do NOT mirror code.
 //   provenance "indexed" = ClawHub-listed + ClawHub-scanned, NOT Solid-State-audited.
 //   license = ClawHub publisher-declared (not LICENSE-file-verified); null -> "unknown".
 //   stats.installs = ClawHub's own installs figure. Label the source. Do not treat it as a Solid State measured install count.
-// Held entries (gamed download counts / ToS or capability concerns) are intentionally excluded;
-// see drafts/clawhub-candidates for the full top-50 review.
+// Held entries (gamed download counts / ToS or capability concerns) are intentionally excluded.
 
 import { Skill } from "./types"
 

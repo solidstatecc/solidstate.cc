@@ -5,8 +5,8 @@
 // else, keeps the shapes consistent and greppable.
 //
 // Why this exists: AI engines (ChatGPT, Perplexity, Claude) and Google both
-// read JSON-LD to understand entities. We had none. Low-DR sites win AI
-// citations on structure, not authority.
+// read JSON-LD to understand entities. Low-DR sites win AI citations on
+// structure, not authority.
 
 import type { Skill } from "./types"
 import { LICENSE_LABEL } from "./types"

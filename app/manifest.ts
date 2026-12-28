@@ -1,7 +1,5 @@
 import type { MetadataRoute } from "next";
 
-// Place at: app/manifest.ts
-// Auto-emits <link rel="manifest" href="/manifest.webmanifest"> and fixes the 404.
 // Requires /icon-192.png and /icon-512.png in public/.
 export default function manifest(): MetadataRoute.Manifest {
   return {

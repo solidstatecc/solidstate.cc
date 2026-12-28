@@ -87,7 +87,6 @@ export default function ShipKitPage() {
     <div style={{ backgroundColor: "var(--bg)", minHeight: "100vh", color: "var(--fg)" }}>
       <JsonLd data={shipKitProduct} />
       <div style={{ maxWidth: "880px", margin: "0 auto", padding: "96px 24px 64px" }}>
-        {/* Hero */}
         <div style={kicker}>Solid State Original · System</div>
         <h1
           style={{
@@ -110,7 +109,6 @@ export default function ShipKitPage() {
           what&apos;s blocking it.
         </p>
 
-        {/* The artifact, before the explanation */}
         <pre
           style={{
             fontFamily: mono,
@@ -141,7 +139,6 @@ Gap: artifact exists, never audited.
         </div>
       </div>
 
-      {/* What's inside */}
       <div style={{ borderTop: "1px solid var(--border)" }}>
         <div style={{ maxWidth: "880px", margin: "0 auto", padding: "64px 24px" }}>
           <div style={kicker}>01. What&apos;s inside</div>
@@ -180,7 +177,6 @@ Gap: artifact exists, never audited.
         </div>
       </div>
 
-      {/* Chains */}
       <div style={{ borderTop: "1px solid var(--border)" }}>
         <div style={{ maxWidth: "880px", margin: "0 auto", padding: "64px 24px" }}>
           <div style={kicker}>02. Chains</div>
@@ -212,7 +208,6 @@ Gap: artifact exists, never audited.
         </div>
       </div>
 
-      {/* First session */}
       <div style={{ borderTop: "1px solid var(--border)" }}>
         <div style={{ maxWidth: "880px", margin: "0 auto", padding: "64px 24px" }}>
           <div style={kicker}>03. First session</div>
@@ -230,7 +225,6 @@ Gap: artifact exists, never audited.
         </div>
       </div>
 
-      {/* Not for */}
       <div style={{ borderTop: "1px solid var(--border)" }}>
         <div style={{ maxWidth: "880px", margin: "0 auto", padding: "64px 24px" }}>
           <div style={kicker}>04. Not for everyone</div>
@@ -245,7 +239,6 @@ Gap: artifact exists, never audited.
         </div>
       </div>
 
-      {/* Provenance + price */}
       <div style={{ borderTop: "1px solid var(--border)" }}>
         <div style={{ maxWidth: "880px", margin: "0 auto", padding: "64px 24px 96px" }}>
           <div style={kicker}>05. Provenance</div>

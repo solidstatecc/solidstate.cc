@@ -17,7 +17,7 @@
 //                                      600 ("Installs" sidebar, K/M rounded)
 //
 // Usage:  node scripts/refresh-skillssh-stats.mjs [--dry]
-// The script never pushes: Thor commits.
+// Runs weekly in GitHub Actions (.github/workflows/refresh-feeds.yml).
 
 import { readFileSync, writeFileSync } from "node:fs"
 

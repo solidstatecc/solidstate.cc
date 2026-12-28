@@ -30,7 +30,6 @@ export default function ModelsPage() {
           ["Models"],
         ])}
       />
-      {/* Header */}
       <section
         style={{
           maxWidth: "1200px",
@@ -71,7 +70,6 @@ export default function ModelsPage() {
         </p>
       </section>
 
-      {/* Browser */}
       <section style={{ maxWidth: "1200px", margin: "0 auto", padding: "40px 32px 96px" }}>
         <ModelsBrowser initial={initial} />
       </section>

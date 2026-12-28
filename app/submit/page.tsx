@@ -19,7 +19,6 @@ export default function SubmitPage() {
           ["Submit a skill"],
         ])}
       />
-      {/* Header */}
       <div
         style={{
           borderBottom: "1px solid var(--bg)",
@@ -46,7 +45,6 @@ export default function SubmitPage() {
         </div>
       </div>
 
-      {/* Process */}
       <div
         style={{
           borderBottom: "1px solid var(--bg)",
@@ -112,12 +110,10 @@ export default function SubmitPage() {
         </div>
       </div>
 
-      {/* Form */}
       <div style={{ maxWidth: "720px", margin: "0 auto", padding: "40px 24px" }}>
         <SubmitForm />
       </div>
 
-      {/* Badge */}
       <div style={{ borderTop: "1px solid var(--border)" }}>
         <div style={{ maxWidth: "720px", margin: "0 auto", padding: "40px 24px 64px" }}>
           <h2

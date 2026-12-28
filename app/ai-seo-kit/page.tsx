@@ -127,7 +127,6 @@ export default function AiSeoKitPage() {
     <div style={{ backgroundColor: "var(--bg)", minHeight: "100vh", color: "var(--fg)" }}>
       <JsonLd data={aiSeoKitProduct} />
       <div style={{ maxWidth: "880px", margin: "0 auto", padding: "96px 24px 64px" }}>
-        {/* Hero */}
         <div style={kicker}>Solid State Original · AI search visibility</div>
         <h1
           style={{
@@ -151,7 +150,6 @@ export default function AiSeoKitPage() {
           and stamps a dated verdict. Audit, patch, verify. Every output re-checkable with one command.
         </p>
 
-        {/* Artifact before explanation */}
         <pre
           style={{
             fontFamily: mono,
@@ -194,7 +192,6 @@ Saved → visibility-verdict-2026-06-11.md`}
         </div>
       </div>
 
-      {/* The nine skills */}
       <div style={{ borderTop: "1px solid var(--border)" }}>
         <div style={{ maxWidth: "880px", margin: "0 auto", padding: "64px 24px" }}>
           <div style={kicker}>01. What you get</div>
@@ -229,7 +226,6 @@ Saved → visibility-verdict-2026-06-11.md`}
         </div>
       </div>
 
-      {/* The proof run */}
       <div style={{ borderTop: "1px solid var(--border)" }}>
         <div style={{ maxWidth: "880px", margin: "0 auto", padding: "64px 24px" }}>
           <div style={kicker}>02. The proof run</div>
@@ -280,7 +276,6 @@ Saved → visibility-verdict-2026-06-11.md`}
         </div>
       </div>
 
-      {/* The four layers */}
       <div style={{ borderTop: "1px solid var(--border)" }}>
         <div style={{ maxWidth: "880px", margin: "0 auto", padding: "64px 24px" }}>
           <div style={kicker}>03. The framework</div>
@@ -299,7 +294,6 @@ Saved → visibility-verdict-2026-06-11.md`}
         </div>
       </div>
 
-      {/* Not for */}
       <div style={{ borderTop: "1px solid var(--border)" }}>
         <div style={{ maxWidth: "880px", margin: "0 auto", padding: "64px 24px" }}>
           <div style={kicker}>04. Not for everyone</div>
@@ -314,7 +308,6 @@ Saved → visibility-verdict-2026-06-11.md`}
         </div>
       </div>
 
-      {/* Price block */}
       <div style={{ borderTop: "1px solid var(--border)" }}>
         <div style={{ maxWidth: "880px", margin: "0 auto", padding: "64px 24px 96px" }}>
           <div style={kicker}>05. Get it</div>

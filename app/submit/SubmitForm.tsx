@@ -181,7 +181,6 @@ export function SubmitForm() {
 
   return (
     <form onSubmit={handleSubmit}>
-      {/* Basic info */}
       <div
         style={{
           fontFamily: "var(--font-jetbrains-mono), monospace",
@@ -277,7 +276,6 @@ export function SubmitForm() {
         <div id="long_description_hint" style={hintStyle}>Markdown supported. Be specific about what the skill does.</div>
       </div>
 
-      {/* Technical */}
       <div
         style={{
           fontFamily: "var(--font-jetbrains-mono), monospace",
@@ -399,7 +397,6 @@ export function SubmitForm() {
         </div>
       </div>
 
-      {/* Pricing */}
       <div
         style={{
           fontFamily: "var(--font-jetbrains-mono), monospace",
@@ -450,7 +447,6 @@ export function SubmitForm() {
         </div>
       </div>
 
-      {/* Tags */}
       <div style={fieldStyle}>
         <label htmlFor="tags" style={labelStyle}>Tags</label>
         <input
@@ -466,7 +462,6 @@ export function SubmitForm() {
         <div id="tags_hint" style={hintStyle}>Comma-separated. Helps with discoverability.</div>
       </div>
 
-      {/* Error */}
       {errorMsg && (
         <div
           role="alert"
@@ -492,7 +487,6 @@ export function SubmitForm() {
         </div>
       )}
 
-      {/* Submit */}
       <div
         style={{
           paddingTop: "24px",

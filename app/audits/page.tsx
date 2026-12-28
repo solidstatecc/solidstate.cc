@@ -37,7 +37,6 @@ export default function AuditsPage() {
           ["Security audits"],
         ])}
       />
-      {/* Header */}
       <section
         style={{
           maxWidth: "1100px",
@@ -84,7 +83,6 @@ export default function AuditsPage() {
         </p>
       </section>
 
-      {/* Table */}
       <section style={{ maxWidth: "1100px", margin: "0 auto", padding: "32px 24px 96px" }}>
         <div className="ss-table-scroll">
         <div className="ss-audit-table" style={{ border: "1px solid var(--border)", minWidth: "560px" }}>

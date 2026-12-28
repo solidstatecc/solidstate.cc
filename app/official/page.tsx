@@ -36,7 +36,6 @@ export default function OfficialPage() {
           ["Official makers"],
         ])}
       />
-      {/* Header */}
       <section
         style={{
           maxWidth: "1200px",
@@ -83,7 +82,6 @@ export default function OfficialPage() {
         </p>
       </section>
 
-      {/* Maker grid */}
       <section style={{ maxWidth: "1200px", margin: "0 auto", padding: "32px 24px 96px" }}>
         <div
           style={{
