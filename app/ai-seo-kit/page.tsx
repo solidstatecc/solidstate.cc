@@ -3,27 +3,17 @@ import Link from "next/link"
 import { BuyButton } from "./BuyButton"
 import { JsonLd } from "@/components/JsonLd"
 import { productJsonLd } from "@/lib/seo"
+import { pageMeta } from "@/lib/pageMeta"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "AI SEO Kit: AEO & GEO for AI engine visibility",
   description:
     "Answer and generative engine optimization (AEO / GEO) for any site. Nine agent skills make you legible to AI engines: audit, patch, verify. Dated verdicts, zero API keys. $149 once.",
-  alternates: { canonical: "/ai-seo-kit" },
-  openGraph: {
-    title: "Solid State AI SEO Kit",
-    description:
-      "Audit your AI search visibility, patch the gaps, verify the fix. Nine skills, one proof run, dated verdicts. $149 once.",
-    url: "https://solidstate.cc/ai-seo-kit",
-    images: ["/opengraph-image.png"],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Solid State AI SEO Kit",
-    description:
-      "Audit your AI search visibility, patch the gaps, verify the fix. Nine skills, one proof run, dated verdicts. $149 once.",
-    images: ["/opengraph-image.png"],
-  },
-}
+  path: "/ai-seo-kit",
+  ogTitle: "Solid State AI SEO Kit",
+  ogDescription:
+    "Audit your AI search visibility, patch the gaps, verify the fix. Nine skills, one proof run, dated verdicts. $149 once.",
+})
 
 const aiSeoKitProduct = productJsonLd({
   name: "Solid State AI SEO Kit",

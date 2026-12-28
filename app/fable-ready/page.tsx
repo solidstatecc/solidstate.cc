@@ -3,27 +3,17 @@ import Link from "next/link"
 import { BuyButton } from "./BuyButton"
 import { JsonLd } from "@/components/JsonLd"
 import { productJsonLd } from "@/lib/seo"
+import { pageMeta } from "@/lib/pageMeta"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "fable-ready: your setup, ready for Fable 5",
   description:
     "Write-mode readiness audit for Claude Fable 5. Five documented breakage families, scanned and patched in your repo, ending in a dated FABLE-READY verdict. $49 once.",
-  alternates: { canonical: "/fable-ready" },
-  openGraph: {
-    title: "Solid State fable-ready",
-    description:
-      "Fable 5 changed the rules underneath your setup. The patch, not the reading list. $49 once.",
-    url: "https://solidstate.cc/fable-ready",
-    images: ["/opengraph-image.png"],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Solid State fable-ready",
-    description:
-      "Fable 5 changed the rules underneath your setup. The patch, not the reading list. $49 once.",
-    images: ["/opengraph-image.png"],
-  },
-}
+  path: "/fable-ready",
+  ogTitle: "Solid State fable-ready",
+  ogDescription:
+    "Fable 5 changed the rules underneath your setup. The patch, not the reading list. $49 once.",
+})
 
 const fableReadyProduct = productJsonLd({
   name: "Solid State fable-ready",

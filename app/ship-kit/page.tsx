@@ -3,27 +3,17 @@ import Link from "next/link"
 import { BuyButton } from "./BuyButton"
 import { JsonLd } from "@/components/JsonLd"
 import { productJsonLd } from "@/lib/seo"
+import { pageMeta } from "@/lib/pageMeta"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "Ship Kit: a system, not a pile of skills",
   description:
     "Six skills, one orchestrator, one shared project memory. Your agent learns what you're shipping and routes you to done. $99 once, updates through v1.x.",
-  alternates: { canonical: "/ship-kit" },
-  openGraph: {
-    title: "Solid State Ship Kit",
-    description:
-      "Turn an agent into a product team that ships. Orchestrator + project memory + six skills. $99 once.",
-    url: "https://solidstate.cc/ship-kit",
-    images: ["/opengraph-image.png"],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Solid State Ship Kit",
-    description:
-      "Turn an agent into a product team that ships. Orchestrator + project memory + six skills. $99 once.",
-    images: ["/opengraph-image.png"],
-  },
-}
+  path: "/ship-kit",
+  ogTitle: "Solid State Ship Kit",
+  ogDescription:
+    "Turn an agent into a product team that ships. Orchestrator + project memory + six skills. $99 once.",
+})
 
 const shipKitProduct = productJsonLd({
   name: "Solid State Ship Kit",

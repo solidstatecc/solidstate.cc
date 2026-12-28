@@ -1,26 +1,16 @@
 import type { Metadata } from "next"
 import Link from "next/link"
+import { pageMeta } from "@/lib/pageMeta"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "AI Visibility Scorecard: where five engines cite us",
   description:
     "We ran our own AI SEO Kit on Solid State. The verdict, dated and unedited: 0 of 20 discovery citations across ChatGPT, Perplexity, Google AI Overviews, Claude, and Copilot. No fake numbers.",
-  alternates: { canonical: "/ai-visibility" },
-  openGraph: {
-    title: "Solid State: AI Visibility Scorecard",
-    description:
-      "We ran our own kit on ourselves. 0 of 20 discovery citations across five AI engines, dated and unedited. The honest proof.",
-    url: "https://solidstate.cc/ai-visibility",
-    images: ["/opengraph-image.png"],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Solid State: AI Visibility Scorecard",
-    description:
-      "We ran our own kit on ourselves. 0 of 20 discovery citations across five AI engines, dated and unedited. The honest proof.",
-    images: ["/opengraph-image.png"],
-  },
-}
+  path: "/ai-visibility",
+  ogTitle: "Solid State: AI Visibility Scorecard",
+  ogDescription:
+    "We ran our own kit on ourselves. 0 of 20 discovery citations across five AI engines, dated and unedited. The honest proof.",
+})
 
 const mono = "var(--font-jetbrains-mono), monospace"
 const kicker: React.CSSProperties = { fontFamily: mono, fontSize: "12px", color: "var(--ink-4)", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "16px" }
