@@ -4,7 +4,6 @@
  * Env vars (set in Vercel project settings, NEVER commit):
  *   STRIPE_SECRET_KEY           , sk_live_... or sk_test_...
  *   STRIPE_WEBHOOK_SECRET       , whsec_... (from the webhook endpoint)
- *   NEXT_PUBLIC_STRIPE_PUB_KEY  , pk_live_... or pk_test_... (safe in client)
  *
  * Product catalog is defined here, not in Stripe. Stripe holds price IDs;
  * this file maps them to our SKUs. Add new SKUs by:
@@ -32,12 +31,8 @@ export const stripe = secretKey
 /**
  * Solid State product catalog.
  * Each entry maps an internal SKU to a Stripe price ID + metadata.
- * Test prices in dev (use STRIPE_PRICES_TEST), live prices in prod.
  */
 export type SkuId =
-  | "operator-pack"      // $200 prepaid, 10,000 oracle calls
-  | "front-door-pdf"     // $29 PDF
-  | "founder-briefing"   // x402 bundle, one-time fallback purchase
   | "ship-kit"           // $99 one-time, Ship Kit system (zip delivery)
   | "fable-ready"        // $49 one-time, Fable 5 readiness audit (zip delivery)
   | "ai-seo-kit"         // $149 one-time, AI SEO Kit, nine skills (zip delivery)
@@ -54,27 +49,6 @@ export const STRIPE_PRICES: Record<SkuId, {
   /** Short pitch, shown on checkout success */
   description: string
 }> = {
-  "operator-pack": {
-    priceId: process.env.STRIPE_PRICE_OPERATOR_PACK,
-    name: "Operator Pack",
-    amountUsd: 200,
-    mode: "payment",
-    description: "10,000 oracle calls. No subscription. No token.",
-  },
-  "front-door-pdf": {
-    priceId: process.env.STRIPE_PRICE_FRONT_DOOR_PDF,
-    name: "Run an Agent Without Buying a Course",
-    amountUsd: 29,
-    mode: "payment",
-    description: "20 pages. The Solid State way to ship one agent on Base.",
-  },
-  "founder-briefing": {
-    priceId: process.env.STRIPE_PRICE_FOUNDER_BRIEFING,
-    name: "Founder Briefing",
-    amountUsd: 1,
-    mode: "payment",
-    description: "forest + audit + oracle. One run. One dollar.",
-  },
   "ship-kit": {
     // Live price created 2026-06-10 (prod_UftoYcHRsKecSU). Env overrides; literal
     // fallback so the download route verifies even before Vercel env is set.

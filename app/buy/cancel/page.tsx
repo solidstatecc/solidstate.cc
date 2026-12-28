@@ -32,7 +32,7 @@ export default function CancelPage() {
           Cart cleared. Try again whenever.
         </p>
         <Link
-          href="/buy"
+          href="/ship-kit"
           style={{
             display: "inline-block",
             padding: "12px 20px",
