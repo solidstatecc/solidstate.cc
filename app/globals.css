@@ -351,6 +351,8 @@ textarea:focus-visible {
 /* Home cards and rows: CSS hover so the page can stay a Server Component. */
 .ss-home-card:hover { background-color: var(--bg-2) !important; }
 .ss-home-row:hover { background-color: var(--bg-2); }
+.ss-skill-card:hover { border-color: var(--fg) !important; }
+a.ss-lb-row:hover { background-color: var(--bg-2); }
 
 /* Leaderboard (Board view): fit the phone instead of scrolling sideways.
    Tighten rank/gaps and collapse the "Trending" pill to just its ↑ glyph. */

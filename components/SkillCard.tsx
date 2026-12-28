@@ -1,4 +1,3 @@
-"use client"
 import Link from "next/link"
 import type { Skill } from "@/lib/types"
 import { priceDisplay, isUnpriced } from "@/lib/x402"
@@ -10,16 +9,13 @@ export function SkillCard({ skill }: { skill: Skill }) {
   const unpriced = isUnpriced(skill)
 
   return (
-    <Link href={`/skills/${skill.slug}`} style={{
+    <Link href={`/skills/${skill.slug}`} className="ss-skill-card" style={{
       display: "block",
       padding: "28px",
       border: "1px solid var(--border)",
       textDecoration: "none",
       transition: "border-color 0.1s",
-    }}
-    onMouseEnter={e => (e.currentTarget.style.borderColor = "var(--fg)")}
-    onMouseLeave={e => (e.currentTarget.style.borderColor = "var(--border)")}
-    >
+    }}>
       <div style={{
         display: "flex",
         justifyContent: "space-between",
@@ -27,7 +23,7 @@ export function SkillCard({ skill }: { skill: Skill }) {
         marginBottom: "10px",
       }}>
         <span style={{
-          fontFamily: "monospace",
+          fontFamily: "var(--font-jetbrains-mono), monospace",
           fontSize: "13px",
           fontWeight: 700,
           letterSpacing: "-0.01em",
@@ -35,7 +31,7 @@ export function SkillCard({ skill }: { skill: Skill }) {
           {skill.name}
         </span>
         <span style={{
-          fontFamily: "monospace",
+          fontFamily: "var(--font-jetbrains-mono), monospace",
           fontSize: "12px",
           color: isFree ? "var(--fg)" : unpriced ? "var(--muted-dim)" : "var(--muted)",
           letterSpacing: "0.06em",
@@ -48,7 +44,7 @@ export function SkillCard({ skill }: { skill: Skill }) {
       </div>
 
       <div style={{
-        fontFamily: "monospace",
+        fontFamily: "var(--font-jetbrains-mono), monospace",
         fontSize: "12px",
         color: "var(--ink-4)",
         letterSpacing: "0.04em",
@@ -77,7 +73,7 @@ export function SkillCard({ skill }: { skill: Skill }) {
       }}>
         {skill.platforms.map(p => (
           <span key={p} style={{
-            fontFamily: "monospace",
+            fontFamily: "var(--font-jetbrains-mono), monospace",
             fontSize: "12px",
             color: "var(--muted-dim)",
             letterSpacing: "0.04em",
@@ -100,7 +96,7 @@ export function SkillCard({ skill }: { skill: Skill }) {
           <span>
             {skill.trending && (
               <span style={{
-                fontFamily: "monospace",
+                fontFamily: "var(--font-jetbrains-mono), monospace",
                 fontSize: "12px",
                 color: "var(--fg)",
                 border: "1px solid var(--border-2)",
@@ -116,7 +112,7 @@ export function SkillCard({ skill }: { skill: Skill }) {
             display: "flex",
             alignItems: "center",
             gap: "10px",
-            fontFamily: "monospace",
+            fontFamily: "var(--font-jetbrains-mono), monospace",
             fontSize: "12px",
             color: "var(--ink-4)",
           }}>

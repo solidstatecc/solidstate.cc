@@ -147,7 +147,7 @@ export default async function SkillDetailPage({ params }: Props) {
       {/* Breadcrumb */}
       <div
         style={{
-          borderBottom: "1px solid var(--bg)",
+          borderBottom: "1px solid var(--border)",
           padding: "14px 24px",
         }}
       >
@@ -295,7 +295,7 @@ export default async function SkillDetailPage({ params }: Props) {
           <div
             style={{
               backgroundColor: "var(--bg)",
-              border: "1px solid var(--bg)",
+              border: "1px solid var(--border)",
               borderRadius: "6px",
               padding: "24px",
               marginBottom: "16px",
@@ -357,7 +357,7 @@ export default async function SkillDetailPage({ params }: Props) {
           <div
             style={{
               backgroundColor: "var(--bg)",
-              border: "1px solid var(--bg)",
+              border: "1px solid var(--border)",
               borderRadius: "6px",
               padding: "20px",
             }}
@@ -371,7 +371,7 @@ export default async function SkillDetailPage({ params }: Props) {
                   alignItems: "flex-start",
                   gap: "8px",
                   padding: "8px 0",
-                  borderBottom: "1px solid var(--bg)",
+                  borderBottom: "1px solid var(--border)",
                 }}
               >
                 <span
@@ -404,7 +404,7 @@ export default async function SkillDetailPage({ params }: Props) {
                 style={{
                   marginTop: "10px",
                   fontFamily: "var(--font-jetbrains-mono), monospace",
-                  fontSize: "9px",
+                  fontSize: "12px",
                   color: "var(--muted-dim)",
                   letterSpacing: "0.04em",
                 }}
@@ -520,7 +520,7 @@ export default async function SkillDetailPage({ params }: Props) {
           <div
             style={{
               backgroundColor: "var(--bg)",
-              border: "1px solid var(--bg)",
+              border: "1px solid var(--border)",
               borderRadius: "6px",
               padding: "16px 20px",
               marginBottom: "32px",
@@ -594,7 +594,7 @@ export default async function SkillDetailPage({ params }: Props) {
 
           {/* Add to Grok -- consumer app install (flat .skill upload) */}
           {getGrokBundle(skill.slug) && (
-            <div style={{ backgroundColor: "var(--bg)", border: "1px solid var(--bg)", borderRadius: "6px", padding: "16px 20px", marginBottom: "32px" }}>
+            <div style={{ backgroundColor: "var(--bg)", border: "1px solid var(--border)", borderRadius: "6px", padding: "16px 20px", marginBottom: "32px" }}>
               <div style={{ fontFamily: "var(--font-jetbrains-mono), monospace", fontSize: "12px", fontWeight: 600, color: "var(--fg)", letterSpacing: "0.08em", textTransform: "uppercase", marginBottom: "10px" }}>
                 Add to Grok
               </div>
@@ -654,7 +654,7 @@ export default async function SkillDetailPage({ params }: Props) {
           {/* Long description */}
           <div
             style={{
-              borderTop: "1px solid var(--bg)",
+              borderTop: "1px solid var(--border)",
               paddingTop: "32px",
               marginBottom: "48px",
             }}
@@ -718,7 +718,7 @@ export default async function SkillDetailPage({ params }: Props) {
                       fontSize: "12px",
                       color: "var(--fg)",
                       backgroundColor: "var(--bg)",
-                      border: "1px solid var(--bg)",
+                      border: "1px solid var(--border)",
                       padding: "3px 8px",
                       borderRadius: "3px",
                     }}
@@ -769,7 +769,7 @@ export default async function SkillDetailPage({ params }: Props) {
                   textTransform: "uppercase",
                   marginBottom: "16px",
                   paddingTop: "32px",
-                  borderTop: "1px solid var(--bg)",
+                  borderTop: "1px solid var(--border)",
                 }}
               >
                 Related
