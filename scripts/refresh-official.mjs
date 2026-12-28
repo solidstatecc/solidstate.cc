@@ -27,7 +27,7 @@ const UA = { "user-agent": "Mozilla/5.0 (solidstate.cc catalog refresh)" }
 
 async function loadText() {
   if (input) return readFileSync(input, "utf8")
-  const res = await fetch(SOURCE, { headers: UA, redirect: "follow" })
+  const res = await fetch(SOURCE, { headers: UA, redirect: "follow", signal: AbortSignal.timeout(20000) })
   if (!res.ok) {
     console.error(`skills.sh/official fetch failed: ${res.status}`)
     process.exit(1)
@@ -88,7 +88,7 @@ if (seen.size === 0) {
 
 async function repoSkillCount(owner, repo) {
   const url = `https://www.skills.sh/${owner}/${repo}`
-  const res = await fetch(url, { headers: UA, redirect: "follow" })
+  const res = await fetch(url, { headers: UA, redirect: "follow", signal: AbortSignal.timeout(20000) })
   if (!res.ok) {
     console.error(`skills.sh/${owner}/${repo} fetch failed: ${res.status}`)
     process.exit(1)

@@ -10,12 +10,19 @@
 //   public skills.sh pages: First Seen, scraped once and then left unless missing
 //
 // Usage:  node scripts/refresh-skillssh-meta.mjs [--dry]
-// Needs GITHUB_TOKEN in CI. The script never pushes.
+// Needs GITHUB_TOKEN in CI.
 
 import { execFileSync } from "node:child_process"
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs"
 import { tmpdir } from "node:os"
 import { join } from "node:path"
+import {
+  asCount,
+  asDate,
+  githubHeaders,
+  parseFrontmatter,
+  resolveToken,
+} from "./github-meta-helpers.mjs"
 import { historicalSkillPaths, matchSkillFolder, skillFolders } from "./skill-folder-match.mjs"
 
 const FILE = new URL("../lib/skillsSh.ts", import.meta.url)
@@ -24,44 +31,7 @@ const SKILLS_SH = "https://www.skills.sh"
 const UA = { "user-agent": "Mozilla/5.0 (solidstate.cc catalog refresh)" }
 const today = new Date().toISOString().slice(0, 10)
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
-function resolveToken() {
-  if (process.env.GITHUB_TOKEN) return process.env.GITHUB_TOKEN
-  if (process.env.GH_TOKEN) return process.env.GH_TOKEN
-  try {
-    return execFileSync("gh", ["auth", "token"], { encoding: "utf8" }).trim()
-  } catch {
-    return ""
-  }
-}
 const TOKEN = resolveToken()
-
-const VERSION_OK = /^(?:0|[1-9]\d*)\.(?:0|[1-9]\d*)\.(?:0|[1-9]\d*)(?:[-+][0-9A-Za-z.-]+)?$/
-const DATE_OK = /^\d{4}-\d{2}-\d{2}$/
-
-function asCount(v) {
-  if (typeof v === "string" && /^\d+$/.test(v.trim())) v = Number(v.trim())
-  if (typeof v !== "number" || !Number.isInteger(v) || v < 0) return null
-  return v
-}
-
-function asDate(v) {
-  return typeof v === "string" && DATE_OK.test(v) ? v : null
-}
-
-function asVersion(v) {
-  if (typeof v !== "string") return null
-  const trimmed = v.trim().replace(/^v/i, "")
-  return VERSION_OK.test(trimmed) ? trimmed : null
-}
-
-function githubHeaders() {
-  return {
-    accept: "application/vnd.github+json",
-    "user-agent": "solidstate.cc catalog refresh",
-    "x-github-api-version": "2022-11-28",
-    ...(TOKEN ? { authorization: `Bearer ${TOKEN}` } : {}),
-  }
-}
 
 async function getJson(url, headers) {
   const res = await fetch(url, { headers, redirect: "follow", signal: AbortSignal.timeout(20000) })
@@ -109,19 +79,6 @@ function githubRepoFromPath(path) {
   return { owner: parts[0], repo: parts[1], skill: parts[2], full: `${parts[0]}/${parts[1]}` }
 }
 
-function parseFrontmatter(md) {
-  const m = md.match(/^---\r?\n([\s\S]*?)\r?\n---/)
-  if (!m) return {}
-  const block = m[1]
-  const top = block.match(/^version:\s*["']?([^\s"']+)["']?\s*$/m)
-  const nested = block.match(/^metadata:\s*$[\s\S]*?^\s+version:\s*["']?([^\s"']+)["']?\s*$/m)
-  const name = block.match(/^name:\s*["']?([^\n"']+)["']?\s*$/m)
-  return {
-    version: asVersion(top?.[1] || nested?.[1] || ""),
-    name: name ? name[1].trim() : null,
-  }
-}
-
 function field(block, key) {
   const m = block.match(new RegExp(`"${key}": "([^"]*)"`))
   return m ? m[1] : null
@@ -155,7 +112,7 @@ function upsertAfter(block, afterKey, key, value) {
 }
 
 async function loadRepo(full) {
-  const repo = await getJson(`https://api.github.com/repos/${full}`, githubHeaders())
+  const repo = await getJson(`https://api.github.com/repos/${full}`, githubHeaders(TOKEN))
   if (repo.status !== 200 || !repo.json) {
     return { ok: false, error: `repo ${full} HTTP ${repo.status}` }
   }
@@ -164,7 +121,7 @@ async function loadRepo(full) {
   if (stars == null || !branch) return { ok: false, error: `repo ${full} missing stars or branch` }
   const tree = await getJson(
     `https://api.github.com/repos/${full}/git/trees/${encodeURIComponent(branch)}?recursive=1`,
-    githubHeaders()
+    githubHeaders(TOKEN)
   )
   if (tree.status !== 200 || !Array.isArray(tree.json?.tree)) {
     return { ok: false, error: `tree ${full} HTTP ${tree.status}` }
@@ -180,7 +137,7 @@ async function lastCommitDate(full, branch, folder) {
   const url =
     `https://api.github.com/repos/${full}/commits?sha=${encodeURIComponent(branch)}` +
     `&path=${encodeURIComponent(path)}&per_page=1`
-  const res = await getJson(url, githubHeaders())
+  const res = await getJson(url, githubHeaders(TOKEN))
   const date = res.json?.[0]?.commit?.committer?.date
   if (res.status !== 200 || typeof date !== "string") return null
   return asDate(date.slice(0, 10))
@@ -189,7 +146,7 @@ async function lastCommitDate(full, branch, folder) {
 async function lastCommitOnPath(full, path) {
   const url =
     `https://api.github.com/repos/${full}/commits?path=${encodeURIComponent(path)}&per_page=1`
-  const res = await getJson(url, githubHeaders())
+  const res = await getJson(url, githubHeaders(TOKEN))
   const row = Array.isArray(res.json) ? res.json[0] : null
   const date = row?.commit?.committer?.date
   if (res.status !== 200 || typeof date !== "string") return null
@@ -251,14 +208,14 @@ async function historicalSkillMdPaths(full, cache) {
   for (const root of ["skills", ".claude/skills", ".github/plugins"]) {
     const list = await getJson(
       `https://api.github.com/repos/${full}/commits?path=${encodeURIComponent(root)}&per_page=30`,
-      githubHeaders()
+      githubHeaders(TOKEN)
     )
     await sleep(40)
     if (list.status !== 200 || !Array.isArray(list.json)) continue
     for (const commit of list.json) {
       const detail = await getJson(
         `https://api.github.com/repos/${full}/commits/${commit.sha}`,
-        githubHeaders()
+        githubHeaders(TOKEN)
       )
       await sleep(30)
       for (const file of detail.json?.files || []) {

@@ -20,6 +20,7 @@
 // The script never pushes: Thor commits.
 
 import { readFileSync, writeFileSync } from "node:fs"
+import { asCount } from "./github-meta-helpers.mjs"
 
 const FILE = new URL("../lib/skillsSh.ts", import.meta.url)
 const DRY = process.argv.includes("--dry")
@@ -29,7 +30,7 @@ const today = new Date().toISOString().slice(0, 10)
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
 
 async function get(url) {
-  const res = await fetch(url, { headers: UA, redirect: "follow" })
+  const res = await fetch(url, { headers: UA, redirect: "follow", signal: AbortSignal.timeout(20000) })
   return { status: res.status, url: res.url, html: res.ok ? await res.text() : "" }
 }
 
@@ -52,14 +53,6 @@ const num = (s) => {
   if (!m) return null
   const n = parseFloat(m[1].replace(/,/g, ""))
   return asCount(Math.round(n * ({ k: 1e3, m: 1e6 }[m[2].toLowerCase()] ?? 1)))
-}
-
-// Board JSON is untrusted. Only a non-negative integer may be written into
-// lib/skillsSh.ts, which the site imports at build and on the server.
-function asCount(v) {
-  if (typeof v === "string" && /^\d+$/.test(v.trim())) v = Number(v.trim())
-  if (typeof v !== "number" || !Number.isInteger(v) || v < 0) return null
-  return v
 }
 
 function pageInstalls(html) {

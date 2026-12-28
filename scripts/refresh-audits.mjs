@@ -5,7 +5,6 @@
 // skills catalog is not changed here.
 //
 // Usage:  node scripts/refresh-audits.mjs [--dry]
-// The script never pushes.
 
 import { existsSync, readFileSync, writeFileSync } from "node:fs"
 
