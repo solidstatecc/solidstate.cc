@@ -33,6 +33,11 @@ const SKU_INFO: Record<
     version: "v1.0.1",
     downloadPath: (sid) => `/api/fable-ready/download?session_id=${encodeURIComponent(sid)}`,
   },
+  "ai-seo-kit": {
+    name: "Solid State AI SEO Kit",
+    version: "v1.0.0",
+    downloadPath: (sid) => `/api/ai-seo-kit/download?session_id=${encodeURIComponent(sid)}`,
+  },
 }
 
 type Sale = {
