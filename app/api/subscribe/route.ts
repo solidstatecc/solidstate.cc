@@ -47,7 +47,7 @@ export async function POST(req: Request) {
 
 function allowedOrigin(req: Request): boolean {
   const origin = req.headers.get("origin")
-  if (!origin) return true
+  if (!origin) return false
   try {
     const host = new URL(origin).hostname
     return (

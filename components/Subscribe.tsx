@@ -3,19 +3,11 @@
 import { useState } from "react"
 import { isValidEmail, normalizeEmail } from "@/lib/subscribe"
 
-// Email capture. The address goes to /api/subscribe, which adds it to the
-// beehiiv list. The visitor stays on solidstate.cc.
 const mono = "var(--font-jetbrains-mono), monospace"
 
 type FormState = "idle" | "submitting" | "success" | "error"
 
-export function Subscribe({
-  line = "New skills, when they ship.",
-  sub = "One email when something is worth installing. No digest, no drip.",
-}: {
-  line?: string
-  sub?: string
-}) {
+export function Subscribe() {
   const [state, setState] = useState<FormState>("idle")
   const [message, setMessage] = useState<string | null>(null)
 
@@ -71,8 +63,8 @@ export function Subscribe({
       }}
     >
       <div style={{ flex: "1 1 260px", minWidth: 0 }}>
-        <div style={{ fontFamily: mono, fontSize: "14px", fontWeight: 700, color: "var(--fg)" }}>{line}</div>
-        <div style={{ fontSize: "13px", color: "var(--ink-4)", marginTop: "6px", lineHeight: 1.5 }}>{sub}</div>
+        <div style={{ fontFamily: mono, fontSize: "14px", fontWeight: 700, color: "var(--fg)" }}>New skills, when they ship.</div>
+        <div style={{ fontSize: "13px", color: "var(--ink-4)", marginTop: "6px", lineHeight: 1.5 }}>One email when something is worth installing. No digest, no drip.</div>
       </div>
       {state === "success" ? (
         <p
@@ -130,8 +122,8 @@ export function Subscribe({
               style={{
                 fontFamily: mono,
                 fontSize: "12px",
-                fontWeight: 700,
-                letterSpacing: "0.06em",
+                fontWeight: 600,
+                letterSpacing: "0.08em",
                 textTransform: "uppercase",
                 padding: "11px 18px",
                 backgroundColor: "var(--fg)",
