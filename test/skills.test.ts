@@ -164,7 +164,7 @@ describe("clawhub listings", () => {
     assert.ok(clawhubListings.length > 0)
     for (const skill of clawhubListings) {
       assert.match(skill.source ?? "", /^clawhub:[^/]+\/.+/)
-      assert.match(skill.installCommand, /^openclaw skills install @[^/]+\/.+/)
+      assert.match(skill.installCommand ?? "", /^openclaw skills install @[^/]+\/.+/)
     }
   })
 })
